@@ -9,10 +9,10 @@
     }
   },
   "packages": {
-    "url": "https://raw.githubusercontent.com/Handmade-Electronics/digikey-kicad-library/kicad-packages/packages-60b7551fc623.json",
-    "sha256": "60b7551fc6238ffab0c3355f7ea31e2313a04b20d66224285a8c5c7aecd4682b",
-    "update_timestamp": 1798861892,
-    "update_time_utc": "2027-01-02 03:51:32"
+    "url": "https://raw.githubusercontent.com/Handmade-Electronics/digikey-kicad-library/kicad-packages/packages-3d12d4f00f37.json",
+    "sha256": "3d12d4f00f3749389583c86e45def1439d2d0b8a772403e7fb5a873e2cdc7f21",
+    "update_timestamp": 1798907719,
+    "update_time_utc": "2027-01-02 16:35:19"
   },
   "resources": {
     "url": "https://raw.githubusercontent.com/Handmade-Electronics/digikey-kicad-library/kicad-packages/resources-3bbe5bc09c41.zip",

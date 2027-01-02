@@ -1,0 +1,77 @@
+{
+  "packages": [
+    {
+      "$schema": "https://go.kicad.org/pcm/schemas/v2",
+      "name": "DigiKey parts library, corrected by Handmade Electronics",
+      "description": "1,073 parts with corrected footprints and 3D models. Not an official DigiKey release.",
+      "description_full": "The first number is the KiCad version. The other two are our HE number. For example, 10.3.1 is our release v10-HE.3.1, for KiCad 10.\n\nSymbols, footprints and 3D models for 1,073 parts. We checked the footprints against the manufacturers' documents where we could get them. The change log says what we corrected and what we could not check.\n\nThe corrections come from documents. We have not test-fitted the parts. Check the datasheet before you order a board.\n\nKeep the library prefix PCM_ in KiCad's settings. The symbols use it to find their footprints.\n\nThis is an independent, corrected copy of DigiKey's original library. It is not an official DigiKey release. Thanks to DigiKey for the original library, to Damien LaRocque for the KiCad 10 conversion, and to the KiCad library team for just under half of the 3D models.\n\nLicense: CC-BY-SA 4.0, with an exception that lets you use the parts in your own designs without sharing them. The Handmade Electronics logo is not part of this license. Full license text:\n\nDigi-Key KiCad Library License\n\nThe Digi-Key KiCad Library is licensed under the Creative Commons CC-BY-SA 4.0 License (https://creativecommons.org/licenses/by-sa/4.0/legalcode), with the following exception:\n\n_To the extent that the creation of electronic designs that use 'Licensed Material' can be considered to be 'Adapted Material', then the copyright holder waives article 3 of the license with respect to these designs and any generated files which use data provided as part of the 'Licensed Material'._\n\nWhat does this mean?\n\nDigi-Key KiCad Library is licensed in such a way to ensure free use of library data for commercial, closed, and non-commercial projects without restriction. Digi-Key Corporation does not wish to exert any control over designs produced using the library data, or force users to reveal proprietary information contained in their designs. Neither do we wish to force users to attribute the Digi-Key KiCad Library _within their design_.\n\nUse of the library data in a project does not (by itself) require that the design or any files generated from the design are licensed under the CC-BY-SA 4.0 License. You are free to use the library data in your own projects without the obligation to share your project files under this or any other license agreement.\n\nHowever, if you wish to redistribute the Digi-Key KiCad Library, or parts thereof (including in modified form) as a collection then the exception above does not apply. Redistributed library collections must be shared under the same license agreement. Under these circumstances, the libraries must also retain attribution information, including the license documents which are distributed with the library files.\n\nDisclaimer of Warranties and Limitation of Liability.\n\na. Unless otherwise separately undertaken by the Licensor, to the extent possible, the Licensor offers the Licensed Material as-is and as-available, and makes no representations or warranties of any kind concerning the Licensed Material, whether express, implied, statutory, or other. This includes, without limitation, warranties of title, merchantability, fitness for a particular purpose, non-infringement, absence of latent or other defects, accuracy, or the presence or absence of errors, whether or not known or discoverable. Where disclaimers of warranties are not allowed in full or in part, this disclaimer may not apply to You.\nb. To the extent possible, in no event will the Licensor be liable to You on any legal theory (including, without limitation, negligence) or otherwise for any direct, special, indirect, incidental, consequential, punitive, exemplary, or other losses, costs, expenses, or damages arising out of this Public License or use of the Licensed Material, even if the Licensor has been advised of the possibility of such losses, costs, expenses, or damages. Where a limitation of liability is not allowed in full or in part, this limitation may not apply to You.\nc. The disclaimer of warranties and limitation of liability provided above shall be interpreted in a manner that, to the extent possible, most closely approximates an absolute disclaimer and waiver of all liability.",
+      "identifier": "com.handmade-electronics.digikey-library",
+      "type": "library",
+      "author": {
+        "name": "Handmade Electronics",
+        "contact": {
+          "web": "https://github.com/Handmade-Electronics/digikey-kicad-library"
+        }
+      },
+      "maintainer": {
+        "name": "Handmade Electronics",
+        "contact": {
+          "web": "https://github.com/Handmade-Electronics/digikey-kicad-library"
+        }
+      },
+      "license": "CC-BY-SA-4.0",
+      "resources": {
+        "Homepage": "https://github.com/Handmade-Electronics/digikey-kicad-library",
+        "Change log": "https://github.com/Handmade-Electronics/digikey-kicad-library/blob/master/CHANGELOG.md",
+        "Report a problem": "https://github.com/Handmade-Electronics/digikey-kicad-library/issues"
+      },
+      "tags": [
+        "digikey",
+        "footprints",
+        "symbols"
+      ],
+      "versions": [
+        {
+          "version": "11.3.1",
+          "status": "testing",
+          "kicad_version": "11.0",
+          "kicad_version_max": "11.99",
+          "install_size": 42978403,
+          "download_url": "https://github.com/Handmade-Electronics/digikey-kicad-library/releases/download/v11-rc1-HE.3.1/digikey-kicad-library-v11-rc1-HE.3.1-KiCad11-package.zip",
+          "download_sha256": "78c355abd044ea3141ab407a0d901a9900bfc03ce9335f562b117edc2f073efa",
+          "download_size": 24041580
+        },
+        {
+          "version": "11.3.0",
+          "status": "testing",
+          "kicad_version": "11.0",
+          "kicad_version_max": "11.99",
+          "install_size": 42002272,
+          "download_url": "https://github.com/Handmade-Electronics/digikey-kicad-library/releases/download/v11-rc1-HE.3.0/digikey-kicad-library-v11-rc1-HE.3.0-KiCad11-package.zip",
+          "download_sha256": "d3ba8d8eb809e34da104f7bc876a7887f6547c25c929bb413eae1a2aa88fbe50",
+          "download_size": 23345482
+        },
+        {
+          "version": "10.3.1",
+          "status": "stable",
+          "kicad_version": "10.0",
+          "kicad_version_max": "10.99",
+          "install_size": 42120882,
+          "download_url": "https://github.com/Handmade-Electronics/digikey-kicad-library/releases/download/v10-HE.3.1/digikey-kicad-library-v10-HE.3.1-KiCad10-package.zip",
+          "download_sha256": "f6a0473feb6cb37c7a7333247ceae00cd86a5faad030e0bf42150ffd8dceb7ad",
+          "download_size": 23933287
+        },
+        {
+          "version": "10.3.0",
+          "status": "stable",
+          "kicad_version": "10.0",
+          "kicad_version_max": "10.99",
+          "install_size": 41158760,
+          "download_url": "https://github.com/Handmade-Electronics/digikey-kicad-library/releases/download/v10-HE.3.0/digikey-kicad-library-v10-HE.3.0-KiCad10-package.zip",
+          "download_sha256": "ef6ebfee2b1df92b54ae67f01a43671c3b1bdc5921d1064c79b50941dd5334de",
+          "download_size": 23237935
+        }
+      ]
+    }
+  ]
+}
