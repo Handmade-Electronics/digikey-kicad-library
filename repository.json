@@ -1,0 +1,23 @@
+{
+  "$schema": "https://go.kicad.org/pcm/schemas/v2",
+  "schema_version": 2,
+  "name": "Handmade Electronics",
+  "maintainer": {
+    "name": "Handmade Electronics",
+    "contact": {
+      "web": "https://github.com/Handmade-Electronics/digikey-kicad-library"
+    }
+  },
+  "packages": {
+    "url": "https://raw.githubusercontent.com/Handmade-Electronics/digikey-kicad-library/kicad-packages/packages-60b7551fc623.json",
+    "sha256": "60b7551fc6238ffab0c3355f7ea31e2313a04b20d66224285a8c5c7aecd4682b",
+    "update_timestamp": 1798861892,
+    "update_time_utc": "2027-01-02 03:51:32"
+  },
+  "resources": {
+    "url": "https://raw.githubusercontent.com/Handmade-Electronics/digikey-kicad-library/kicad-packages/resources-3bbe5bc09c41.zip",
+    "sha256": "3bbe5bc09c41e5d237c5b8c96392bfd4dd6969dcb3a0ac9c119aa48e8ba5beed",
+    "update_timestamp": 1798861892,
+    "update_time_utc": "2027-01-02 03:51:32"
+  }
+}

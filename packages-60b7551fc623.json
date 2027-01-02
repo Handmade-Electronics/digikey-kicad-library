@@ -1,0 +1,57 @@
+{
+  "packages": [
+    {
+      "$schema": "https://go.kicad.org/pcm/schemas/v2",
+      "name": "DigiKey parts library, corrected by Handmade Electronics",
+      "description": "1,073 parts with corrected footprints and 3D models. Not an official DigiKey release.",
+      "description_full": "Version 2 is for KiCad 10. Version 3 is for KiCad 11. Until KiCad 11 is finished, its test versions are numbered 2.99.\n\nSymbols, footprints and 3D models for 1,073 parts. We checked the footprints against the manufacturers' documents where we could get them. The change log says what we corrected and what we could not check.\n\nThe corrections come from documents. We have not test-fitted the parts. Check the datasheet before you order a board.\n\nKeep the library prefix PCM_ in KiCad's settings. The symbols use it to find their footprints.\n\nThis is an independent, corrected copy of DigiKey's original library. It is not an official DigiKey release. Thanks to DigiKey for the original library, to Damien LaRocque for the KiCad 10 conversion, and to the KiCad library team for just under half of the 3D models.\n\nLicense: CC-BY-SA 4.0, with an exception that lets you use the parts in your own designs without sharing them. The full text is in the package, in resources/LICENSE.md. The Handmade Electronics logo is not part of this license.",
+      "identifier": "com.handmade-electronics.digikey-library",
+      "type": "library",
+      "author": {
+        "name": "Handmade Electronics",
+        "contact": {
+          "web": "https://github.com/Handmade-Electronics/digikey-kicad-library"
+        }
+      },
+      "maintainer": {
+        "name": "Handmade Electronics",
+        "contact": {
+          "web": "https://github.com/Handmade-Electronics/digikey-kicad-library"
+        }
+      },
+      "license": "CC-BY-SA-4.0",
+      "resources": {
+        "Homepage": "https://github.com/Handmade-Electronics/digikey-kicad-library",
+        "Change log": "https://github.com/Handmade-Electronics/digikey-kicad-library/blob/master/CHANGELOG.md",
+        "Report a problem": "https://github.com/Handmade-Electronics/digikey-kicad-library/issues"
+      },
+      "tags": [
+        "digikey",
+        "footprints",
+        "symbols"
+      ],
+      "versions": [
+        {
+          "version": "2.99.1",
+          "status": "testing",
+          "kicad_version": "11.0",
+          "kicad_version_max": "11.99",
+          "install_size": 42224494,
+          "download_url": "https://github.com/Handmade-Electronics/digikey-kicad-library/releases/download/v3.0.0-rc1-HE.1/digikey-kicad-library-v3.0.0-rc1-HE.1-KiCad11-package.zip",
+          "download_sha256": "cebc21010af0190b420960c41f326ea3cd5487a45917dca573c9e0320702975a",
+          "download_size": 23393757
+        },
+        {
+          "version": "2.3.0",
+          "status": "stable",
+          "kicad_version": "10.0",
+          "kicad_version_max": "10.99",
+          "install_size": 41378255,
+          "download_url": "https://github.com/Handmade-Electronics/digikey-kicad-library/releases/download/v2.3.0-HE.1/digikey-kicad-library-v2.3.0-HE.1-KiCad10-package.zip",
+          "download_sha256": "f5c6b91d98d6a61364b2149ff36f767c78f3020e8f2f4458d9acaa26907539ab",
+          "download_size": 23285422
+        }
+      ]
+    }
+  ]
+}
