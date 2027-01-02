@@ -5,7 +5,7 @@
 	(footprint "MSOP-8-1EP_W3mm"
 		(layer "F.Cu")
 		(descr "http://www.ti.com/lit/ds/symlink/tpa2005d1-q1.pdf")
-		(height 0.96)
+		(height 1.1)
 		(property "Reference" "REF**"
 			(at 0 -4.2 0)
 			(layer "F.SilkS")
@@ -708,7 +708,7 @@
 			(type extruded)
 			(uuid "8e5c933a-0e36-5cc6-a136-9782b9cbf902")
 			(hide yes)
-			(overall_height 0.96)
+			(overall_height 1.1)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

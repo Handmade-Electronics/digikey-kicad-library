@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "Headphone_Jack_6.35mm_SN49B12B"
 		(layer "F.Cu")
-		(height 17.98)
+		(height 18.11)
 		(property "Reference" "REF**"
 			(at 5.05 -8.95 0)
 			(layer "F.SilkS")
@@ -1214,7 +1214,7 @@
 			(type extruded)
 			(uuid "3d2b4d0c-e312-5842-ae51-a26a3e51efda")
 			(hide yes)
-			(overall_height 17.98)
+			(overall_height 18.11)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

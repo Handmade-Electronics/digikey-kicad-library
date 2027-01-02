@@ -5,7 +5,7 @@
 	(footprint "LGA-14_2x2mm"
 		(layer "F.Cu")
 		(descr "http://www.st.com/content/ccc/resource/technical/document/datasheet/c1/e1/62/31/d2/b1/4d/bb/DM00042751.pdf/files/DM00042751.pdf/jcr:content/translations/en.DM00042751.pdf")
-		(height 0.78)
+		(height 1)
 		(property "Reference" "REF**"
 			(at 0 -2 0)
 			(layer "F.SilkS")
@@ -686,7 +686,7 @@
 			(type extruded)
 			(uuid "4232e22a-6905-5757-acf8-b20e4bc3ae56")
 			(hide yes)
-			(overall_height 0.78)
+			(overall_height 1)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

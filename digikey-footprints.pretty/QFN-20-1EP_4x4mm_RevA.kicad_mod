@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "QFN-20-1EP_4x4mm_RevA"
 		(layer "F.Cu")
-		(height 0.78)
+		(height 1)
 		(property "Reference" "REF**"
 			(at 0 -2.9 0)
 			(layer "F.SilkS")
@@ -932,7 +932,7 @@
 			(type extruded)
 			(uuid "6addfc7b-3c96-5177-80fa-bbbf961c6b0f")
 			(hide yes)
-			(overall_height 0.78)
+			(overall_height 1)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

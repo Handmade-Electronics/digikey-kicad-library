@@ -5,7 +5,7 @@
 	(footprint "UFBGA_WLCSP-62"
 		(layer "F.Cu")
 		(descr "https://www.nordicsemi.com/eng/nordic/download_resource/62726/14/67410332/13358")
-		(height 0.51)
+		(height 0.55)
 		(property "Reference" "REF**"
 			(at 0 -3 0)
 			(layer "F.SilkS")
@@ -1282,7 +1282,7 @@
 			(type extruded)
 			(uuid "5eeb8ff9-89df-5e22-bff8-1b1e31088134")
 			(hide yes)
-			(overall_height 0.51)
+			(overall_height 0.55)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

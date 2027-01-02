@@ -5,7 +5,7 @@
 	(footprint "TQFP-48_7x7mm"
 		(layer "F.Cu")
 		(descr "http://ww1.microchip.com/downloads/en/DeviceDoc/40001884A.pdf")
-		(height 1.1)
+		(height 1.2)
 		(property "Reference" "REF**"
 			(at 0 -5.75 0)
 			(layer "F.SilkS")
@@ -1908,7 +1908,7 @@
 			(type extruded)
 			(uuid "7bc5a420-6998-5f05-8604-13819e151353")
 			(hide yes)
-			(overall_height 1.1)
+			(overall_height 1.2)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

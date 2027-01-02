@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "USB_A_Female_AU-Y1006-3"
 		(layer "F.Cu")
-		(height 3.95)
+		(height 4.05)
 		(property "Reference" "REF**"
 			(at 0 -2.95 0)
 			(layer "F.SilkS")
@@ -1514,7 +1514,7 @@
 			(type extruded)
 			(uuid "2564cd78-58fc-5a2e-9208-567965935e78")
 			(hide yes)
-			(overall_height 3.95)
+			(overall_height 4.05)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

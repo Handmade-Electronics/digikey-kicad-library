@@ -5,7 +5,7 @@
 	(footprint "TO-92-3_Formed_Leads_BS08D"
 		(layer "F.Cu")
 		(descr "Small TO-92 with formed leads, Powerex BS08D-T112")
-		(height 6)
+		(height 7.5)
 		(property "Reference" "REF**"
 			(at 2.6 -3.35 0)
 			(layer "F.SilkS")
@@ -451,7 +451,7 @@
 			(type extruded)
 			(uuid "59d7b807-1cee-5d76-a4aa-7be3cdaed362")
 			(hide yes)
-			(overall_height 6)
+			(overall_height 7.5)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

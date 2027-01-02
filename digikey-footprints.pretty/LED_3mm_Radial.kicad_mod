@@ -5,7 +5,7 @@
 	(footprint "LED_3mm_Radial"
 		(layer "F.Cu")
 		(descr "http://optoelectronics.liteon.com/upload/download/DS20-2000-343/1CHKxKNN.pdf")
-		(height 8.3)
+		(height 10.9)
 		(property "Reference" "REF**"
 			(at 0 -5.08 0)
 			(layer "F.SilkS")
@@ -268,7 +268,7 @@
 			(type extruded)
 			(uuid "36234a19-c643-5a51-89ac-144eb4be107c")
 			(hide yes)
-			(overall_height 8.3)
+			(overall_height 10.9)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

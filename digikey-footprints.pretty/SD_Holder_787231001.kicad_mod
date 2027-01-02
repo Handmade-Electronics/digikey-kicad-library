@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "SD_Holder_787231001"
 		(layer "F.Cu")
-		(height 1.35)
+		(height 1.48)
 		(property "Reference" "REF**"
 			(at 0.01 -7.68 0)
 			(layer "F.SilkS")
@@ -2390,7 +2390,7 @@
 			(type extruded)
 			(uuid "ff1a42c2-309e-50c8-ad0f-e050b038f19f")
 			(hide yes)
-			(overall_height 1.35)
+			(overall_height 1.48)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

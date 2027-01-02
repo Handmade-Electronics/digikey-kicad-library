@@ -5,7 +5,7 @@
 	(footprint "TQFP-44_10x10mm"
 		(layer "F.Cu")
 		(descr "http://www.atmel.com/Images/Atmel-7766-8-bit-AVR-ATmega16U4-32U4_Datasheet.pdf")
-		(height 1.1)
+		(height 1.2)
 		(property "Reference" "REF**"
 			(at 0 -8 0)
 			(layer "F.SilkS")
@@ -1949,7 +1949,7 @@
 			(type extruded)
 			(uuid "16be473e-8252-5130-9032-5671aaf5221c")
 			(hide yes)
-			(overall_height 1.1)
+			(overall_height 1.2)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

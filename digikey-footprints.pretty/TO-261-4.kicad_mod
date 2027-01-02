@@ -5,7 +5,7 @@
 	(footprint "TO-261-4"
 		(layer "F.Cu")
 		(descr "http://cds.linear.com/docs/en/datasheet/3092fc.pdf")
-		(height 1.7)
+		(height 1.8)
 		(property "Reference" "REF**"
 			(at 0 -5 0)
 			(layer "F.SilkS")
@@ -483,7 +483,7 @@
 			(type extruded)
 			(uuid "17c19038-740b-5a7b-80ca-1138b391be64")
 			(hide yes)
-			(overall_height 1.7)
+			(overall_height 1.8)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

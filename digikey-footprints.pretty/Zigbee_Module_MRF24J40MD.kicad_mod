@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "Zigbee_Module_MRF24J40MD"
 		(layer "F.Cu")
-		(height 3.35)
+		(height 3.48)
 		(property "Reference" "REF**"
 			(at 0 -18 0)
 			(layer "F.SilkS")
@@ -1403,7 +1403,7 @@
 			(type extruded)
 			(uuid "f1b95f90-6639-501c-b682-4c530f77e70f")
 			(hide yes)
-			(overall_height 3.35)
+			(overall_height 3.48)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

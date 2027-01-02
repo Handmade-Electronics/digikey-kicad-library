@@ -5,7 +5,7 @@
 	(footprint "LED_0603_H0.35mm"
 		(layer "F.Cu")
 		(descr "0603 LED, 0.35 mm high")
-		(height 0.35)
+		(height 0.45)
 		(property "Reference" "REF**"
 			(at 0 -1.61 0)
 			(layer "F.SilkS")
@@ -500,7 +500,7 @@
 			(type extruded)
 			(uuid "9f821722-9665-5f48-8504-c8033b16cbd4")
 			(hide yes)
-			(overall_height 0.35)
+			(overall_height 0.45)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

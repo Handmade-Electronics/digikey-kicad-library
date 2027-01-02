@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "PinHeader_1x3_P2.54_Drill1.1mm"
 		(layer "F.Cu")
-		(height 8.54)
+		(height 8.89)
 		(property "Reference" "REF**"
 			(at 2.85 -2.28 0)
 			(layer "F.SilkS")
@@ -518,7 +518,7 @@
 			(type extruded)
 			(uuid "397dbf30-558e-532d-9bfd-1d9cfc1852b1")
 			(hide yes)
-			(overall_height 8.54)
+			(overall_height 8.89)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

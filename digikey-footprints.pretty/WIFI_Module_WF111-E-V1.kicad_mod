@@ -5,7 +5,7 @@
 	(footprint "WIFI_Module_WF111-E-V1"
 		(layer "F.Cu")
 		(descr "http://media.digikey.com/pdf/Data%20Sheets/BlueGiga%20PDFs/WF111.pdf")
-		(height 2.1)
+		(height 2.3)
 		(property "Reference" "REF**"
 			(at 0 -8.1 0)
 			(layer "F.SilkS")
@@ -2543,7 +2543,7 @@
 			(type extruded)
 			(uuid "da5dd8a9-14f9-5a9c-b457-649eaf51dbfa")
 			(hide yes)
-			(overall_height 2.1)
+			(overall_height 2.3)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

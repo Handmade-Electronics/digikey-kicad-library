@@ -5,7 +5,7 @@
 	(footprint "ICL_THT_P17.1mm"
 		(layer "F.Cu")
 		(descr "https://www.ametherm.com/datasheets/as322r025")
-		(height 31.6)
+		(height 35.5)
 		(property "Reference" "REF**"
 			(at 8.2 -2.8 0)
 			(layer "F.SilkS")
@@ -417,7 +417,7 @@
 			(type extruded)
 			(uuid "5b84d032-e5f7-5e27-83bd-3a65b100302b")
 			(hide yes)
-			(overall_height 31.6)
+			(overall_height 35.5)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

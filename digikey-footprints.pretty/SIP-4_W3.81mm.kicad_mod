@@ -5,7 +5,7 @@
 	(footprint "SIP-4_W3.81mm"
 		(layer "F.Cu")
 		(descr "https://www.diodes.com/assets/Datasheets/ds21203.pdf")
-		(height 12.4)
+		(height 12.8)
 		(property "Reference" "REF**"
 			(at 5.675 -3.7 0)
 			(layer "F.SilkS")
@@ -548,7 +548,7 @@
 			(type extruded)
 			(uuid "c3d83eaa-4d18-5cec-b71e-01957d6083b9")
 			(hide yes)
-			(overall_height 12.4)
+			(overall_height 12.8)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

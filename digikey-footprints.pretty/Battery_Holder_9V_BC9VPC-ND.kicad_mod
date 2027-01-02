@@ -5,7 +5,7 @@
 	(footprint "Battery_Holder_9V_BC9VPC-ND"
 		(layer "F.Cu")
 		(descr "http://www.memoryprotectiondevices.com/datasheets/BC9VPC-datasheet.pdf")
-		(height 21.46)
+		(height 21.96)
 		(property "Reference" "REF**"
 			(at -12.54 -4.91 0)
 			(layer "F.SilkS")
@@ -915,7 +915,7 @@
 			(type extruded)
 			(uuid "3eb5c384-59c0-5a95-9fdc-ae5eb95b41fb")
 			(hide yes)
-			(overall_height 21.46)
+			(overall_height 21.96)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

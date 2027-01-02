@@ -5,7 +5,7 @@
 	(footprint "Term_Block_1x2_P5.08MM"
 		(layer "F.Cu")
 		(descr "http://www.on-shore.com/wp-content/uploads/2015/09/osttcxx2162.pdf")
-		(height 10)
+		(height 10.3)
 		(property "Reference" "REF**"
 			(at 2.794 -5.3 0)
 			(layer "F.SilkS")
@@ -696,7 +696,7 @@
 			(type extruded)
 			(uuid "ad6e96a8-abdb-5d3e-a513-956aaecadfc9")
 			(hide yes)
-			(overall_height 10)
+			(overall_height 10.3)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

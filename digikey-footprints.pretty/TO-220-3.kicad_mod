@@ -5,7 +5,7 @@
 	(footprint "TO-220-3"
 		(layer "F.Cu")
 		(descr "http://www.st.com/content/ccc/resource/technical/document/datasheet/f9/ed/f5/44/26/b9/43/a4/CD00000911.pdf/files/CD00000911.pdf/jcr:content/translations/en.CD00000911.pdf")
-		(height 18.77)
+		(height 22.86)
 		(property "Reference" "REF**"
 			(at 2.62 -3.22 0)
 			(layer "F.SilkS")
@@ -494,7 +494,7 @@
 			(type extruded)
 			(uuid "60d086c2-3a3b-5ffe-9328-c961f30e19b1")
 			(hide yes)
-			(overall_height 18.77)
+			(overall_height 22.86)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

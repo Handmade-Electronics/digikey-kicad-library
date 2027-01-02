@@ -5,7 +5,7 @@
 	(footprint "TO-243AA"
 		(layer "F.Cu")
 		(descr "http://www.digikey.com/products/en?keywords=863-1063-1-ND")
-		(height 1.52)
+		(height 1.6)
 		(property "Reference" "REF**"
 			(at 0 -12.5 0)
 			(layer "F.SilkS")
@@ -476,7 +476,7 @@
 			(type extruded)
 			(uuid "b9b8409c-0fc0-55dd-aac3-2a6e3a12b6fc")
 			(hide yes)
-			(overall_height 1.52)
+			(overall_height 1.6)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

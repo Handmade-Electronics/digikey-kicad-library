@@ -5,7 +5,7 @@
 	(footprint "LED_Dual0603"
 		(layer "F.Cu")
 		(descr "http://optoelectronics.liteon.com/upload/download/DS22-2008-0044/LTST-C19HE1WT.pdf")
-		(height 0.36)
+		(height 0.45)
 		(property "Reference" "REF**"
 			(at 0 -2.31 0)
 			(layer "F.SilkS")
@@ -508,7 +508,7 @@
 			(type extruded)
 			(uuid "c485f3ae-4e1c-582e-9f4f-062613da0d43")
 			(hide yes)
-			(overall_height 0.36)
+			(overall_height 0.45)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

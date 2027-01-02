@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "SMD-5-6_3.83x2.79mm"
 		(layer "F.Cu")
-		(height 2.75)
+		(height 2.79)
 		(property "Reference" "REF**"
 			(at 0 -3.81 0)
 			(layer "F.SilkS")
@@ -802,7 +802,7 @@
 			(type extruded)
 			(uuid "2db1847f-4f0d-508d-8f41-c435e099fb62")
 			(hide yes)
-			(overall_height 2.75)
+			(overall_height 2.79)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

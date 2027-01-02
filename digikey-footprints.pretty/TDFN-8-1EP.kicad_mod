@@ -5,7 +5,7 @@
 	(footprint "TDFN-8-1EP"
 		(layer "F.Cu")
 		(descr "file:///C:/Users/alex_wegscheid/Downloads/EST02896_MR25H256-MR25H256A_Combined%20Datasheet_Rev1.4%20020117%20(5).pdf")
-		(height 0.87)
+		(height 0.9)
 		(property "Reference" "REF**"
 			(at 0 -4.25 0)
 			(layer "F.SilkS")
@@ -597,7 +597,7 @@
 			(type extruded)
 			(uuid "44e4ebfd-93af-5b9b-acb6-bf25ca526196")
 			(hide yes)
-			(overall_height 0.87)
+			(overall_height 0.9)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

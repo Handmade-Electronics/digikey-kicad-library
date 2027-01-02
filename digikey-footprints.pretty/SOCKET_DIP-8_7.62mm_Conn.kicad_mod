@@ -5,7 +5,7 @@
 	(footprint "SOCKET_DIP-8_7.62mm_Conn"
 		(layer "F.Cu")
 		(descr "http://www.assmann-wsw.com/fileadmin/datasheets/ASS_0810_CO.pdf")
-		(height 5.1)
+		(height 5.25)
 		(property "Reference" "REF**"
 			(at 4.04 -2.32 0)
 			(layer "F.SilkS")
@@ -1352,7 +1352,7 @@
 			(type extruded)
 			(uuid "15a10344-9ef4-53a4-953c-018d2d1f3bed")
 			(hide yes)
-			(overall_height 5.1)
+			(overall_height 5.25)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

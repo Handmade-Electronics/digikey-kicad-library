@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "ESP32-WROOM-32D"
 		(layer "F.Cu")
-		(height 3.1)
+		(height 3.25)
 		(property "Reference" "REF**"
 			(at 0.01 -16.69 0)
 			(layer "F.SilkS")
@@ -3134,7 +3134,7 @@
 			(type extruded)
 			(uuid "d64a4860-d370-5aa3-8ec4-eedc53380073")
 			(hide yes)
-			(overall_height 3.1)
+			(overall_height 3.25)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

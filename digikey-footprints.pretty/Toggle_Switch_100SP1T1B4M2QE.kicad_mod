@@ -5,7 +5,7 @@
 	(footprint "Toggle_Switch_100SP1T1B4M2QE"
 		(layer "F.Cu")
 		(descr "http://spec_sheets.e-switch.com/specs/T111597.pdf")
-		(height 29.36)
+		(height 29.68)
 		(property "Reference" "REF**"
 			(at 4.84 -4.55 0)
 			(layer "F.SilkS")
@@ -619,7 +619,7 @@
 			(type extruded)
 			(uuid "a995dcf0-cf9e-5bd4-9560-ee1b2148258b")
 			(hide yes)
-			(overall_height 29.36)
+			(overall_height 29.68)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

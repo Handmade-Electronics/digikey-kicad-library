@@ -5,7 +5,7 @@
 	(footprint "USB-C_Rugged_RA_MUSBRM1C1M0"
 		(layer "F.Cu")
 		(descr "https://www.amphenolcanada.com/ProductSearch/Drawings/AC/MUSBRM1C1XX.pdf")
-		(height 7.55)
+		(height 7.8)
 		(property "Reference" "REF**"
 			(at 0 -4.41 0)
 			(layer "F.SilkS")
@@ -2434,7 +2434,7 @@
 			(type extruded)
 			(uuid "f2ac7be2-a666-5dcd-8a55-767c762c0313")
 			(hide yes)
-			(overall_height 7.55)
+			(overall_height 7.8)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

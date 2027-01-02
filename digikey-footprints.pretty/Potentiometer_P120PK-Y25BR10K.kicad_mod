@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "Potentiometer_P120PK-Y25BR10K"
 		(layer "F.Cu")
-		(height 25)
+		(height 25.5)
 		(property "Reference" "REF**"
 			(at 3.7 -17.2 0)
 			(layer "F.SilkS")
@@ -835,7 +835,7 @@
 			(type extruded)
 			(uuid "cfcea5ca-76c0-5e21-a568-e6e6ddc2c96f")
 			(hide yes)
-			(overall_height 25)
+			(overall_height 25.5)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

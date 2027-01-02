@@ -5,7 +5,7 @@
 	(footprint "Switch_Slide_11.6x4mm_EG1218"
 		(layer "F.Cu")
 		(descr "http://spec_sheets.e-switch.com/specs/P040040.pdf")
-		(height 7.4)
+		(height 7.9)
 		(property "Reference" "REF**"
 			(at 2.49 -3.02 0)
 			(layer "F.SilkS")
@@ -556,7 +556,7 @@
 			(type extruded)
 			(uuid "96b95ada-9c49-566c-9e11-b65527f1010b")
 			(hide yes)
-			(overall_height 7.4)
+			(overall_height 7.9)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

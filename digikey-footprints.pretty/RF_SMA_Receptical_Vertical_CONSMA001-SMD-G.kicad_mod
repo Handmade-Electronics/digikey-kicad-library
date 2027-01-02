@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "RF_SMA_Receptical_Vertical_CONSMA001-SMD-G"
 		(layer "F.Cu")
-		(height 10.4)
+		(height 10.53)
 		(property "Reference" "REF**"
 			(at 0.3 -4.8 0)
 			(layer "F.SilkS")
@@ -638,7 +638,7 @@
 			(type extruded)
 			(uuid "241e2e4e-64d7-5fb5-bb4f-d491096c8521")
 			(hide yes)
-			(overall_height 10.4)
+			(overall_height 10.53)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

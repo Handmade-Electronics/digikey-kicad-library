@@ -5,7 +5,7 @@
 	(footprint "Switch_Tactile_SMD_6x6mm_PTS645"
 		(layer "F.Cu")
 		(descr "http://www.ckswitches.com/media/1471/pts645.pdf")
-		(height 4.3)
+		(height 4.4)
 		(property "Reference" "REF**"
 			(at 0 -4.27 0)
 			(layer "F.SilkS")
@@ -578,7 +578,7 @@
 			(type extruded)
 			(uuid "e090a1d6-3709-52e9-80f9-f54090280be9")
 			(hide yes)
-			(overall_height 4.3)
+			(overall_height 4.4)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

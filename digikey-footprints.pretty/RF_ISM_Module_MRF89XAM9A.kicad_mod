@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "RF_ISM_Module_MRF89XAM9A"
 		(layer "F.Cu")
-		(height 1.9)
+		(height 2.03)
 		(property "Reference" "REF**"
 			(at 0 -15.25 0)
 			(layer "F.SilkS")
@@ -1427,7 +1427,7 @@
 			(type extruded)
 			(uuid "956b9ba3-ff92-56e2-9f69-27fda5b288aa")
 			(hide yes)
-			(overall_height 1.9)
+			(overall_height 2.03)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

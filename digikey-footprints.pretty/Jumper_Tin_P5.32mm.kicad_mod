@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "Jumper_Tin_P5.32mm"
 		(layer "F.Cu")
-		(height 2.54)
+		(height 2.79)
 		(property "Reference" "REF**"
 			(at 0 -2.85 0)
 			(layer "F.SilkS")
@@ -469,7 +469,7 @@
 			(type extruded)
 			(uuid "a221f0c2-bd6d-543c-860a-c0c94d749584")
 			(hide yes)
-			(overall_height 2.54)
+			(overall_height 2.79)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

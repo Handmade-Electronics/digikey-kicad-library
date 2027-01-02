@@ -5,7 +5,7 @@
 	(footprint "Trimpot_3.8mmx3.6mm_TC33X-2-103E"
 		(layer "F.Cu")
 		(descr "http://www.bourns.com/docs/Product-Datasheets/TC33.pdf")
-		(height 1.2)
+		(height 1.5)
 		(property "Reference" "REF**"
 			(at 0 -3.54 0)
 			(layer "F.SilkS")
@@ -631,7 +631,7 @@
 			(type extruded)
 			(uuid "756fa7ab-18c3-509a-9d4e-b7c8a636e57a")
 			(hide yes)
-			(overall_height 1.2)
+			(overall_height 1.5)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

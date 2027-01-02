@@ -5,7 +5,7 @@
 	(footprint "Switch_Toggle_ATE1D-2M3-10-Z"
 		(layer "F.Cu")
 		(descr "https://www.nidec-copal-electronics.com/e/catalog/switch/ate.pdf")
-		(height 17.81)
+		(height 18)
 		(property "Reference" "REF**"
 			(at 0.06 -3.53 0)
 			(layer "F.SilkS")
@@ -543,7 +543,7 @@
 			(type extruded)
 			(uuid "e33bb339-9743-56e6-8de8-7f70ec20e4dc")
 			(hide yes)
-			(overall_height 17.81)
+			(overall_height 18)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

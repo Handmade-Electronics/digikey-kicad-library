@@ -5,7 +5,7 @@
 	(footprint "Battery_Holder_Coin_2032_BS-7"
 		(layer "F.Cu")
 		(descr "http://www.memoryprotectiondevices.com/datasheets/BS-7-datasheet.pdf")
-		(height 9)
+		(height 9.5)
 		(property "Reference" "REF**"
 			(at 7.52856 -12.3063 0)
 			(layer "F.SilkS")
@@ -655,7 +655,7 @@
 			(type extruded)
 			(uuid "d381664c-9bed-55a5-93c6-1f2ee0fc5322")
 			(hide yes)
-			(overall_height 9)
+			(overall_height 9.5)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

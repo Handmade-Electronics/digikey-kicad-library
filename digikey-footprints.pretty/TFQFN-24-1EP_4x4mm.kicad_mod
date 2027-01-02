@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "TFQFN-24-1EP_4x4mm"
 		(layer "F.Cu")
-		(height 0.77)
+		(height 1)
 		(property "Reference" "REF**"
 			(at 0 -3.18 0)
 			(layer "F.SilkS")
@@ -1088,7 +1088,7 @@
 			(type extruded)
 			(uuid "9af3ef1c-8115-55da-b6f8-0dde216b7e27")
 			(hide yes)
-			(overall_height 0.77)
+			(overall_height 1)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

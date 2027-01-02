@@ -5,7 +5,7 @@
 	(footprint "USB_Male_A_UP2-AH-1-TH"
 		(layer "F.Cu")
 		(descr "http://www.cui.com/product/resource/up2-ah-th.pdf")
-		(height 3.2)
+		(height 3.6)
 		(property "Reference" "REF**"
 			(at 0.1 -3.975 0)
 			(layer "F.SilkS")
@@ -994,7 +994,7 @@
 			(type extruded)
 			(uuid "0ee143cc-a9db-54b3-ba9c-5573fb7e267d")
 			(hide yes)
-			(overall_height 3.2)
+			(overall_height 3.6)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

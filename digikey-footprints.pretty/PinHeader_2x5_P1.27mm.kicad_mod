@@ -5,7 +5,7 @@
 	(footprint "PinHeader_2x5_P1.27mm"
 		(layer "F.Cu")
 		(descr "https://cdn.amphenol-icc.com/media/wysiwyg/files/drawing/20021121.pdf")
-		(height 4.4)
+		(height 4.95)
 		(property "Reference" "REF**"
 			(at 0 -4.24 0)
 			(layer "F.SilkS")
@@ -1028,7 +1028,7 @@
 			(type extruded)
 			(uuid "64d60f77-a416-5c6b-ba6e-4f66b79d311a")
 			(hide yes)
-			(overall_height 4.4)
+			(overall_height 4.95)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

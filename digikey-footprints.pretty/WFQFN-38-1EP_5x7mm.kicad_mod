@@ -5,7 +5,7 @@
 	(footprint "WFQFN-38-1EP_5x7mm"
 		(layer "F.Cu")
 		(descr "http://cds.linear.com/docs/en/datasheet/4020fd.pdf")
-		(height 0.77)
+		(height 0.8)
 		(property "Reference" "REF**"
 			(at 0 -5.17 0)
 			(layer "F.SilkS")
@@ -1579,7 +1579,7 @@
 			(type extruded)
 			(uuid "365ccc86-fc21-55f3-beb2-7e0182ca154a")
 			(hide yes)
-			(overall_height 0.77)
+			(overall_height 0.8)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

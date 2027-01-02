@@ -5,7 +5,7 @@
 	(footprint "Photodiode_1206"
 		(layer "F.Cu")
 		(descr "http://media.digikey.com/pdf/Data%20Sheets/Lite-On%20PDFs/LTST-C230KFKT_5-24-06.pdf")
-		(height 1.1)
+		(height 1.25)
 		(property "Reference" "REF**"
 			(at 0.1 -2.5 0)
 			(layer "F.SilkS")
@@ -473,7 +473,7 @@
 			(type extruded)
 			(uuid "8f119730-f781-55d3-a5e6-a9dc1b01d275")
 			(hide yes)
-			(overall_height 1.1)
+			(overall_height 1.25)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

@@ -5,7 +5,7 @@
 	(footprint "LED_0805_H0.8mm"
 		(layer "F.Cu")
 		(descr "0805 LED, 0.8 mm high")
-		(height 0.8)
+		(height 0.9)
 		(property "Reference" "REF**"
 			(at 0 -1.84 0)
 			(layer "F.SilkS")
@@ -452,7 +452,7 @@
 			(type extruded)
 			(uuid "2c749ac9-f9ff-5e91-b858-10ff4eadc6a5")
 			(hide yes)
-			(overall_height 0.8)
+			(overall_height 0.9)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

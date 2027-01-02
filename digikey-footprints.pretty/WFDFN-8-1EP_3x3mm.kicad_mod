@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "WFDFN-8-1EP_3x3mm"
 		(layer "F.Cu")
-		(height 0.77)
+		(height 0.8)
 		(property "Reference" "REF**"
 			(at 0 -3.44 0)
 			(layer "F.SilkS")
@@ -560,7 +560,7 @@
 			(type extruded)
 			(uuid "2f530e57-e321-5273-86a4-8ca1445379a7")
 			(hide yes)
-			(overall_height 0.77)
+			(overall_height 0.8)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

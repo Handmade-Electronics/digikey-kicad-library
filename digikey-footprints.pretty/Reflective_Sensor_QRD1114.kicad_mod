@@ -5,7 +5,7 @@
 	(footprint "Reflective_Sensor_QRD1114"
 		(layer "F.Cu")
 		(descr "https://www.fairchildsemi.com/datasheets/QR/QRD1113.pdf")
-		(height 4.65)
+		(height 4.9)
 		(property "Reference" "REF**"
 			(at 3.21 -4.37 180)
 			(layer "F.SilkS")
@@ -584,7 +584,7 @@
 			(type extruded)
 			(uuid "79dfacda-b05d-54ce-ae5c-0272f90df29a")
 			(hide yes)
-			(overall_height 4.65)
+			(overall_height 4.9)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

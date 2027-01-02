@@ -5,7 +5,7 @@
 	(footprint "TO-225AA"
 		(layer "F.Cu")
 		(descr "https://www.fairchildsemi.com/datasheets/KS/KSA1220A.pdf")
-		(height 14)
+		(height 14.2)
 		(property "Reference" "REF**"
 			(at 0 -3.25 0)
 			(layer "F.SilkS")
@@ -461,7 +461,7 @@
 			(type extruded)
 			(uuid "321132bb-5367-514e-9a37-de451d0a2cbe")
 			(hide yes)
-			(overall_height 14)
+			(overall_height 14.2)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

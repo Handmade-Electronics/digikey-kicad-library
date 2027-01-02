@@ -5,7 +5,7 @@
 	(footprint "RF_Module_RXM-433-LR"
 		(layer "F.Cu")
 		(descr "https://www.linxtechnologies.com/wp/wp-content/uploads/rxm-fff-lr.pdf")
-		(height 2.14)
+		(height 2.27)
 		(property "Reference" "REF**"
 			(at 0 -11.9 0)
 			(layer "F.SilkS")
@@ -1704,7 +1704,7 @@
 			(type extruded)
 			(uuid "d97ef048-5302-5667-bdeb-483a726e5cca")
 			(hide yes)
-			(overall_height 2.14)
+			(overall_height 2.27)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

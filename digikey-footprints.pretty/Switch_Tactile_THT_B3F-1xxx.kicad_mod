@@ -5,7 +5,7 @@
 	(footprint "Switch_Tactile_THT_B3F-1xxx"
 		(layer "F.Cu")
 		(descr "http://www.omron.com/ecb/products/pdf/en-b3f.pdf")
-		(height 4.3)
+		(height 4.5)
 		(property "Reference" "REF**"
 			(at 3.2512 -2.2094 0)
 			(layer "F.SilkS")
@@ -625,7 +625,7 @@
 			(type extruded)
 			(uuid "24445c62-bf68-5483-9133-a5792f93b736")
 			(hide yes)
-			(overall_height 4.3)
+			(overall_height 4.5)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "SIM_473080001"
 		(layer "F.Cu")
-		(height 2)
+		(height 2.15)
 		(property "Reference" "REF**"
 			(at 0.925 -15.975 0)
 			(layer "F.SilkS")
@@ -1628,7 +1628,7 @@
 			(type extruded)
 			(uuid "8b4dd504-8974-5a6f-93e7-e45d36739fe1")
 			(hide yes)
-			(overall_height 2)
+			(overall_height 2.15)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

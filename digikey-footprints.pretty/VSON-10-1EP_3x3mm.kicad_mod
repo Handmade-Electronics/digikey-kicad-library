@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "VSON-10-1EP_3x3mm"
 		(layer "F.Cu")
-		(height 0.77)
+		(height 1)
 		(property "Reference" "REF**"
 			(at 0 -3.3 0)
 			(layer "F.SilkS")
@@ -783,7 +783,7 @@
 			(type extruded)
 			(uuid "8df96786-4bbf-532f-88b3-8aa04d2f33fd")
 			(hide yes)
-			(overall_height 0.77)
+			(overall_height 1)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "Reflective_Sensor_QRE1113"
 		(layer "F.Cu")
-		(height 1.6)
+		(height 1.7)
 		(property "Reference" "REF**"
 			(at 1.16 -1.61 0)
 			(layer "F.SilkS")
@@ -721,7 +721,7 @@
 			(type extruded)
 			(uuid "af1641cb-c787-5c37-9d72-f17c4a0f2443")
 			(hide yes)
-			(overall_height 1.6)
+			(overall_height 1.7)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

@@ -5,7 +5,7 @@
 	(footprint "TQFP-64_7x7mm"
 		(layer "F.Cu")
 		(descr "http://www.nuvoton.com/resource-files/DS_NUC100_120%28DN%29_Series_EN_V1.02.pdf")
-		(height 1.5)
+		(height 1.6)
 		(property "Reference" "REF**"
 			(at 0 -5.65 0)
 			(layer "F.SilkS")
@@ -2571,7 +2571,7 @@
 			(type extruded)
 			(uuid "b466f439-9920-5eb5-96e1-46c8eafd8a19")
 			(hide yes)
-			(overall_height 1.5)
+			(overall_height 1.6)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

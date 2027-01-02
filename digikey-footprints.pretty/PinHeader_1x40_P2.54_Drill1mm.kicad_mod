@@ -5,7 +5,7 @@
 	(footprint "PinHeader_1x40_P2.54_Drill1mm"
 		(layer "F.Cu")
 		(descr "https://media.digikey.com/PDF/Data%20Sheets/Sullins%20PDFs/xRxCzzzSxxN-RC_ST_11635-B.pdf")
-		(height 8.54)
+		(height 8.74)
 		(property "Reference" "REF**"
 			(at 49.8 2.2 0)
 			(layer "F.SilkS")
@@ -3387,7 +3387,7 @@
 			(type extruded)
 			(uuid "e979fbda-0b4d-57ee-98c0-be288c5d93c6")
 			(hide yes)
-			(overall_height 8.54)
+			(overall_height 8.74)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

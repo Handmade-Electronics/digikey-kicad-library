@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "Relay_JSM1-12V-5"
 		(layer "F.Cu")
-		(height 16.4)
+		(height 16.8)
 		(property "Reference" "REF**"
 			(at 8.3 -9.275 0)
 			(layer "F.SilkS")
@@ -621,7 +621,7 @@
 			(type extruded)
 			(uuid "b25bbf9a-5601-5be2-908e-ebf65a6161db")
 			(hide yes)
-			(overall_height 16.4)
+			(overall_height 16.8)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

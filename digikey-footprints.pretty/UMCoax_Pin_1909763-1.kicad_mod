@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "UMCoax_Pin_1909763-1"
 		(layer "F.Cu")
-		(height 1.25)
+		(height 1.5)
 		(property "Reference" "REF**"
 			(at 0 -2.49 0)
 			(layer "F.SilkS")
@@ -438,7 +438,7 @@
 			(type extruded)
 			(uuid "ba4cc442-f74a-5e44-92bc-d65b5f0d4f85")
 			(hide yes)
-			(overall_height 1.25)
+			(overall_height 1.5)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

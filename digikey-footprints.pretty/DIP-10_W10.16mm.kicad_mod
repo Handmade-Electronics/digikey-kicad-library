@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "DIP-10_W10.16mm"
 		(layer "F.Cu")
-		(height 8.01)
+		(height 8.3)
 		(property "Reference" "REF**"
 			(at 5.2 -18.07 0)
 			(layer "F.SilkS")
@@ -810,7 +810,7 @@
 			(type extruded)
 			(uuid "7e7728b6-832e-53ae-a834-cd4623d38b48")
 			(hide yes)
-			(overall_height 8.01)
+			(overall_height 8.3)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

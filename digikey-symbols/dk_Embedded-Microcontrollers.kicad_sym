@@ -12318,7 +12318,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:DIP-40_W15.24mm"
+		(property "Footprint" "digikey-footprints:DIP-40_W15.24mm_H4.83mm"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12462,7 +12462,7 @@
 			)
 		)
 		(associated_footprints
-			(footprint "digikey-footprints:DIP-40_W15.24mm")
+			(footprint "digikey-footprints:DIP-40_W15.24mm_H4.83mm")
 		)
 		(symbol "PIC16F877A-I_P_0_1"
 			(rectangle

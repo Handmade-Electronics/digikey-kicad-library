@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "USB_Micro_B_Male_UJ2-MIBH-4-SMT-TR"
 		(layer "F.Cu")
-		(height 2.45)
+		(height 2.86)
 		(property "Reference" "REF**"
 			(at 4.01 -5.64 0)
 			(layer "F.SilkS")
@@ -1124,7 +1124,7 @@
 			(type extruded)
 			(uuid "ee31c8c9-0029-5141-85d6-b47036166e89")
 			(hide yes)
-			(overall_height 2.45)
+			(overall_height 2.86)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

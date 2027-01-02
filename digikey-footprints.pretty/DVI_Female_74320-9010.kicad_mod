@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "DVI_Female_74320-9010"
 		(layer "F.Cu")
-		(height 9.91)
+		(height 10.16)
 		(property "Reference" "REF**"
 			(at 14.225 -8.35 0)
 			(layer "F.SilkS")
@@ -2769,7 +2769,7 @@
 			(type extruded)
 			(uuid "7928c7eb-184e-5eb9-8d9a-891381945523")
 			(hide yes)
-			(overall_height 9.91)
+			(overall_height 10.16)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

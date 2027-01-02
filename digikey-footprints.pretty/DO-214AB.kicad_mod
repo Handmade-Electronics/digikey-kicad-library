@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "DO-214AB"
 		(layer "F.Cu")
-		(height 2.31)
+		(height 2.5)
 		(property "Reference" "REF**"
 			(at 0 -3.83 0)
 			(layer "F.SilkS")
@@ -542,7 +542,7 @@
 			(type extruded)
 			(uuid "e9bcdc00-9c66-5655-a719-48f6558f224f")
 			(hide yes)
-			(overall_height 2.31)
+			(overall_height 2.5)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

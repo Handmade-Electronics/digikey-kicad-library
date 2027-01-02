@@ -5,7 +5,7 @@
 	(footprint "TO-92-3-135AR"
 		(layer "F.Cu")
 		(descr "onsemi TO-92 case 135AR, bent leads, 2.4 to 2.8 mm spacing. Same pads as TO-92-3_Formed_Leads; correct both together. https://www.onsemi.com/download/data-sheet/pdf/2n7000ta-d.pdf")
-		(height 7.3)
+		(height 8.77)
 		(property "Reference" "REF**"
 			(at 2.6 -3.35 0)
 			(layer "F.SilkS")
@@ -357,7 +357,7 @@
 			(type extruded)
 			(uuid "25fb15c6-af69-59fe-a311-5af99e81ba9e")
 			(hide yes)
-			(overall_height 7.3)
+			(overall_height 8.77)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

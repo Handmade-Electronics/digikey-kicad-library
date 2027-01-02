@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "Particle_Photon"
 		(layer "F.Cu")
-		(height 6.34)
+		(height 6.86)
 		(property "Reference" "REF**"
 			(at 8.975 -35.15 0)
 			(layer "F.SilkS")
@@ -2606,7 +2606,7 @@
 			(type extruded)
 			(uuid "bd20391b-8230-51e3-a528-380bcf2bfec2")
 			(hide yes)
-			(overall_height 6.34)
+			(overall_height 6.86)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

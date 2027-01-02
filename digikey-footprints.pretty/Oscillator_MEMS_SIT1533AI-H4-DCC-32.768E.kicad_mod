@@ -5,7 +5,7 @@
 	(footprint "Oscillator_MEMS_SIT1533AI-H4-DCC-32.768E"
 		(layer "F.Cu")
 		(descr "https://www.sitime.com/products/datasheets/sit1533/SiT1533-datasheet.pdf")
-		(height 0.56)
+		(height 0.6)
 		(property "Reference" "REF**"
 			(at 0 -2 0)
 			(layer "F.SilkS")
@@ -483,7 +483,7 @@
 			(type extruded)
 			(uuid "58461095-f413-57a7-95cb-c28a4153de62")
 			(hide yes)
-			(overall_height 0.56)
+			(overall_height 0.6)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

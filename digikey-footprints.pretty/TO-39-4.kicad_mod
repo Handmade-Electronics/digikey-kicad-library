@@ -5,7 +5,7 @@
 	(footprint "TO-39-4"
 		(layer "F.Cu")
 		(descr "file:///C:/Users/alex_wegscheid/Downloads/MLX90614-Datasheet-Melexis%20(2).pdf")
-		(height 4.1)
+		(height 4.25)
 		(property "Reference" "REF**"
 			(at 2.5 -8.75 0)
 			(layer "F.SilkS")
@@ -364,7 +364,7 @@
 			(type extruded)
 			(uuid "f09da49e-890f-5016-8986-41795ff378fc")
 			(hide yes)
-			(overall_height 4.1)
+			(overall_height 4.25)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

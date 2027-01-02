@@ -5,7 +5,7 @@
 	(footprint "USB_Micro_B_Female_10118192"
 		(layer "F.Cu")
 		(descr "http://portal.fciconnect.com/Comergent//fci/drawing/10118192.pdf")
-		(height 2.63)
+		(height 3.08)
 		(property "Reference" "REF**"
 			(at 0 -5 0)
 			(layer "F.SilkS")
@@ -1356,7 +1356,7 @@
 			(type extruded)
 			(uuid "0022b662-41c3-528d-8781-8caeb4b3f289")
 			(hide yes)
-			(overall_height 2.63)
+			(overall_height 3.08)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

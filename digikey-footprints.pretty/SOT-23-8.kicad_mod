@@ -5,7 +5,7 @@
 	(footprint "SOT-23-8"
 		(layer "F.Cu")
 		(descr "http://www.ti.com/lit/ds/symlink/ina219.pdf")
-		(height 1.2)
+		(height 1.45)
 		(property "Reference" "REF**"
 			(at 0.025 -3.725 0)
 			(layer "F.SilkS")
@@ -643,7 +643,7 @@
 			(type extruded)
 			(uuid "257c7971-d5b9-5989-a69c-cfb6d2cf16d0")
 			(hide yes)
-			(overall_height 1.2)
+			(overall_height 1.45)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

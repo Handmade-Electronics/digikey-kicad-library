@@ -5,7 +5,7 @@
 	(footprint "USB-C_Female_12401X"
 		(layer "F.Cu")
 		(descr "https://media.digikey.com/pdf/Data%20Sheets/Amphenol%20PDFs/12401610E4%232A_Dwg.pdf")
-		(height 3.28)
+		(height 3.53)
 		(property "Reference" "REF**"
 			(at 0 -2.31 0)
 			(layer "F.SilkS")
@@ -2240,7 +2240,7 @@
 			(type extruded)
 			(uuid "5ab7ff55-f7e1-5a00-9cc8-30d97252dd9c")
 			(hide yes)
-			(overall_height 3.28)
+			(overall_height 3.53)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

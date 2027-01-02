@@ -5,7 +5,7 @@
 	(footprint "PushButton_Round_D12mm_THT_KS-01Q-01"
 		(layer "F.Cu")
 		(descr "http://spec_sheets.e-switch.com/specs/29-KS01Q01.pdf")
-		(height 14.35)
+		(height 14.55)
 		(property "Reference" "REF**"
 			(at 2.5 -9.76 0)
 			(layer "F.SilkS")
@@ -451,7 +451,7 @@
 			(type extruded)
 			(uuid "589a945f-013c-5204-b893-6b246b66ae05")
 			(hide yes)
-			(overall_height 14.35)
+			(overall_height 14.55)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "LED_0805"
 		(layer "F.Cu")
-		(height 1.1)
+		(height 1.2)
 		(property "Reference" "REF**"
 			(at 0 -1.84 0)
 			(layer "F.SilkS")
@@ -451,7 +451,7 @@
 			(type extruded)
 			(uuid "bf75dc46-9973-5fb3-8aa6-c7417e283489")
 			(hide yes)
-			(overall_height 1.1)
+			(overall_height 1.2)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

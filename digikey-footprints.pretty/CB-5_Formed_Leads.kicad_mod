@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "CB-5_Formed_Leads"
 		(layer "F.Cu")
-		(height 7)
+		(height 7.1)
 		(property "Reference" "REF**"
 			(at 0.06 -6.21 0)
 			(layer "F.SilkS")
@@ -901,7 +901,7 @@
 			(type extruded)
 			(uuid "a1c8b907-d037-5a83-aca6-1471b7bb2867")
 			(hide yes)
-			(overall_height 7)
+			(overall_height 7.1)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

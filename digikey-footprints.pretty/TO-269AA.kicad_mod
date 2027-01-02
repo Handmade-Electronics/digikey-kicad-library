@@ -5,7 +5,7 @@
 	(footprint "TO-269AA"
 		(layer "F.Cu")
 		(descr "http://www.mccsemi.com/up_pdf/MB05S-MB10S(MBS-1).pdf")
-		(height 2.65)
+		(height 2.9)
 		(property "Reference" "REF**"
 			(at 0 -5.5 0)
 			(layer "F.SilkS")
@@ -604,7 +604,7 @@
 			(type extruded)
 			(uuid "d8519b33-3531-575c-acc9-f51ca629c631")
 			(hide yes)
-			(overall_height 2.65)
+			(overall_height 2.9)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

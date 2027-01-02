@@ -5,7 +5,7 @@
 	(footprint "LSSOP-24_W5.6mm"
 		(layer "F.Cu")
 		(descr "file:///C:/Users/alex_wegscheid/Downloads/TB6612FNG_datasheet_en_20141001%20(7).pdf")
-		(height 1.41)
+		(height 1.6)
 		(property "Reference" "REF**"
 			(at 0 -6 0)
 			(layer "F.SilkS")
@@ -2782,7 +2782,7 @@
 			(type extruded)
 			(uuid "c379b497-d3bc-593f-95b8-cd28a74ab3c1")
 			(hide yes)
-			(overall_height 1.41)
+			(overall_height 1.6)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

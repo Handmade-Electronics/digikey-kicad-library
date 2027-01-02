@@ -5,7 +5,7 @@
 	(footprint "WQFN-16-1EP_4x4mm"
 		(layer "F.Cu")
 		(descr "http://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT230X.pdf")
-		(height 0.75)
+		(height 0.8)
 		(property "Reference" "REF**"
 			(at 0 -4 0)
 			(layer "F.SilkS")
@@ -664,7 +664,7 @@
 			(type extruded)
 			(uuid "ccfe27ac-7976-597c-b406-5b731a96054f")
 			(hide yes)
-			(overall_height 0.75)
+			(overall_height 0.8)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

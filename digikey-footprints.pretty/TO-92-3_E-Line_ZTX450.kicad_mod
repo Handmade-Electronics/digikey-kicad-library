@@ -5,7 +5,7 @@
 	(footprint "TO-92-3_E-Line_ZTX450"
 		(layer "F.Cu")
 		(descr "E-Line package, Diodes Incorporated ZTX450")
-		(height 5.9)
+		(height 6.51)
 		(property "Reference" "REF**"
 			(at 1.27 -3.35 0)
 			(layer "F.SilkS")
@@ -432,7 +432,7 @@
 			(type extruded)
 			(uuid "12c201e2-eeb6-50a6-854e-5e438265e0c3")
 			(hide yes)
-			(overall_height 5.9)
+			(overall_height 6.51)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

@@ -5,7 +5,7 @@
 	(footprint "Headphone_Jack_2.5mm_SJ1-2503A"
 		(layer "F.Cu")
 		(descr "http://www.cui.com/product/resource/sj1-2503a.pdf")
-		(height 5)
+		(height 5.3)
 		(property "Reference" "REF**"
 			(at 0 -4 0)
 			(layer "F.SilkS")
@@ -565,7 +565,7 @@
 			(type extruded)
 			(uuid "7493a7ca-5c27-587f-ae95-86532cba3764")
 			(hide yes)
-			(overall_height 5)
+			(overall_height 5.3)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

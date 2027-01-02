@@ -5,7 +5,7 @@
 	(footprint "PinHeader_2x7_P2mm_SMD"
 		(layer "F.Cu")
 		(descr "http://www.molex.com/pdm_docs/sd/878322620_sd.pdf")
-		(height 7.6)
+		(height 7.8)
 		(property "Reference" "REF**"
 			(at 0 -4.45 0)
 			(layer "F.SilkS")
@@ -1871,7 +1871,7 @@
 			(type extruded)
 			(uuid "a046c00d-8b4a-55ee-91c1-b1e211ce65e3")
 			(hide yes)
-			(overall_height 7.6)
+			(overall_height 7.8)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

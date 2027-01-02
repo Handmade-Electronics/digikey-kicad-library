@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "RF_SMA_Vertical_5-1814832-1"
 		(layer "F.Cu")
-		(height 9.5)
+		(height 9.7)
 		(property "Reference" "REF**"
 			(at 0.375 -4.8 0)
 			(layer "F.SilkS")
@@ -752,7 +752,7 @@
 			(type extruded)
 			(uuid "f20a55c5-162e-5d55-ba23-bf6e6314e546")
 			(hide yes)
-			(overall_height 9.5)
+			(overall_height 9.7)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

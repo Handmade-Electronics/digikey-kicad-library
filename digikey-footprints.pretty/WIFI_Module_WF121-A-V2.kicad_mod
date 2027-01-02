@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "WIFI_Module_WF121-A-V2"
 		(layer "F.Cu")
-		(height 2.1)
+		(height 2.3)
 		(property "Reference" "REF**"
 			(at 0 -15.75 0)
 			(layer "F.SilkS")
@@ -2257,7 +2257,7 @@
 			(type extruded)
 			(uuid "89b27281-aae8-5411-ba66-0086ce35e24a")
 			(hide yes)
-			(overall_height 2.1)
+			(overall_height 2.3)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

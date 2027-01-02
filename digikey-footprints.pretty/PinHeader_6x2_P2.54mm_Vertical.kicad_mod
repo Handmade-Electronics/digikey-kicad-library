@@ -5,7 +5,7 @@
 	(footprint "PinHeader_6x2_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(descr "http://portal.fciconnect.com/Comergent//fci/drawing/68020.pdf")
-		(height 8.54)
+		(height 8.58)
 		(property "Reference" "REF**"
 			(at 1.35 -2.93 0)
 			(layer "F.SilkS")
@@ -1094,7 +1094,7 @@
 			(type extruded)
 			(uuid "4a9211da-caf2-573b-86a0-ba126a0c04c0")
 			(hide yes)
-			(overall_height 8.54)
+			(overall_height 8.58)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

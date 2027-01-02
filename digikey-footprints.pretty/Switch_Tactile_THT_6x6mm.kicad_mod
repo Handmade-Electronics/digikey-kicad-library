@@ -5,7 +5,7 @@
 	(footprint "Switch_Tactile_THT_6x6mm"
 		(layer "F.Cu")
 		(descr "http://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1825910&DocType=Customer+Drawing&DocLang=English")
-		(height 5)
+		(height 5.3)
 		(property "Reference" "REF**"
 			(at 3.81 -2.3368 0)
 			(layer "F.SilkS")
@@ -606,7 +606,7 @@
 			(type extruded)
 			(uuid "d2036382-fdb2-5411-8eea-94e6c0185cbd")
 			(hide yes)
-			(overall_height 5)
+			(overall_height 5.3)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

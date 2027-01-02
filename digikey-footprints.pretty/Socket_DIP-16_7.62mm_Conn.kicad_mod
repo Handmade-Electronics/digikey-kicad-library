@@ -5,7 +5,7 @@
 	(footprint "Socket_DIP-16_7.62mm_Conn"
 		(layer "F.Cu")
 		(descr "http://www.assmann-wsw.com/fileadmin/datasheets/ASS_0810_CO.pdf")
-		(height 5.1)
+		(height 5.25)
 		(property "Reference" "REF**"
 			(at 4.04 -2.32 0)
 			(layer "F.SilkS")
@@ -2290,7 +2290,7 @@
 			(type extruded)
 			(uuid "7840966c-a52e-55de-b2f9-b053eee261a4")
 			(hide yes)
-			(overall_height 5.1)
+			(overall_height 5.25)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

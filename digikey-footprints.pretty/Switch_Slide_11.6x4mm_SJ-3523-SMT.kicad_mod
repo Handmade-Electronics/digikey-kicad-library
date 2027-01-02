@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "Switch_Slide_11.6x4mm_SJ-3523-SMT"
 		(layer "F.Cu")
-		(height 5)
+		(height 5.5)
 		(property "Reference" "REF**"
 			(at 1.6 -6.25 0)
 			(layer "F.SilkS")
@@ -707,7 +707,7 @@
 			(type extruded)
 			(uuid "7fa938ef-9147-5a67-a284-5e30236a93ce")
 			(hide yes)
-			(overall_height 5)
+			(overall_height 5.5)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

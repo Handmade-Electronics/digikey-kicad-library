@@ -5,7 +5,7 @@
 	(footprint "Altimeter_MS580314BA"
 		(layer "F.Cu")
 		(descr "http://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=MS5803-14BA&DocType=Data+Sheet&DocLang=English")
-		(height 2.88)
+		(height 3.23)
 		(property "Reference" "REF**"
 			(at 0 -4.32 0)
 			(layer "F.SilkS")
@@ -663,7 +663,7 @@
 			(type extruded)
 			(uuid "ac2a1254-b84c-5f2a-bed5-ab944eece53a")
 			(hide yes)
-			(overall_height 2.88)
+			(overall_height 3.23)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

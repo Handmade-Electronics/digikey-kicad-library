@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "Barrel_Jack_5.5mmODx2.1mmID_PJ-102A"
 		(layer "F.Cu")
-		(height 10.7)
+		(height 11.2)
 		(property "Reference" "REF**"
 			(at 0 -12.1 0)
 			(layer "F.SilkS")
@@ -563,7 +563,7 @@
 			(type extruded)
 			(uuid "15553a48-b93f-5c5b-9c27-d6d1b8c78566")
 			(hide yes)
-			(overall_height 10.7)
+			(overall_height 11.2)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

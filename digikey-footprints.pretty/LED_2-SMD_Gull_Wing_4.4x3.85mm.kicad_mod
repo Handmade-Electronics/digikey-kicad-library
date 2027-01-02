@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "LED_2-SMD_Gull_Wing_4.4x3.85mm"
 		(layer "F.Cu")
-		(height 1.17)
+		(height 1.2)
 		(property "Reference" "REF**"
 			(at 0 -3 0)
 			(layer "F.SilkS")
@@ -587,7 +587,7 @@
 			(type extruded)
 			(uuid "54e040ed-602e-570c-85c7-ac37586e1027")
 			(hide yes)
-			(overall_height 1.17)
+			(overall_height 1.2)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

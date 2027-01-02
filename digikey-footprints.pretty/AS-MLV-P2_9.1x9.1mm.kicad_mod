@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "AS-MLV-P2_9.1x9.1mm"
 		(layer "F.Cu")
-		(height 4.55)
+		(height 4.73)
 		(property "Reference" "REF**"
 			(at 0 -6.24 0)
 			(layer "F.SilkS")
@@ -528,7 +528,7 @@
 			(type extruded)
 			(uuid "5f299d67-be2d-55aa-a3e9-bdb8fc627401")
 			(hide yes)
-			(overall_height 4.55)
+			(overall_height 4.73)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

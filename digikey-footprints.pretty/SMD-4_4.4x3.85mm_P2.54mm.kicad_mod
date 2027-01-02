@@ -5,7 +5,7 @@
 	(footprint "SMD-4_4.4x3.85mm_P2.54mm"
 		(layer "F.Cu")
 		(descr "http://optoelectronics.liteon.com/upload/download/DS70-2001-010/LTV-356T%20series%20201610.pdf")
-		(height 2.11)
+		(height 2.4)
 		(property "Reference" "REF**"
 			(at 0 -3.31 0)
 			(layer "F.SilkS")
@@ -757,7 +757,7 @@
 			(type extruded)
 			(uuid "5bebede2-e06a-5847-8514-e54ed69c8ce0")
 			(hide yes)
-			(overall_height 2.11)
+			(overall_height 2.4)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

@@ -5,7 +5,7 @@
 	(footprint "WSON-8_2x2mm"
 		(layer "F.Cu")
 		(descr "http://www.ti.com/lit/ds/symlink/drv8837.pdf")
-		(height 0.77)
+		(height 0.8)
 		(property "Reference" "REF**"
 			(at 0 -2.61 0)
 			(layer "F.SilkS")
@@ -605,7 +605,7 @@
 			(type extruded)
 			(uuid "3b20aa0e-7026-5506-9d2f-0eb0850ad447")
 			(hide yes)
-			(overall_height 0.77)
+			(overall_height 0.8)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

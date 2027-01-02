@@ -5,7 +5,7 @@
 	(footprint "RJ45_Female_RB1-125BAG1A"
 		(layer "F.Cu")
 		(descr "https://www.shopwiznet.com/index.php/lanotattachments/download/file/id/95/store/1/")
-		(height 14.3)
+		(height 15.11)
 		(property "Reference" "REF**"
 			(at 4.93 -5.72 0)
 			(layer "F.SilkS")
@@ -1778,7 +1778,7 @@
 			(type extruded)
 			(uuid "4b5a03f3-831a-54b6-b2be-393088ee8e39")
 			(hide yes)
-			(overall_height 14.3)
+			(overall_height 15.11)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

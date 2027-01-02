@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "Switch_Tactile_SMD_B3U-1000P"
 		(layer "F.Cu")
-		(height 1.6)
+		(height 1.75)
 		(property "Reference" "REF**"
 			(at 0 -2.7 0)
 			(layer "F.SilkS")
@@ -492,7 +492,7 @@
 			(type extruded)
 			(uuid "cd7a8e56-f7d6-5bd4-9f39-30d26222afe0")
 			(hide yes)
-			(overall_height 1.6)
+			(overall_height 1.75)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

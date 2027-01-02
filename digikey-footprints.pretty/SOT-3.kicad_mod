@@ -5,7 +5,7 @@
 	(footprint "SOT-3"
 		(layer "F.Cu")
 		(descr "http://www.ti.com/lit/ds/symlink/tpd2eusb30.pdf")
-		(height 0.5)
+		(height 0.55)
 		(property "Reference" "REF**"
 			(at -0.025 -3.075 0)
 			(layer "F.SilkS")
@@ -426,7 +426,7 @@
 			(type extruded)
 			(uuid "a2a7d0ad-6001-5dce-9cf2-011944c1f71a")
 			(hide yes)
-			(overall_height 0.5)
+			(overall_height 0.55)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

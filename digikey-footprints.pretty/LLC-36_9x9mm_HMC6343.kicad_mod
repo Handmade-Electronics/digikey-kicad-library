@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "LLC-36_9x9mm_HMC6343"
 		(layer "F.Cu")
-		(height 1.89)
+		(height 2.02)
 		(property "Reference" "REF**"
 			(at -0.01 -5.87 0)
 			(layer "F.SilkS")
@@ -1430,7 +1430,7 @@
 			(type extruded)
 			(uuid "83d6b03a-14a0-5617-a8ac-de8012da58bd")
 			(hide yes)
-			(overall_height 1.89)
+			(overall_height 2.02)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

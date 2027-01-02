@@ -5,7 +5,7 @@
 	(footprint "SSOP-20_W3.9mm"
 		(layer "F.Cu")
 		(descr "http://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT231X.pdf")
-		(height 1.63)
+		(height 1.75)
 		(property "Reference" "REF**"
 			(at 0 -6 0)
 			(layer "F.SilkS")
@@ -1045,7 +1045,7 @@
 			(type extruded)
 			(uuid "466e67cf-c880-5446-b379-886ad0494f4a")
 			(hide yes)
-			(overall_height 1.63)
+			(overall_height 1.75)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

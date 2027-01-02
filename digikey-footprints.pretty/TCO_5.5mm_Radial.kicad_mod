@@ -5,7 +5,7 @@
 	(footprint "TCO_5.5mm_Radial"
 		(layer "F.Cu")
 		(descr "http://optoelectronics.liteon.com/upload/download/DS20-2000-343/1CHKxKNN.pdf")
-		(height 25)
+		(height 26.5)
 		(property "Reference" "REF**"
 			(at 2.75 -6 0)
 			(layer "F.SilkS")
@@ -444,7 +444,7 @@
 			(type extruded)
 			(uuid "96759a42-34db-5e53-aa45-27fc2ed31ce8")
 			(hide yes)
-			(overall_height 25)
+			(overall_height 26.5)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

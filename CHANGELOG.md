@@ -2,7 +2,7 @@
 
 This fork is maintained by Handmade Electronics. It is not an official DigiKey release.
 
-New to our version names, such as v10-HE.2.1? See [what the version name means](README.md#what-the-version-name-means).
+New to our version names, such as v10-HE.3.1? See [what the version name means](README.md#what-the-version-name-means).
 
 Not sure what a word means, such as "via" or "courtyard"? See the [definitions](DEFINITIONS.md).
 
@@ -10,11 +10,12 @@ Each section shows only what changed since the version before it. If you're movi
 
 **Contents**
 
-- [v11-rc1-HE.3.0](#v11-rc1-he30)
-- [v10-HE.3.0](#v10-he30)
-  - [🟠 May not fit or solder well](#-may-not-fit-or-solder-well)
+- [v11-rc1-HE.3.1](#v11-rc1-he31)
+- [v10-HE.3.1](#v10-he31)
   - [🟡 Minor](#-minor)
   - [Added](#added)
+- [v11-rc1-HE.3.0](#v11-rc1-he30)
+- [v10-HE.3.0](#v10-he30)
 - [v10-HE.2.1](#v10-he21)
 - [v10-HE.2.0](#v10-he20)
 - [v10-HE.1.0](#v10-he10)
@@ -35,6 +36,189 @@ Changes are listed with the most serious first:
 Compare your board with the entry below. To bring in the correction, use
 *Tools → Update Symbols from Library* in the schematic editor, then
 *Update PCB from Schematic* and *Tools → Update Footprints from Library* in the board editor.
+
+---
+
+## v11-rc1-HE.3.1
+
+Compared with v11-rc1-HE.3.0.
+
+**This is a test version for KiCad 11.** It was made with KiCad 11 release candidate 1. KiCad 10 cannot open these symbols and footprints.
+
+**It has the same parts, pads, holes and corrections as v10-HE.3.1,** which are listed in the next section. Only the part heights below are extra. KiCad 10 files do not store a part height.
+
+#### Part heights checked against datasheets
+
+- **476 of the 507 footprints** now have a height from a datasheet. In the last release it was 117 of 504.
+- **The stored height is the largest one the datasheet allows,** or the height of our 3D model if that is taller.
+- **217 footprints have a greater height than before.** None has a lower one.
+- **31 footprints still use only the height of our 3D model,** because we found no height in a datasheet. If clearance is tight, measure the part.
+
+[part-heights.csv](part-heights.csv) lists every height, and the datasheet and page it comes from.
+
+---
+
+## v10-HE.3.1
+
+Compared with v10-HE.3.0.
+
+This release corrects 3D models, mostly for DIP chips. **No pads or holes changed,** so boards you already made are not affected. It has the same 1,073 parts as before.
+
+**Does your board fit under a lid?** The DIP chips were drawn too low. Check the space above them again.
+
+### 🟡 Minor
+
+#### 3D models corrected
+
+| Part | Footprint | What was wrong, and what it is now | Checked against |
+|---|---|---|---|
+| 2000-1-2-41-00-BK | HDMI_A_Female_2000-1-2-41-00-BK | Silver, box-shaped shell and flat pegs. Redrawn in the right shape, with a gold shell. It is 6.2 mm high, measured on the drawing, which prints no height | CnC Tech drawing 2000-1-2-41-00-BK, rev A1, page 1 |
+| LT3748EMS#PBF | TFSOP-12-16_W3.00mm | 16 legs and 0.95 mm high. Now 12 legs, as on the real chip, and 1.10 mm high | LT3748 datasheet, page 32, drawing 05-08-1847 Rev B |
+| MC7805BDTRKG | TO-252-3 | The middle leg reached the board, where it has no pad. Now it is cut short. The metal tab now has angled corners and is 5.02 mm wide instead of 5.40 mm | onsemi MC7800/D, rev. 29, page 26, case 369C |
+
+#### 3D model of DIP chips too low
+
+Every model was 3.68 mm high. Each one now has the thickest body and the smallest gap under the chip that the datasheet allows. Chips that share a footprint share a model, so it follows the chip with the thickest body.
+
+The "highest allowed" column is the most the chip may stand above the board. It can be more than the model, because a chip does not always sit fully down.
+
+| Part | Footprint | Old → new model height | Highest allowed | Checked against |
+|---|---|---|---|---|
+| 4N25 | DIP-6_W7.62mm | 3.68 → 4.50 mm | 4.50 mm | Lite-On DS-70-99-0010, rev. C, page 3 |
+| 4N35 | DIP-6_W7.62mm | 3.68 → 4.50 mm | 4.50 mm | Lite-On DS-70-99-0012, rev. E, page 4 |
+| 6N137 | DIP-8_W7.62mm | 3.68 → 5.33 mm | 4.50 mm | Lite-On 6N137 datasheet, page 2 |
+| AD595AQ | DIP-14_W3mm | 3.68 → 5.33 mm | 5.28 mm | Analog Devices AD594/AD595 datasheet, rev. C, page 8 |
+| AD620ANZ | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.33 mm | Analog Devices AD620 datasheet, rev. H, page 19 |
+| AD623ANZ | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.33 mm | Analog Devices AD623 datasheet, rev. G, page 31 |
+| AD736JNZ | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.33 mm | Analog Devices AD736 datasheet, rev. H, page 18 |
+| ATMEGA328-PU | DIP-28_W7.62mm | 3.68 → 4.19 mm | 5.08 mm | Microchip DS40002061B, page 644 |
+| ATMEGA328P-PU | DIP-28_W7.62mm | 3.68 → 4.19 mm | 5.08 mm | Microchip DS40002061B, page 644 |
+| ATTINY45-20PU | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.33 mm | Atmel ATtiny85 datasheet, 2586Q, page 207 |
+| ATTINY84A-PU | DIP-14_W3mm | 3.68 → 5.33 mm | 5.33 mm | Atmel ATtiny84A datasheet, 8183FS, page 15 |
+| ATTINY85-20PU | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.33 mm | Atmel ATtiny85 datasheet, 2586Q, page 207 |
+| CD14538BE | DIP-16_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SCHS093C, page 21 |
+| CD40106BE | DIP-14_W3mm | 3.68 → 5.33 mm | 5.08 mm | TI SCHS097F, page 31 |
+| CD4011BE | DIP-14_W3mm | 3.68 → 5.33 mm | 5.08 mm | TI SCHS021D, page 19 |
+| CD4013BE | DIP-14_W3mm | 3.68 → 5.33 mm | 5.08 mm | TI SCHS023E, page 27 |
+| CD4050BE | DIP-16_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SCHS046L, page 38 |
+| CD4052BE | DIP-16_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SCHS047O, page 35 |
+| CD4053BE | DIP-16_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SCHS047O, page 35 |
+| CD4093BE | DIP-14_W3mm | 3.68 → 5.33 mm | 5.08 mm | TI SCHS115D, page 13 |
+| CD74HC4051E | DIP-16_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SCHS122O, page 49 |
+| DS1307+ | DIP-8_W7.62mm | 3.68 → 5.33 mm | Not found | No package drawing found. Same model as the other chips on this footprint |
+| H11L1M | DIP-6_W7.62mm | 3.68 → 4.50 mm | 5.08 mm | onsemi H11L1M datasheet, rev. 4, page 6 |
+| ICL7107CPLZ | DIP-40_W15.24mm | 3.68 → 5.34 mm | 6.35 mm | Renesas FN3082, rev. 10, page 16 |
+| ICM7555IPAZ | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.33 mm | Renesas FN2867, rev. 10, page 11 |
+| IR2110PBF | DIP-14_W3mm | 3.68 → 5.33 mm | 5.33 mm | International Rectifier PD60147, rev. V, page 16 |
+| L293D | DIP-16_W7.62mm | 3.68 → 5.33 mm | Not found | No package drawing found. Same model as the other chips on this footprint |
+| L293DNE | DIP-16_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SLRS007C, page 15 |
+| LF356N/NOPB | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SNOSBH0D, page 46 |
+| LM2907N-8/NOPB | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SNAS555D, page 42 |
+| LM2917N/NOPB | DIP-14_W3mm | 3.68 → 5.33 mm | 5.08 mm | TI SNAS555D, page 43 |
+| LM311N/NOPB | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SNOSBJ1E, page 33 |
+| LM311P | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SLCS007K, page 38 |
+| LM324AN | DIP-14_W3mm | 3.68 → 5.33 mm | 5.08 mm | TI SLOS066AE, page 61 |
+| LM324N | DIP-14_W3mm | 3.68 → 5.33 mm | 5.08 mm | Fairchild LM324 datasheet, rev. 1.0.9, page 10 |
+| LM324N | DIP-14_W3mm | 3.68 → 5.33 mm | 5.08 mm | TI SLOS066AE, page 61 |
+| LM331N/NOPB | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SNOSBI2C, page 23 |
+| LM339AN | DIP-14_W3mm | 3.68 → 5.33 mm | 5.08 mm | TI SLCS006Z, page 44 |
+| LM339N | DIP-14_W3mm | 3.68 → 5.33 mm | 5.08 mm | Fairchild LM339 datasheet, rev. 1.0.5, page 7 |
+| LM339N | DIP-14_W3mm | 3.68 → 5.33 mm | 5.08 mm | TI SLCS006Z, page 44 |
+| LM358AN | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | Fairchild LM358 datasheet, rev. 1.0.3, page 10 |
+| LM358N | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | Fairchild LM358 datasheet, rev. 1.0.3, page 10 |
+| LM358P | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SLOS068AB, page 59 |
+| LM386N-1/NOPB | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SNAS545D, page 33 |
+| LM386N-3/NOPB | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SNAS545D, page 33 |
+| LM386N-4/NOPB | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SNAS545D, page 33 |
+| LM393N | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.33 mm | onsemi LM393/D, rev. 35, page 9 |
+| LM555CN/NOPB | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SNAS548D, page 28 |
+| LM741CN/NOPB | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SNOSC25D, page 17 |
+| LMC6482IN/NOPB | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SNOS674J, page 48 |
+| LTV-817 | DIP-4_W7.62mm | 3.68 → 4.50 mm | 4.50 mm | Lite-On DS-70-96-0016, rev. O, page 3 |
+| LTV-847 | DIP-16_W7.62mm | 3.68 → 5.33 mm | Not found | No package drawing found. Same model as the other chips on this footprint |
+| MAX232N | DIP-16_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SLLS047N, page 26 |
+| MAX3232CPE+ | DIP-16_W7.62mm | 3.68 → 5.33 mm | Not found | No package drawing found. Same model as the other chips on this footprint |
+| MCP23008-E/P | DIP-18_W7.62mm | 3.68 → 5.33 mm | Not found | No package drawing found. Same model as the other chips on this footprint |
+| MCP23017-E/SP | DIP-28_W7.62mm | 3.68 → 4.19 mm | 5.08 mm | Microchip DS20001952C, page 33 |
+| MCP23018-E/SP | DIP-28_W7.62mm | 3.68 → 4.19 mm | 5.08 mm | Microchip DS22103A, page 48 |
+| MCP3008-I/P | DIP-16_W7.62mm | 3.68 → 5.33 mm | Not found | No package drawing found. Same model as the other chips on this footprint |
+| MCP6002-I/P | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.33 mm | Microchip DS20001733L, page 30 |
+| MCP6004-I/P | DIP-14_W3mm | 3.68 → 5.33 mm | Not found | No package drawing found. Same model as the other chips on this footprint |
+| MOC3021 | DIP-6_W7.62mm | 3.68 → 4.50 mm | Not found | No package drawing found. Same model as the other chips on this footprint |
+| MOC3063 | DIP-6_W7.62mm | 3.68 → 4.50 mm | 4.50 mm | Lite-On DS70-2001-026, rev. D, page 3 |
+| MSP430G2553IN20 | DIP-20_W7.62mm | 3.68 → 5.08 mm | 5.08 mm | TI SLAS735J, page 85 |
+| NE5532P | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SLOS075K, page 22 |
+| NE555P | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SLFS022K, page 33 |
+| OPA2134PA | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SBOS058B, page 34 |
+| OPT101P | DIP-8_W7.62mm_H4.19mm | 3.68 → 3.81 mm | 4.19 mm | TI SBBS002B, page 30 |
+| PIC12F675-I/P | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.33 mm | Microchip DS41190G, page 118 |
+| PIC12F683-I/P | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.33 mm | Microchip DS41211D, page 162 |
+| PIC16F628A-I/P | DIP-18_W7.62mm | 3.68 → 5.33 mm | 5.33 mm | Microchip DS40044G, page 164 |
+| PIC16F690-I/P | DIP-20_W7.62mm | 3.68 → 5.08 mm | Not found | No package drawing found. Same model as the other chips on this footprint |
+| PIC16F877A-I/P | DIP-40_W15.24mm_H4.83mm | 3.68 → 4.44 mm | 4.83 mm | Microchip DS39582C, page 211 |
+| SG3525AN | DIP-16_W7.62mm | 3.68 → 5.33 mm | Not found | No package drawing found. Same model as the other chips on this footprint |
+| SN74AHCT125N | DIP-14_W3mm | 3.68 → 5.33 mm | 5.08 mm | TI SCLS264R, page 36 |
+| SN74HC00N | DIP-14_W3mm | 3.68 → 5.33 mm | 5.08 mm | TI SCLS181H, page 31 |
+| SN74HC04N | DIP-14_W3mm | 3.68 → 5.33 mm | 5.08 mm | TI SCLS078H, page 34 |
+| SN74HC08N | DIP-14_W3mm | 3.68 → 5.33 mm | 5.08 mm | TI SCLS081J, page 34 |
+| SN74HC14N | DIP-14_W3mm | 3.68 → 5.33 mm | 5.08 mm | TI SCLS085L, page 34 |
+| SN74HC164N | DIP-14_W3mm | 3.68 → 5.33 mm | 5.08 mm | TI SCLS115G, page 34 |
+| SN74HC165N | DIP-16_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SCLS116H, page 32 |
+| SN74HC32N | DIP-14_W3mm | 3.68 → 5.33 mm | 5.08 mm | TI SCLS200F, page 34 |
+| SN74HC595N | DIP-16_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SCLS041J, page 40 |
+| SN74HC74N | DIP-14_W3mm | 3.68 → 5.33 mm | 5.08 mm | TI SCLS094F, page 37 |
+| SN74LS00N | DIP-14_W3mm | 3.68 → 5.33 mm | 5.08 mm | TI SDLS025D, page 39 |
+| SN74LS02N | DIP-14_W3mm | 3.68 → 5.33 mm | 5.08 mm | TI SN74LS02 datasheet, page 26 |
+| SN74LS04N | DIP-14_W3mm | 3.68 → 5.33 mm | 5.08 mm | TI SDLS029C, page 31 |
+| SN74LS08N | DIP-14_W3mm | 3.68 → 5.33 mm | 5.08 mm | TI SDLS033, page 21 |
+| SN74LS32N | DIP-14_W3mm | 3.68 → 5.33 mm | 5.08 mm | TI SN74LS32 datasheet, page 25 |
+| SN74LS74AN | DIP-14_W3mm | 3.68 → 5.33 mm | 5.08 mm | TI SDLS119, page 25 |
+| SN74LVC245AN | DIP-20_W7.62mm | 3.68 → 5.08 mm | 5.08 mm | TI SCAS218Y, page 30 |
+| SN754410NE | DIP-16_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SLRS007C, page 15 |
+| TL072CP | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SLOS080W, page 81 |
+| TL072IP | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SLOS080W, page 81 |
+| TL074CN | DIP-14_W3mm | 3.68 → 5.33 mm | 5.08 mm | TI SLOS080W, page 82 |
+| TL082IP | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SLOS081O, page 70 |
+| TL084CN | DIP-14_W3mm | 3.68 → 5.33 mm | 5.08 mm | TI SLOS081O, page 71 |
+| TL494CN | DIP-16_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SLVS074J, page 32 |
+| TLC555CP | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SLFS043K, page 41 |
+| TLC5916IN | DIP-16_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SLVS695D, page 39 |
+| TLP222AF | DIP-4_W7.62mm | 3.68 → 4.50 mm | 4.85 mm | Toshiba TLP222A datasheet, 2007-10-01, page 1 |
+| TLV2462CP | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SLOS220J, page 57 |
+| TPIC6B595N | DIP-20_W7.62mm | 3.68 → 5.08 mm | 5.08 mm | TI SLIS032D, page 24 |
+| UA741CP | DIP-8_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SLOS094H, page 25 |
+| ULN2003A | DIP-16_W7.62mm | 3.68 → 5.33 mm | 5.33 mm | ST DocID5279, rev. 14, page 12 |
+| ULN2003AN | DIP-16_W7.62mm | 3.68 → 5.33 mm | 5.08 mm | TI SLRS027T, page 40 |
+| ULN2803A | DIP-18_W7.62mm_H3.93mm | 3.68 → 3.93 mm | 3.93 mm | ST DocID1536, rev. 4, page 12 |
+| ULQ2803A | DIP-18_W7.62mm_H3.93mm | 3.68 → 3.93 mm | 3.93 mm | ST DocID1536, rev. 4, page 12 |
+| X000048 | DIP-28_W7.62mm | 3.68 → 4.19 mm | 5.08 mm | Microchip DS40002061B, page 644 |
+
+#### Wrong source in the description
+
+The descriptions of `DIP-4_W7.62mm`, `DIP-18_W7.62mm`, `DIP-28_W7.62mm` and `DIP-40_W15.24mm` linked to the datasheet of a different chip. They now name the right one.
+
+### Added
+
+#### Separate footprints for lower chips
+
+These chips are more than 1 mm lower than the others on their old footprint. They now have their own footprint, with the same pads and a lower 3D model. To get it, update the symbol first.
+
+| Part | Old footprint | New footprint | Highest allowed | Checked against |
+|---|---|---|---|---|
+| OPT101P | DIP-8_W7.62mm | DIP-8_W7.62mm_H4.19mm | 4.19 mm | TI SBBS002B, page 30 |
+| PIC16F877A-I/P | DIP-40_W15.24mm | DIP-40_W15.24mm_H4.83mm | 4.83 mm | Microchip DS39582C, page 211 |
+| ULN2803A | DIP-18_W7.62mm | DIP-18_W7.62mm_H3.93mm | 3.93 mm | ST DocID1536, rev. 4, page 12 |
+| ULQ2803A | DIP-18_W7.62mm | DIP-18_W7.62mm_H3.93mm | 3.93 mm | ST DocID1536, rev. 4, page 12 |
+
+#### Parts we could not fully check before
+
+We now have a manufacturer's drawing for these parts. Their pads fit it, so nothing changed.
+
+| Part | Footprint | Checked against |
+|---|---|---|
+| DS2413P+ | LSOJ-6_W3.76mm | Maxim package drawing 21-0382, rev E |
+| MAX31865ATP+ | TQFN-20-1EP_5x5mm | Maxim package drawing 21-0140, rev AM, package T2055+5 |
+| PZT2222A | Trans_SOT-223-4 | Fairchild SOT-223 drawing MKT-MA04A, rev 3. Pad widths are the same. Our pads are 0.25 mm longer |
 
 ---
 

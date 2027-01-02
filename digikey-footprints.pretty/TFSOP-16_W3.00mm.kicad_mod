@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "TFSOP-16_W3.00mm"
 		(layer "F.Cu")
-		(height 0.95)
+		(height 1.1)
 		(property "Reference" "REF**"
 			(at 0 -3.95 0)
 			(layer "F.SilkS")
@@ -911,7 +911,7 @@
 			(type extruded)
 			(uuid "c89fce0b-a85b-5f00-8cc8-1f8b746229be")
 			(hide yes)
-			(overall_height 0.95)
+			(overall_height 1.1)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

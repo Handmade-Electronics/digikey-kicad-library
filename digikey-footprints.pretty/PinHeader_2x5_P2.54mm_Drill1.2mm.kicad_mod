@@ -5,7 +5,7 @@
 	(footprint "PinHeader_2x5_P2.54mm_Drill1.2mm"
 		(layer "F.Cu")
 		(descr "http://www.on-shore.com/wp-content/uploads/2015/09/302-sxxx.pdf")
-		(height 9.1)
+		(height 9.25)
 		(property "Reference" "REF**"
 			(at 5.1 -7 0)
 			(layer "F.SilkS")
@@ -1050,7 +1050,7 @@
 			(type extruded)
 			(uuid "9eb111df-1e3c-54cc-964d-bd95726d0fd8")
 			(hide yes)
-			(overall_height 9.1)
+			(overall_height 9.25)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

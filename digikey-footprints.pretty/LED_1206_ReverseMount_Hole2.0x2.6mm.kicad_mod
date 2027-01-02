@@ -5,7 +5,7 @@
 	(footprint "LED_1206_ReverseMount_Hole2.0x2.6mm"
 		(layer "F.Cu")
 		(descr "http://media.digikey.com/pdf/Data%20Sheets/Lite-On%20PDFs/LTST-C230KFKT_5-24-06.pdf")
-		(height 0.3)
+		(height 0.38)
 		(property "Reference" "REF**"
 			(at 0.1 -2.5 0)
 			(layer "F.SilkS")
@@ -461,7 +461,7 @@
 			(type extruded)
 			(uuid "a054ff63-a934-5f5e-934e-a8d06552dcbe")
 			(hide yes)
-			(overall_height 0.3)
+			(overall_height 0.38)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

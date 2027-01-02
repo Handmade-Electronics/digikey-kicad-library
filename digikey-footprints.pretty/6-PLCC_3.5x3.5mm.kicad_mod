@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "6-PLCC_3.5x3.5mm"
 		(layer "F.Cu")
-		(height 2.8)
+		(height 3)
 		(property "Reference" "REF**"
 			(at 0 -3 180)
 			(layer "F.SilkS")
@@ -650,7 +650,7 @@
 			(type extruded)
 			(uuid "5ef90735-4c42-58de-b349-a4d2c11ffec7")
 			(hide yes)
-			(overall_height 2.8)
+			(overall_height 3)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

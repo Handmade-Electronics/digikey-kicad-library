@@ -5,7 +5,7 @@
 	(footprint "PinHeader_1x3_P2.54mm_640456-3"
 		(layer "F.Cu")
 		(descr "3-pin locking header, TE 640456-3")
-		(height 10.03)
+		(height 10.8)
 		(property "Reference" "REF**"
 			(at 2.85 -4.1 0)
 			(layer "F.SilkS")
@@ -551,7 +551,7 @@
 			(type extruded)
 			(uuid "bb45d237-671f-50d9-aac5-e05a5967ee7b")
 			(hide yes)
-			(overall_height 10.03)
+			(overall_height 10.8)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

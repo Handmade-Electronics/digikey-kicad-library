@@ -5,7 +5,7 @@
 	(footprint "VFQFN-16-1EP_3x3mm"
 		(layer "F.Cu")
 		(descr "http://www.psemi.com/pdf/datasheets/pe42423ds.pdf")
-		(height 0.79)
+		(height 0.9)
 		(property "Reference" "REF**"
 			(at 0 -3.3 0)
 			(layer "F.SilkS")
@@ -849,7 +849,7 @@
 			(type extruded)
 			(uuid "9560d8f0-8aad-5b99-ad88-83856411ac39")
 			(hide yes)
-			(overall_height 0.79)
+			(overall_height 0.9)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

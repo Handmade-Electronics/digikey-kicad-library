@@ -5,7 +5,7 @@
 	(footprint "1210"
 		(layer "F.Cu")
 		(descr "http://www.murata-ps.com/data/magnetics/kmp_8200c.pdf")
-		(height 2)
+		(height 2.3)
 		(property "Reference" "REF**"
 			(at 0 -4.69 0)
 			(layer "F.SilkS")
@@ -358,7 +358,7 @@
 			(type extruded)
 			(uuid "16697585-1a10-5381-a74c-eb08ea119f96")
 			(hide yes)
-			(overall_height 2)
+			(overall_height 2.3)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

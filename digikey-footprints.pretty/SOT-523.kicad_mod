@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "SOT-523"
 		(layer "F.Cu")
-		(height 0.75)
+		(height 0.9)
 		(property "Reference" "REF**"
 			(at 0.35 -1.72476 0)
 			(layer "F.SilkS")
@@ -606,7 +606,7 @@
 			(type extruded)
 			(uuid "ab5ec20d-d363-52b8-b644-a4c9654451f2")
 			(hide yes)
-			(overall_height 0.75)
+			(overall_height 0.9)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

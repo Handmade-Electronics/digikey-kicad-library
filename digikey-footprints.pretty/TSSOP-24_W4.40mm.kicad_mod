@@ -5,7 +5,7 @@
 	(footprint "TSSOP-24_W4.40mm"
 		(layer "F.Cu")
 		(descr "http://www.ti.com/lit/ds/symlink/tca9548a.pdf")
-		(height 0.97)
+		(height 1.2)
 		(property "Reference" "REF**"
 			(at 0.03 -5.26 0)
 			(layer "F.SilkS")
@@ -1179,7 +1179,7 @@
 			(type extruded)
 			(uuid "8412db56-fdfb-5785-b240-504d395160dd")
 			(hide yes)
-			(overall_height 0.97)
+			(overall_height 1.2)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

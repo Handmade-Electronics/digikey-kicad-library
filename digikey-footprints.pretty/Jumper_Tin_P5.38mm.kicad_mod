@@ -5,7 +5,7 @@
 	(footprint "Jumper_Tin_P5.38mm"
 		(layer "F.Cu")
 		(descr "https://cdn.harwin.com/pdfs/S1911R.pdf")
-		(height 0.97)
+		(height 1.17)
 		(property "Reference" "REF**"
 			(at 0 -2.8 0)
 			(layer "F.SilkS")
@@ -502,7 +502,7 @@
 			(type extruded)
 			(uuid "b83a5d4f-f6f3-5bfc-a17d-973e53aa88fb")
 			(hide yes)
-			(overall_height 0.97)
+			(overall_height 1.17)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

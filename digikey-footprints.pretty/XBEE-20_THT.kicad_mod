@@ -5,7 +5,7 @@
 	(footprint "XBEE-20_THT"
 		(layer "F.Cu")
 		(descr "https://www.digi.com/pdf/ds_xbeemultipointmodules.pdf")
-		(height 3.5)
+		(height 3.56)
 		(property "Reference" "REF**"
 			(at 0 -18.49 0)
 			(layer "F.SilkS")
@@ -1900,7 +1900,7 @@
 			(type extruded)
 			(uuid "c72c650c-5e4f-5d19-973f-1c6b60b5c964")
 			(hide yes)
-			(overall_height 3.5)
+			(overall_height 3.56)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

@@ -5,7 +5,7 @@
 	(footprint "USB_Micro_B_Female_10103594-0001LF"
 		(layer "F.Cu")
 		(descr "https://cdn.amphenol-icc.com/media/wysiwyg/files/drawing/10103594.pdf")
-		(height 2.72)
+		(height 2.97)
 		(property "Reference" "REF**"
 			(at 0 -5.13 0)
 			(layer "F.SilkS")
@@ -1391,7 +1391,7 @@
 			(type extruded)
 			(uuid "d8dd21a5-a544-5b18-adae-a9ce9a7d5a4f")
 			(hide yes)
-			(overall_height 2.72)
+			(overall_height 2.97)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

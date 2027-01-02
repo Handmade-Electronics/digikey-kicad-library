@@ -5,7 +5,7 @@
 	(footprint "SOT-23W"
 		(layer "F.Cu")
 		(descr "file:///C:/Users/alex_wegscheid/Downloads/A1324-5-6-Datasheet%20(2).pdf")
-		(height 1)
+		(height 1.13)
 		(property "Reference" "REF**"
 			(at 0 -3 0)
 			(layer "F.SilkS")
@@ -472,7 +472,7 @@
 			(type extruded)
 			(uuid "e83f1fe0-3644-574b-87db-d82d1eb5e7c5")
 			(hide yes)
-			(overall_height 1)
+			(overall_height 1.13)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

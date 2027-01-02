@@ -1,31 +1,31 @@
 Footprint,Height (mm),3D model height (mm),Source,Datasheet
 0603,0.80,0.80,Datasheet and 3D model,"0.8 mm: BLM18AG601SN1D, BLM18PG121SN1D, BLM18PG471SN1D datasheet, page 10"
 0805,1.25,1.25,Datasheet and 3D model,"1.2 mm: BLM21PG221SN1D, BLM21PG331SN1D datasheet, page 9"
-1206,0.55,0.55,3D model only,
-1210,2.00,2.00,3D model only,
-2320,1.00,1.00,3D model only,
-3-SIP_Module_TM1000Q,6.50,6.50,3D model only,
+1206,0.60,0.55,Datasheet and 3D model,"0.6 mm: 3413.0328.22, 3413.0332.22 datasheet, page 2"
+1210,2.30,2.00,Datasheet and 3D model,"2.3 mm: 82103C datasheet, page 3"
+2320,1.16,1.00,Datasheet and 3D model,"1.16 mm: CD2320-B11000 datasheet, page 2"
+3-SIP_Module_TM1000Q,6.50,6.50,Datasheet and 3D model,"6.5 mm: TM1000 datasheet, page 2"
 3-SIP_Module_V7805-1000,17.50,17.50,Datasheet and 3D model,"17.5 mm: V7805-1000 datasheet, page 3"
 3-SIP_Module_V7805-500,10.16,10.16,Datasheet and 3D model,"10.16 mm: V7805-500 datasheet, page 3"
-4-SMD_2.35x2.95mm,1.11,1.11,3D model only,
+4-SMD_2.35x2.95mm,1.25,1.11,Datasheet and 3D model,"1.25 mm: SFH-5711-2-3-Z datasheet, page 7"
 6-DFN_3x3mm,0.90,0.87,Datasheet and 3D model,"0.9 mm: HPP845E131R5 datasheet, page 1"
-6-PLCC_3.5x3.5mm,2.80,2.80,3D model only,
-AS-MLV-P2_9.1x9.1mm,4.55,4.55,3D model only,
+6-PLCC_3.5x3.5mm,3.00,2.80,Datasheet and 3D model,"3 mm: ASMB-TTB0-0A3A2 datasheet, page 2"
+AS-MLV-P2_9.1x9.1mm,4.73,4.55,Datasheet and 3D model,"4.73 mm: AS-MLV-P2 datasheet, page 15"
 Air_Quality_Module_IAQ-CORE_P,4.30,4.30,Datasheet and 3D model,"4.3 mm: iAQ-Core datasheet, page 16"
-Altimeter_MS580314BA,2.88,2.88,3D model only,
-Ambient_Prox_APDS-9960,1.35,1.35,3D model only,
-Antenna_1.6x3.2mm_2450AT18A100E,1.30,1.30,3D model only,
+Altimeter_MS580314BA,3.23,2.88,Datasheet and 3D model,"3.23 mm: MS580314BA01-00 datasheet, page 14"
+Ambient_Prox_APDS-9960,1.55,1.35,Datasheet and 3D model,"1.55 mm: APDS-9960 datasheet, page 35"
+Antenna_1.6x3.2mm_2450AT18A100E,1.40,1.30,Datasheet and 3D model,"1.4 mm: 2450AT18A100E datasheet, page 1"
 BME680,0.94,0.94,Datasheet and 3D model,"0.93 mm: BME680 datasheet, page 3"
 BMI160,0.83,0.78,Datasheet and 3D model,"0.83 mm: BMI160 datasheet, page 3"
-Barrel_Jack_5.5mmODx2.1mmID_PJ-102A,10.70,10.70,3D model only,
-Barrel_Jack_5.5mmODx2.1mmID_PJ-202A,10.70,10.70,3D model only,
-Battery_Holder_9V_BC9VPC-ND,21.46,21.46,3D model only,
-Battery_Holder_Coin_2032_BS-7,9.00,9.00,3D model only,
-Bluetooth_Module_450-0064,1.90,1.90,3D model only,
+Barrel_Jack_5.5mmODx2.1mmID_PJ-102A,11.20,10.70,Datasheet and 3D model,"11.2 mm: PJ-102A datasheet, page 2"
+Barrel_Jack_5.5mmODx2.1mmID_PJ-202A,11.20,10.70,Datasheet and 3D model,"11.2 mm: PJ-202A datasheet, page 2"
+Battery_Holder_9V_BC9VPC-ND,21.96,21.46,Datasheet and 3D model,"21.96 mm: BC9VPC-datasheet datasheet, page 1"
+Battery_Holder_Coin_2032_BS-7,9.50,9.00,Datasheet and 3D model,"9.5 mm: Battery_Holder_Coin_2032_BS-7 datasheet, page 1"
+Bluetooth_Module_450-0064,1.90,1.90,Datasheet and 3D model,"1.9 mm: Bluetooth_Module_450-0064 datasheet, page 46"
 Bluetooth_Module_BC118,2.20,2.20,Datasheet and 3D model,"2.2 mm: BC118 datasheet, page 1"
 Bluetooth_Module_BC127,2.40,2.40,3D model only,
 Bluetooth_Module_BL600-SA,3.16,3.16,Datasheet and 3D model,"3 mm: BL600-SA datasheet, page 8"
-Bluetooth_Module_BLE112-A-V1,2.30,2.30,3D model only,
+Bluetooth_Module_BLE112-A-V1,2.30,2.30,Datasheet and 3D model,"2.3 mm: BLE112-A-V1 datasheet, page 15"
 Bluetooth_Module_BLE113-A-M256K,2.10,1.90,Datasheet and 3D model,"2.1 mm: BLE113 datasheet, page 5. The drawing on page 19 says 1.9 mm, plus or minus 10%"
 Bluetooth_Module_BLE113-A-V1,2.10,1.90,Datasheet and 3D model,"2.1 mm: BLE113 datasheet, page 5. The drawing on page 19 says 1.9 mm, plus or minus 10%"
 Bluetooth_Module_BLE121LR-A-M256K,1.80,1.80,Datasheet and 3D model,"1.8 mm: BLE121LR-A-M256K datasheet, page 5"
@@ -36,470 +36,473 @@ Bluetooth_Module_RFD22301,2.97,2.97,3D model only,
 Bluetooth_Module_RFD77101,2.20,2.20,Datasheet and 3D model,"2.2 mm: RFD77101 datasheet, page 3"
 Bluetooth_Module_RN4020,2.50,2.50,Datasheet and 3D model,"2.5 mm: RN4020-V-RM datasheet, page 1"
 Bluetooth_Module_RN42,2.00,2.00,3D model only,
-Bluetooth_Module_RN42-I_RM,2.00,2.00,3D model only,
+Bluetooth_Module_RN42-I_RM,2.00,2.00,Datasheet and 3D model,"2 mm: RN42-I_RM datasheet, page 1"
 Bluetooth_Module_RN4677-VRM100,2.40,2.40,Datasheet and 3D model,"2.4 mm: RN4677-V-RM100 datasheet, page 1"
 Bluetooth_Module_RN52-IRM,2.70,2.70,Datasheet and 3D model,"2.7 mm: RN52-I-RM datasheet, page 2"
 Bluetooth_Module_WT12-A-AI5,2.40,2.40,Datasheet and 3D model,"2.4 mm: WT12-A-AI5 datasheet, page 5"
 Bluetooth_Module_WT32I-A-AI6,2.56,2.40,Datasheet and 3D model,"2.56 mm: WT32I-A-AI6 datasheet, page 37"
-CB-5_Formed_Leads,7.00,7.00,3D model only,
+CB-5_Formed_Leads,7.10,7.00,Datasheet and 3D model,"7.1 mm: ACS770ECB-200U-PFF-T datasheet, page 28"
 Cellular_Breakout_2542,10.14,10.14,3D model only,
-Cellular_Modem_NL-SW-EVDO-V,6.63,6.63,3D model only,
+Cellular_Modem_NL-SW-EVDO-V,6.63,6.63,Datasheet and 3D model,"6.63 mm: NL-SW-EVDO-V datasheet, page 7"
 Cellular_Modem_NL-SW-LTE-GELS3-C,6.63,6.63,Datasheet and 3D model,"6.63 mm: NL-SW-LTE-GELS3-C datasheet, page 9"
 Cellular_Modem_NL-SW-LTE-TSVG,6.63,6.63,Datasheet and 3D model,"6.63 mm: NL-SW-LTE-TSVG datasheet, page 8"
-Coax_Conn_U.FL,1.25,1.25,3D model only,
+Coax_Conn_U.FL,1.25,1.25,Datasheet and 3D model,"1.25 mm: U.FL-R-SMT_10_ datasheet, page 3"
 DFN-10_2x2mm,1.00,0.96,Datasheet and 3D model,"1 mm: MMA8652FCR1 datasheet, page 1"
 DFN-10_3x3mm,0.90,0.80,Datasheet and 3D model,"0.9 mm: MMA7660FC datasheet, page 1"
-DFN-12-1EP_3x3mm,0.75,0.75,3D model only,
-DFN-6_3x3mm_EP1,0.87,0.87,3D model only,
-DIP-10_W10.16mm,8.01,8.01,3D model only,
-DIP-14_W3mm,3.68,3.68,3D model only,
-DIP-16_W7.62mm,3.68,3.68,3D model only,
-DIP-18_W7.62mm,3.68,3.68,3D model only,
-DIP-20_W7.62mm,3.68,3.68,3D model only,
-DIP-28_W7.62mm,3.68,3.68,3D model only,
-DIP-40_W15.24mm,3.68,3.68,3D model only,
-DIP-4_W7.62mm,3.68,3.68,3D model only,
-DIP-4_W7.62mm_P5.08mm,3.50,3.50,3D model only,
-DIP-6_W7.62mm,3.68,3.68,3D model only,
-DIP-8_W7.62mm,3.68,3.68,3D model only,
-DO-214AB,2.31,2.31,3D model only,
+DFN-12-1EP_3x3mm,0.80,0.75,Datasheet and 3D model,"0.8 mm: FT234XD-R datasheet, page 28"
+DFN-6_3x3mm_EP1,1.00,0.87,Datasheet and 3D model,"1 mm: HPP845E131R5 datasheet, page 17"
+DIP-10_W10.16mm,8.30,8.01,Datasheet and 3D model,"8.3 mm: VAOS-C561S9-BW-43 datasheet, page 3"
+DIP-14_W3mm,5.33,5.33,Datasheet and 3D model,"5.33 mm: ATTINY84A-PU datasheet, page 15"
+DIP-16_W7.62mm,5.33,5.33,Datasheet and 3D model,"5.33 mm: ULN2003A datasheet, page 12"
+DIP-18_W7.62mm,5.33,5.33,Datasheet and 3D model,"5.33 mm: PIC16F628A-I/P datasheet, page 164"
+DIP-18_W7.62mm_H3.93mm,3.93,3.93,Datasheet and 3D model,"3.93 mm: ULN2803A datasheet, page 12"
+DIP-20_W7.62mm,5.08,5.08,Datasheet and 3D model,"5.08 mm: SN74LVC245AN datasheet, page 30"
+DIP-28_W7.62mm,5.08,4.19,Datasheet and 3D model,"5.08 mm: MCP23017 datasheet, page 33"
+DIP-40_W15.24mm,6.35,5.34,Datasheet and 3D model,"6.35 mm: ICL7107CPLZ datasheet, page 16"
+DIP-40_W15.24mm_H4.83mm,4.83,4.44,Datasheet and 3D model,"4.83 mm: PIC16F877A-I/P datasheet, page 211"
+DIP-4_W7.62mm,4.85,4.50,Datasheet and 3D model,"4.85 mm: TLP222AF datasheet, page 1"
+DIP-4_W7.62mm_P5.08mm,3.50,3.50,Datasheet and 3D model,"3.3 mm: DF04M datasheet, page 5"
+DIP-6_W7.62mm,5.08,4.50,Datasheet and 3D model,"5.08 mm: H11L1M datasheet, page 6"
+DIP-8_W7.62mm,5.33,5.33,Datasheet and 3D model,"5.33 mm: AD620 datasheet, page 19"
+DIP-8_W7.62mm_H4.19mm,4.19,3.81,Datasheet and 3D model,"4.19 mm: OPT101P datasheet, page 30"
+DO-214AB,2.50,2.31,Datasheet and 3D model,"2.5 mm: B540C-13-F datasheet, page 4"
 DO-214AC,2.29,2.22,Datasheet and 3D model,"2.29 mm: B240A-13-F datasheet, page 4"
-DO-35,2.51,2.51,3D model only,
-DO-35_NK,2.13,2.13,3D model only,
-DO-41,3.21,3.21,3D model only,
-DSBGA-8_1.6x1.6mm,0.63,0.63,3D model only,
+DO-35,2.51,2.51,Datasheet and 3D model,"1.91 mm: 1N4148TA datasheet, page 5"
+DO-35_NK,2.13,2.13,Datasheet and 3D model,"2 mm: DB3 datasheet, page 8"
+DO-41,3.21,3.21,Datasheet and 3D model,"2.97 mm: 1N4001-G datasheet, page 1"
+DSBGA-8_1.6x1.6mm,0.63,0.63,Datasheet and 3D model,"0.625 mm: TMP006AIYZFR datasheet, page 1"
 DSUB-9_Jack_5747840-3,12.50,12.50,3D model only,
-DSUB-9_Receptical_A-DF_09_A_KG-T2S,12.50,12.50,3D model only,
-DVI_Female_74320-9004,9.91,9.91,3D model only,
-DVI_Female_74320-9010,9.91,9.91,3D model only,
-Diode_DO-35_P10mm,2.51,2.51,3D model only,
-DisplayPort_2040210-1,15.78,15.78,3D model only,
-DisplayPort_Mini_2129320-3,4.17,4.17,3D model only,
-ESD_0603_PGB1010603MR,0.36,0.36,3D model only,
+DSUB-9_Receptical_A-DF_09_A_KG-T2S,12.80,12.50,Datasheet and 3D model,"12.8 mm: A-DF 09 A-KG-T2S datasheet, page 2"
+DVI_Female_74320-9004,10.16,9.91,Datasheet and 3D model,"10.16 mm: 74320-9004 datasheet, page 1"
+DVI_Female_74320-9010,10.16,9.91,Datasheet and 3D model,"10.16 mm: 74320-9010 datasheet, page 1"
+Diode_DO-35_P10mm,2.51,2.51,Datasheet and 3D model,"1.91 mm: 1N4148TA datasheet, page 5"
+DisplayPort_2040210-1,15.78,15.78,Datasheet and 3D model,"15.78 mm: 2040210-1 datasheet, page 4"
+DisplayPort_Mini_2129320-3,4.42,4.17,Datasheet and 3D model,"4.42 mm: ENG_CD_2129320_D1 datasheet, page 3"
+ESD_0603_PGB1010603MR,0.36,0.36,Datasheet and 3D model,"0.36 mm: PGB1010603MR datasheet, page 2"
 ESP32-WROOM-32,3.10,3.10,Datasheet and 3D model,"3.1 mm: ESP32-WROOM-32 datasheet, page 3"
-ESP32-WROOM-32D,3.10,3.10,3D model only,
-Ethernet_Jack_54602-908LF,12.70,12.70,3D model only,
-Ethernet_Jack_ARJC02-111008B,15.50,15.50,3D model only,
+ESP32-WROOM-32D,3.25,3.10,Datasheet and 3D model,"3.25 mm: ESP32-WROOM-32D datasheet, page 36"
+Ethernet_Jack_54602-908LF,12.85,12.70,Datasheet and 3D model,"12.85 mm: 54602-908LF datasheet, page 1"
+Ethernet_Jack_ARJC02-111008B,15.50,15.50,Datasheet and 3D model,"13.55 mm: ARJC02-111008B datasheet, page 1"
 Ethernet_Jack_RJLSE4208101T,11.73,11.73,3D model only,
 FLIR_Lepton3_Socket_1050281001,7.28,7.28,Datasheet and 3D model,"6.9 mm: 500-0726-01 datasheet, page 1"
-FLIR_Lepton_Socket_1050281001,6.04,6.04,3D model only,
+FLIR_Lepton_Socket_1050281001,6.04,6.04,Datasheet and 3D model,"5.9 mm: 500-0643-00, 500-0659-01, 500-0690-00 datasheet, page 1"
 GPS_Module_CAM-M8C-0,2.00,2.00,Datasheet and 3D model,"1.95 mm: CAM-M8C-0-10 datasheet, page 5"
 GSM_Module_17.8x16.5mm_A2235-H,7.11,6.75,Datasheet and 3D model,"7.11 mm: A2235-H datasheet, page 11"
 Gas_Sensor_110-109,1.93,1.93,Datasheet and 3D model,"1.93 mm: SPEC Sensors 110-109 datasheet, page 5: 3.772 mm in all, 1.842 mm of it below the board"
-Gas_Sensor_110-202,4.00,4.00,3D model only,
-HDMI_A_Female_2000-1-2-41-00-BK,6.15,6.15,3D model only,
-HDMI_Female_DC3RX19JA3R1700,2.90,2.90,3D model only,
-HDMI_Mini_Female_2001-1-2-21-00-BK,3.25,3.25,3D model only,
-HTQFP-100_14x14mm,1.50,1.50,3D model only,
-Hall_Sensor_SIP-3_A132_LUA-T,4.62,4.62,3D model only,
+Gas_Sensor_110-202,4.00,4.00,Datasheet and 3D model,"3.8 mm: EtOH-Sensor-110202_110205_110207_1 datasheet, page 9"
+HDMI_A_Female_2000-1-2-41-00-BK,6.40,6.20,Datasheet and 3D model,"6.4 mm: measured on the drawing (6.2 mm + 0.2 mm tolerance), 2000-1-2-41-00-BK datasheet, page 1"
+HDMI_Female_DC3RX19JA3R1700,2.90,2.90,Datasheet and 3D model,"2.9 mm: DC3RX19JA3 datasheet, page 5"
+HDMI_Mini_Female_2001-1-2-21-00-BK,3.30,3.25,Datasheet and 3D model,"3.3 mm: 2001-1-2-21-00-BK datasheet, page 1"
+HTQFP-100_14x14mm,1.50,1.50,Datasheet and 3D model,"1.2 mm: TFP401APZP datasheet, page 33"
+Hall_Sensor_SIP-3_A132_LUA-T,4.62,4.62,Datasheet and 3D model,"4.12 mm: A1324LUA-T datasheet, page 12"
 HeaderPin_2x2_P4.2_Drill1.4mm,12.80,12.80,3D model only,
-Headphone_Jack_2.5mm_SJ1-2503A,5.00,5.00,3D model only,
-Headphone_Jack_3.5mm_SJ1-3523N,5.50,5.50,3D model only,
-Headphone_Jack_6.35mm_RA49B14B,17.98,17.98,3D model only,
-Headphone_Jack_6.35mm_SN49B12B,17.98,17.98,3D model only,
-Humidity_HIH-4030,2.95,2.95,3D model only,
-Humidity_HIH61xx,2.06,2.06,3D model only,
+Headphone_Jack_2.5mm_SJ1-2503A,5.30,5.00,Datasheet and 3D model,"5.3 mm: SJ1-2503A datasheet, page 2"
+Headphone_Jack_3.5mm_SJ1-3523N,5.88,5.50,Datasheet and 3D model,"5.88 mm: SJ1-3523N datasheet, page 2"
+Headphone_Jack_6.35mm_RA49B14B,18.11,17.98,Datasheet and 3D model,"18.11 mm: ra49b_Series_cd (RA49b14B) datasheet, page 1"
+Headphone_Jack_6.35mm_SN49B12B,18.11,17.98,Datasheet and 3D model,"18.11 mm: SN49B_SERIES_CD (SN49B12B) datasheet, page 1"
+Humidity_HIH-4030,2.95,2.95,Datasheet and 3D model,"2.95 mm: HIH-4030-001 datasheet, page 3"
+Humidity_HIH61xx,2.06,2.06,Datasheet and 3D model,"2.06 mm: HIH6130-021-001 datasheet, page 5"
 Humidity_SHT15,2.50,2.50,Datasheet and 3D model,"2.5 mm: SHT15 datasheet, page 9"
-ICL_THT_P17.1mm,31.60,31.60,3D model only,
-ICL_THT_P7.8mm,32.60,32.60,3D model only,
+ICL_THT_P17.1mm,35.50,31.60,Datasheet and 3D model,"35.5 mm: AS32-2R025 datasheet, page 1"
+ICL_THT_P7.8mm,36.00,32.60,Datasheet and 3D model,"36 mm: SL32-2R025 datasheet, page 1"
 IMU_Module_SEN0140,5.74,5.74,3D model only,
-IR_Receiver_TSOP38238,10.35,10.35,3D model only,
-Inductor_13R106C,13.50,13.50,3D model only,
+IR_Receiver_TSOP38238,10.35,10.35,Datasheet and 3D model,"8.55 mm: TSOP382 datasheet, page 7"
+Inductor_13R106C,13.50,13.50,Datasheet and 3D model,"13.5 mm: KMP_1300R_PDF_INDUCTOR (13R106C) datasheet, page 4"
 Jumper_Micro-Miniature_P5.31mm,2.54,2.54,3D model only,
 Jumper_Micro-Miniature_P5.375mm,1.00,1.00,3D model only,
-Jumper_Tin_P10.9mm,1.80,1.80,3D model only,
-Jumper_Tin_P5.32mm,2.54,2.54,3D model only,
-Jumper_Tin_P5.38mm,0.97,0.97,3D model only,
-LED_0603,0.80,0.80,3D model only,
-LED_0603_H0.35mm,0.35,0.35,3D model only,
-LED_0603_H0.55mm,0.55,0.55,3D model only,
-LED_0805,1.10,1.10,3D model only,
-LED_0805_H0.8mm,0.80,0.80,3D model only,
-LED_1206,1.10,1.10,3D model only,
-LED_1206_ReverseMount_Hole2.0x2.6mm,0.30,0.30,3D model only,
-LED_2-SMD_Gull_Wing_4.4x3.85mm,1.17,1.17,3D model only,
+Jumper_Tin_P10.9mm,2.05,1.80,Datasheet and 3D model,"2.05 mm: S1621-46R datasheet, page 1"
+Jumper_Tin_P5.32mm,2.79,2.54,Datasheet and 3D model,"2.79 mm: S1731R datasheet, page 1"
+Jumper_Tin_P5.38mm,1.17,0.97,Datasheet and 3D model,"1.17 mm: S1911R datasheet, page 1"
+LED_0603,0.90,0.80,Datasheet and 3D model,"0.9 mm: LTST-C190KRKT datasheet, page 2"
+LED_0603_H0.35mm,0.45,0.35,Datasheet and 3D model,"0.45 mm: LTST-C193TBKT-5A datasheet, page 1"
+LED_0603_H0.55mm,0.65,0.55,Datasheet and 3D model,"0.65 mm: LTST-C191KRKT datasheet, page 2"
+LED_0805,1.20,1.10,Datasheet and 3D model,"1.2 mm: LTST-C170TBKT datasheet, page 1"
+LED_0805_H0.8mm,0.90,0.80,Datasheet and 3D model,"0.9 mm: LTST-C171KRKT datasheet, page 1"
+LED_1206,1.20,1.10,Datasheet and 3D model,"1.2 mm: LTST-C150KRKT datasheet, page 2"
+LED_1206_ReverseMount_Hole2.0x2.6mm,0.38,0.30,Datasheet and 3D model,"0.38 mm: LTST-C230KFKT datasheet, page 1"
+LED_2-SMD_Gull_Wing_4.4x3.85mm,1.20,1.17,Datasheet and 3D model,"1.2 mm: BPW-34-S-Z datasheet, page 5"
 LED_2-SMD_No_Lead_1.7x0.8mm,0.61,0.61,Datasheet and 3D model,"0.6 mm: ALS-PT19-315C-L177-TR8 datasheet, page 1"
-LED_3mm_Radial,8.30,8.30,3D model only,
-LED_3mm_Radial_Black,8.30,8.30,3D model only,
-LED_3mm_Radial_Red,8.30,8.30,3D model only,
-LED_5mm_Radial,11.60,11.60,3D model only,
-LED_5mm_Radial_Black,11.60,11.60,3D model only,
-LED_7Seg_VAOS-C402S9-BW_50,5.52,5.52,3D model only,
-LED_Bar_Graph_LTA-1000,8.03,8.03,3D model only,
+LED_3mm_Radial,10.90,8.30,Datasheet and 3D model,"10.9 mm: 151033RS03000 datasheet, page 1"
+LED_3mm_Radial_Black,8.30,8.30,Datasheet and 3D model,"6.65 mm: LTR-4206E datasheet, page 1"
+LED_3mm_Radial_Red,8.30,8.30,Datasheet and 3D model,"6.35 mm: MT7403A-UR-A datasheet, page 2"
+LED_5mm_Radial,11.60,11.60,Datasheet and 3D model,"9.95 mm: LTL2R3KEK datasheet, page 3"
+LED_5mm_Radial_Black,11.60,11.60,Datasheet and 3D model,"8.3 mm: SFH 4545 datasheet, page 10"
+LED_7Seg_VAOS-C402S9-BW_50,5.52,5.52,Datasheet and 3D model,"5.4 mm: VAOS-C402S9-BW-50 datasheet, page 3"
+LED_Bar_Graph_LTA-1000,8.25,8.03,Datasheet and 3D model,"8.25 mm: LTA_1000HR datasheet, page 3"
 LED_Breakout_Parallax_WS2812B,5.74,5.74,3D model only,
-LED_Dual0603,0.36,0.36,3D model only,
-LED_IR_TSAL6100,11.60,11.60,3D model only,
-LED_RGB_WP154A4SUREQBFZGC,11.60,11.60,3D model only,
+LED_Dual0603,0.45,0.36,Datasheet and 3D model,"0.45 mm: LTST-C19HE1WT datasheet, page 2"
+LED_IR_TSAL6100,11.60,11.60,Datasheet and 3D model,"9.7 mm: TSAL6100 datasheet, page 4"
+LED_RGB_WP154A4SUREQBFZGC,11.60,11.60,Datasheet and 3D model,"9.85 mm: WP154A4SUREQBFZGC datasheet, page 1"
 LFQFN-16-1EP_3x3mm,1.45,1.44,Datasheet and 3D model,"1.45 mm: ADXL337 datasheet, page 1"
 LFQFN-16-1EP_4x4mm,1.45,1.45,Datasheet and 3D model,"1.45 mm: ADXL335 datasheet, pages 1 and 14"
 LGA-12_4.8x2.8_VL6180,1.01,1.01,Datasheet and 3D model,"1 mm: VL6180XV0NR-1 datasheet, page 8"
 LGA-12_9x9mm_LSM303C,1.01,1.01,Datasheet and 3D model,"1 mm: LSM303CTR datasheet, page 1"
 LGA-14L_2.5x3mm__LSM6DS3,0.86,0.78,Datasheet and 3D model,"0.86 mm: ST DS12140 Rev 3, page 142"
-LGA-14_2x2mm,0.78,0.78,3D model only,
+LGA-14_2x2mm,1.00,0.78,Datasheet and 3D model,"1 mm: LIS2DE (same package as LIS2DHTR) datasheet, page 43"
 LGA-14_3x5mm_RevA,1.00,0.95,Datasheet and 3D model,"1 mm: ADXL345 datasheet, page 1"
 LGA-24_3x3.5mm_LSM9DS1,1.02,1.02,Datasheet and 3D model,"1 mm: LSM9DS1TR datasheet, page 1"
-LGA-28_5.2x3.8mm_BNO0055,1.02,1.02,3D model only,
+LGA-28_5.2x3.8mm_BNO0055,1.18,1.02,Datasheet and 3D model,"1.18 mm: BNO055 datasheet, page 101"
 LGA-8_2x2.5mm_BMP280,0.95,0.95,Datasheet and 3D model,"0.95 mm: BMP280 datasheet, page 38"
-LLC-36_9x9mm_HMC6343,1.89,1.89,3D model only,
+LLC-36_9x9mm_HMC6343,2.02,1.89,Datasheet and 3D model,"2.02 mm: HMC6343 datasheet, page 5"
 LLGA-10_2.5x2.5mm_LPS25HB,0.82,0.82,Datasheet and 3D model,"0.76 mm: LPS25HBTR datasheet, page 1"
 LORA_Module_RM103,3.34,3.34,Datasheet and 3D model,"3.34 mm: RN2483A-I-RM103 datasheet, page 2"
 LQFP-100_14x14mm,1.60,1.50,Datasheet and 3D model,"1.6 mm: STM32F407VGT6 datasheet, page 170"
 LQFP-32_7x7mm,1.60,1.50,Datasheet and 3D model,"1.6 mm: STM32F030K6T6 datasheet, page 76"
-LQFP-48_7x7mm,1.50,1.50,3D model only,
+LQFP-48_7x7mm,1.60,1.50,Datasheet and 3D model,"1.6 mm: W5500 datasheet, page 64"
 LQFP-64_10x10mm,1.60,1.50,Datasheet and 3D model,"1.6 mm: STM32F405RGT6 datasheet, page 170"
-LSOJ-6_W3.76mm,1.51,1.51,3D model only,
-LSSOP-24_W5.6mm,1.41,1.41,3D model only,
-Light_to_Freq_TSL235R-LF,6.60,6.60,3D model only,
-MSOP-10-1EP_W3mm,1.10,1.10,3D model only,
-MSOP-10-1EP_W3mm_EP3.1x2.2mm_Mask2.22x1.83mm,1.10,1.10,3D model only,
+LSOJ-6_W3.76mm,1.51,1.51,Datasheet and 3D model,"1.5 mm: DS2413P package drawing 21-0382 Rev E, page 1"
+LSSOP-24_W5.6mm,1.60,1.41,Datasheet and 3D model,"1.6 mm: TB6612FNG,C,8,EL datasheet, page 8"
+Light_to_Freq_TSL235R-LF,6.60,6.60,Datasheet and 3D model,"6.1 mm: TSL235R-LF datasheet, page 7"
+MSOP-10-1EP_W3mm,1.10,1.10,Datasheet and 3D model,"1.1 mm: LT3757 datasheet, page 36"
+MSOP-10-1EP_W3mm_EP3.1x2.2mm_Mask2.22x1.83mm,1.10,1.10,Datasheet and 3D model,"1.1 mm: TPS40210DGQR datasheet, page 42"
 MSOP-10_W3mm,1.10,1.10,Datasheet and 3D model,"1.1 mm: SI5351A-B-GT datasheet, page 42"
-MSOP-12-1EP_W3mm,0.95,0.95,3D model only,
-MSOP-8-1EP_W3mm,0.96,0.96,3D model only,
-MSOP-8_W2.80mm,1.35,1.35,3D model only,
+MSOP-12-1EP_W3mm,1.10,0.95,Datasheet and 3D model,"1.1 mm: LT3652EMSE#PBF datasheet, page 24"
+MSOP-8-1EP_W3mm,1.10,0.96,Datasheet and 3D model,"1.1 mm: TPA2005D1 datasheet, page 35"
+MSOP-8_W2.80mm,1.35,1.35,Datasheet and 3D model,"1.3 mm: SN74LVC1G123DCTR datasheet, page 23"
 Mag_Jack_Module_WIZ820IO,17.74,17.74,3D model only,
-Mic_CMA-4544PF-W,4.84,4.84,3D model only,
-MicroSD_2908-05WB-MG,1.95,1.95,3D model only,
-Molex_734120114_UMC_RF_CONN_Vertical,1.25,1.25,3D model only,
-Multiwatt-11,21.10,21.10,3D model only,
-Multiwatt-15,21.80,21.80,3D model only,
-OLED_128x32_Folded,1.80,1.80,3D model only,
+Mic_CMA-4544PF-W,4.84,4.84,Datasheet and 3D model,"4.7 mm: CMA-4544PF-W datasheet, page 1"
+MicroSD_2908-05WB-MG,2.00,1.95,Datasheet and 3D model,"2 mm: ts2197 (MicroSD_2908-05WB-MG) datasheet, page 2"
+Molex_734120114_UMC_RF_CONN_Vertical,1.31,1.25,Datasheet and 3D model,"1.31 mm: 0734120114 (drawing) datasheet, page 1"
+Multiwatt-11,21.10,21.10,Datasheet and 3D model,"21 mm: L6203 datasheet, page 19"
+Multiwatt-15,21.80,21.80,Datasheet and 3D model,"21 mm: TDA7294V datasheet, page 25"
+OLED_128x32_Folded,1.88,1.80,Datasheet and 3D model,"1.88 mm: O128O032DLPP3N0000 datasheet, page 3"
 OPLGA-6_VEML6070,1.01,1.01,Datasheet and 3D model,"1 mm: VEML6070 datasheet, page 1"
 Oscillator_FXO-LC73,1.31,1.31,Datasheet and 3D model,"1.3 mm: XLL736200.000000I datasheet, page 1"
-Oscillator_MEMS_SIT1533AI-H4-DCC-32.768E,0.56,0.56,3D model only,
+Oscillator_MEMS_SIT1533AI-H4-DCC-32.768E,0.60,0.56,Datasheet and 3D model,"0.6 mm: SIT1533AI-H4-DCC-32.768E datasheet, page 10"
 Oscillator_XLH536025.000000I,1.20,1.20,Datasheet and 3D model,"1.2 mm: XLH536 datasheet, page 1"
 Oscillator_XLH736022.579200I,1.31,1.31,Datasheet and 3D model,"1.3 mm: XLH736022.579200I datasheet, page 1"
-PC_TEST-POINT_MINI_3.43x1.78mm,1.50,1.50,3D model only,
-PC_TEST_POINT_SMD,2.00,2.00,3D model only,
-PC_Test_Point_Mini_3.8x2.03mm,2.30,2.30,3D model only,
-PROBE_PAD_0603,1.15,1.15,3D model only,
-PROBE_PAD_0805,1.45,1.45,3D model only,
-PROBE_PAD_1206,2.00,2.00,3D model only,
-Particle_Photon,6.34,6.34,3D model only,
-Phone_Jack_87180-062LF,11.50,11.50,3D model only,
-Photodiode_1206,1.10,1.10,3D model only,
-Photodiode_3mm_Radial,8.30,8.30,3D model only,
-Photodiode_5mm_FlatTop_PDB-C139,6.91,6.91,3D model only,
-Photodiode_5mm_FlatTop_SFH203P,6.10,6.10,3D model only,
-Photodiode_5mm_Radial,11.60,11.60,3D model only,
-Photodiode_5mm_Radial_Black,11.60,11.60,3D model only,
-Photodiode_Radial_5.1x3mm_P2.54mm,9.00,9.00,3D model only,
-Photodiode_THT_BPW34,2.07,2.07,3D model only,
-Phototransistor_4.4x1.5mm_P2.54_Radial,7.32,7.32,3D model only,
+PC_TEST-POINT_MINI_3.43x1.78mm,1.50,1.50,Datasheet and 3D model,"1.5 mm: 5029 (Keystone K75p61, June 2025) datasheet, page 1"
+PC_TEST_POINT_SMD,2.20,2.00,Datasheet and 3D model,"2.2 mm: S1751R datasheet, page 1"
+PC_Test_Point_Mini_3.8x2.03mm,2.30,2.30,Datasheet and 3D model,"2.3 mm: 5029 (Keystone K75p61, June 2025) datasheet, page 1"
+PROBE_PAD_0603,1.15,1.15,Datasheet and 3D model,"1.15 mm: RCU-0C datasheet, page 1"
+PROBE_PAD_0805,1.45,1.45,Datasheet and 3D model,"1.45 mm: RCT-0C datasheet, page 1"
+PROBE_PAD_1206,2.00,2.00,Datasheet and 3D model,"2 mm: RCW-0C datasheet, page 1"
+Particle_Photon,6.86,6.34,Datasheet and 3D model,"6.86 mm: PHOTONH datasheet, page 18"
+Phone_Jack_87180-062LF,11.55,11.50,Datasheet and 3D model,"11.55 mm: 87180 datasheet, page 1"
+Photodiode_1206,1.25,1.10,Datasheet and 3D model,"1.25 mm: SFH 2701 datasheet, page 5"
+Photodiode_3mm_Radial,8.30,8.30,Datasheet and 3D model,"6.3 mm: SFH 229 datasheet, page 9"
+Photodiode_5mm_FlatTop_PDB-C139,6.91,6.91,Datasheet and 3D model,"6.91 mm: PDB-C139 datasheet, page 2"
+Photodiode_5mm_FlatTop_SFH203P,6.10,6.10,Datasheet and 3D model,"5 mm: SFH 203 P datasheet, page 9"
+Photodiode_5mm_Radial,11.60,11.60,Datasheet and 3D model,"10.19 mm: PDB-C142 datasheet, page 1"
+Photodiode_5mm_Radial_Black,11.60,11.60,Datasheet and 3D model,"8.9 mm: SFH 203 FA datasheet, page 9"
+Photodiode_Radial_5.1x3mm_P2.54mm,9.00,9.00,Datasheet and 3D model,"8.9 mm: PDB-C156 datasheet, page 2"
+Photodiode_THT_BPW34,2.20,2.07,Datasheet and 3D model,"2.2 mm: BPW-34-S-Z datasheet, page 5"
+Phototransistor_4.4x1.5mm_P2.54_Radial,7.32,7.32,Datasheet and 3D model,"5.92 mm: LTR-301 datasheet, page 1"
 Phototransistor_SMD_4x2mm_TEMT6000X01,1.07,1.07,Datasheet and 3D model,"1.05 mm: TEMT6000X01 datasheet, page 1"
 Piezo_9x9mm_PKMCS0909E4000-R1,1.93,1.93,Datasheet and 3D model,"1.9 mm: PKMCS0909E4000-R1 datasheet, page 1"
 Piezo_Transducer_THT_PS1240P02BT,6.53,6.53,3D model only,
 PinHeader_1x2_P2.54mm,8.54,8.54,3D model only,
-PinHeader_1x2_P2.54mm_Drill1.02mm,11.70,11.70,3D model only,
-PinHeader_1x2_P2.5mm_Drill1.1mm,7.00,7.00,3D model only,
-PinHeader_1x2_P2mm,6.60,6.60,3D model only,
-PinHeader_1x2_P2mm_Drill1mm,6.00,6.00,3D model only,
-PinHeader_1x2_P2mm_Drill1mm_RA,4.85,4.85,3D model only,
-PinHeader_1x2_P3.96mm_Drill1.7mm,10.90,10.90,3D model only,
-PinHeader_1x3_P2.54_Drill1.1mm,8.54,8.54,3D model only,
-PinHeader_1x3_P2.54mm_640456-3,10.03,10.03,3D model only,
+PinHeader_1x2_P2.54mm_Drill1.02mm,11.70,11.70,Datasheet and 3D model,"10.8 mm: 640456-2, 640456-3 datasheet, page 1"
+PinHeader_1x2_P2.5mm_Drill1.1mm,7.00,7.00,Datasheet and 3D model,"7 mm: B2B-XH-A(LF)(SN) datasheet, page 3"
+PinHeader_1x2_P2mm,6.60,6.60,Datasheet and 3D model,"6.6 mm: B2B-PH-K-S(LF)(SN) datasheet, page 3"
+PinHeader_1x2_P2mm_Drill1mm,6.00,6.00,Datasheet and 3D model,"6 mm: B2B-PH-K-S(LF)(SN) datasheet, page 2"
+PinHeader_1x2_P2mm_Drill1mm_RA,4.85,4.85,Datasheet and 3D model,"4.8 mm: B2B-PH-K-S(LF)(SN) datasheet, page 2"
+PinHeader_1x2_P3.96mm_Drill1.7mm,10.90,10.90,Datasheet and 3D model,"10.9 mm: B2P-VH(LF)(SN) datasheet, page 3"
+PinHeader_1x3_P2.54_Drill1.1mm,8.89,8.54,Datasheet and 3D model,"8.89 mm: 61300311121 datasheet, page 1"
+PinHeader_1x3_P2.54mm_640456-3,10.80,10.03,Datasheet and 3D model,"10.8 mm: 640456-2, 640456-3 datasheet, page 1"
 PinHeader_1x3_P2.54mm_Drill1.02mm,11.70,11.70,3D model only,
-PinHeader_1x3_P2.5mm_Drill1.1mm,7.00,7.00,3D model only,
-PinHeader_1x3_P2mm_Drill1mm,6.00,6.00,3D model only,
-PinHeader_1x40_P2.54_Drill1mm,8.54,8.54,3D model only,
+PinHeader_1x3_P2.5mm_Drill1.1mm,7.00,7.00,Datasheet and 3D model,"7 mm: B2B-XH-A(LF)(SN) datasheet, page 3"
+PinHeader_1x3_P2mm_Drill1mm,6.00,6.00,Datasheet and 3D model,"6 mm: B2B-PH-K-S(LF)(SN) datasheet, page 2"
+PinHeader_1x40_P2.54_Drill1mm,8.74,8.54,Datasheet and 3D model,"8.74 mm: PRPC040SAAN-RC datasheet, page 1"
 PinHeader_1x4_P2.54mm_Drill1.02mm,11.70,11.70,3D model only,
-PinHeader_1x4_P2.5mm_Drill1.1mm,7.00,7.00,3D model only,
-PinHeader_1x4_P2mm_Drill1mm,6.00,6.00,3D model only,
-PinHeader_1x5_P2.5mm_Drill1.1mm,7.00,7.00,3D model only,
-PinHeader_2x1mm_P2mm_SMD_RA,5.50,5.50,3D model only,
-PinHeader_2x5_P1.27_SMD,6.12,6.12,3D model only,
-PinHeader_2x5_P1.27mm,4.40,4.40,3D model only,
-PinHeader_2x5_P1.27mm_Drill.7mm,5.40,5.40,3D model only,
-PinHeader_2x5_P2.54mm_Drill1.2mm,9.10,9.10,3D model only,
+PinHeader_1x4_P2.5mm_Drill1.1mm,7.00,7.00,Datasheet and 3D model,"7 mm: B2B-XH-A(LF)(SN) datasheet, page 3"
+PinHeader_1x4_P2mm_Drill1mm,6.00,6.00,Datasheet and 3D model,"6 mm: B2B-PH-K-S(LF)(SN) datasheet, page 2"
+PinHeader_1x5_P2.5mm_Drill1.1mm,7.00,7.00,Datasheet and 3D model,"7 mm: B2B-XH-A(LF)(SN) datasheet, page 3"
+PinHeader_2x1mm_P2mm_SMD_RA,5.50,5.50,Datasheet and 3D model,"5.5 mm: B2B-PH-K-S(LF)(SN) datasheet, page 3"
+PinHeader_2x5_P1.27_SMD,6.23,6.12,Datasheet and 3D model,"6.23 mm: FTSH_105_01_L_DV_K datasheet, page 1"
+PinHeader_2x5_P1.27mm,4.95,4.40,Datasheet and 3D model,"4.95 mm: 20021121-00010C4LF datasheet, page 2"
+PinHeader_2x5_P1.27mm_Drill.7mm,5.60,5.40,Datasheet and 3D model,"5.6 mm: 3220-10-0100-00 datasheet, page 1"
+PinHeader_2x5_P2.54mm_Drill1.2mm,9.25,9.10,Datasheet and 3D model,"9.25 mm: OST terminal block datasheet, page 1"
 PinHeader_2x6_P2.54mm_Vertical_SMD,9.30,9.30,3D model only,
-PinHeader_2x7_P2mm_Drill1mm,6.40,6.40,3D model only,
-PinHeader_2x7_P2mm_SMD,7.60,7.60,3D model only,
-PinHeader_6x2_P2.54mm_Horizontal,5.08,5.08,3D model only,
-PinHeader_6x2_P2.54mm_Vertical,8.54,8.54,3D model only,
-Potentiometer_P120PK-Y25BR10K,25.00,25.00,3D model only,
-PowerSOIC-8_W3.9mm,1.75,1.75,3D model only,
+PinHeader_2x7_P2mm_Drill1mm,6.60,6.40,Datasheet and 3D model,"6.6 mm: 0878311420 datasheet, page 9"
+PinHeader_2x7_P2mm_SMD,7.80,7.60,Datasheet and 3D model,"7.8 mm: 878321420_sd datasheet, page 8"
+PinHeader_6x2_P2.54mm_Horizontal,5.08,5.08,Datasheet and 3D model,"4.98 mm: 68021-412HLF datasheet, page 3"
+PinHeader_6x2_P2.54mm_Vertical,8.58,8.54,Datasheet and 3D model,"8.58 mm: 67996 datasheet, page 1"
+Potentiometer_P120PK-Y25BR10K,25.50,25.00,Datasheet and 3D model,"25.5 mm: P120PK-Y25BR10K datasheet, page 3"
+PowerSOIC-8_W3.9mm,1.75,1.75,Datasheet and 3D model,"1.7 mm: DRV8871DDA datasheet, page 24"
 Pressure_Sensor_LGA-8_2.5x2.5mm_BME280,0.94,0.94,Datasheet and 3D model,"0.93 mm: BME280 datasheet, page 2"
-PushButton_12x12mm_THT_GPTS203211B,9.10,9.10,3D model only,
-PushButton_Round_D12mm_THT_KS-01Q-01,14.35,14.35,3D model only,
-QFN-10-1EP_3x3mm,0.76,0.76,3D model only,
+PushButton_12x12mm_THT_GPTS203211B,9.10,9.10,Datasheet and 3D model,"9.1 mm: GPTS203211B datasheet, page 1"
+PushButton_Round_D12mm_THT_KS-01Q-01,14.55,14.35,Datasheet and 3D model,"14.55 mm: ESCHS00266_1-7563974 (KS-01Q-01) datasheet, page 1"
+QFN-10-1EP_3x3mm,1.00,0.76,Datasheet and 3D model,"1 mm: MP4410GQ-Z datasheet, page 17"
 QFN-20-1EP_3x3mm,0.60,0.55,Datasheet and 3D model,"0.6 mm: SI4703-C19-GM datasheet, page 40"
 QFN-20-1EP_4x4mm,0.90,0.78,Datasheet and 3D model,"0.9 mm: MCP73871 datasheet, page 31"
-QFN-20-1EP_4x4mm_RevA,0.78,0.78,3D model only,
+QFN-20-1EP_4x4mm_RevA,1.00,0.78,Datasheet and 3D model,"1 mm: CC1101RGPR datasheet, page 106"
 QFN-24-1EP_3x3mm,1.02,1.02,Datasheet and 3D model,"1 mm: MPU-9250 datasheet, page 5"
 QFN-24-1EP_4x4mm,0.90,0.77,Datasheet and 3D model,"0.9 mm: MPU-6050 datasheet, page 7"
 QFN-32-1EP_5x5mm,0.90,0.88,Datasheet and 3D model,"0.9 mm: FTDI FT_001521 Version 1.5 (1.7 exists, site blocked), page 32"
-QFN-48-1EP_6x6mm,0.92,0.92,3D model only,
-QFN-48-1EP_7x7mm,0.77,0.77,3D model only,
-RF_ISM_Module_MRF89XAM9A,1.90,1.90,3D model only,
+QFN-48-1EP_6x6mm,0.92,0.92,Datasheet and 3D model,"0.9 mm: NRF51822-QFAB-R7 datasheet, page 49"
+QFN-48-1EP_7x7mm,1.00,0.77,Datasheet and 3D model,"1 mm: CC2650F128RGZT datasheet, page 57"
+RF_ISM_Module_MRF89XAM9A,2.03,1.90,Datasheet and 3D model,"2.03 mm: MRF89XAM9A-I-RM datasheet, page 5"
 RF_Location_Tracking_DWM1000,2.95,2.95,3D model only,
-RF_Module_COM-13909,1.80,1.80,3D model only,
-RF_Module_RXM-418-LR,2.14,2.14,3D model only,
-RF_Module_RXM-433-LR,2.14,2.14,3D model only,
+RF_Module_COM-13909,1.80,1.80,Datasheet and 3D model,"1.8 mm: COM-13909 datasheet, page 78"
+RF_Module_RXM-418-LR,2.27,2.14,Datasheet and 3D model,"2.27 mm: RXM-433-LR datasheet, page 1"
+RF_Module_RXM-433-LR,2.27,2.14,Datasheet and 3D model,"2.27 mm: RXM-433-LR datasheet, page 1"
 RF_Module_SPBT2632C2A.AT2,2.90,2.90,Datasheet and 3D model,"2.9 mm: SPBT2632C2A.AT2 datasheet, page 1"
 RF_Module_SPWF01SA.11,2.35,2.35,Datasheet and 3D model,"2.35 mm: SPWF01SA.11-obsolete datasheet, page 1"
-RF_Module_TXM-433-LR,1.69,1.69,3D model only,
+RF_Module_TXM-433-LR,1.82,1.69,Datasheet and 3D model,"1.82 mm: TXM-433-LR datasheet, page 1"
 RF_SMA_BoardEdge_142-0701-801,4.34,4.34,3D model only,
-RF_SMA_Receptical_Vertical_CONSMA001-SMD-G,10.40,10.40,3D model only,
-RF_SMA_RightAngle_5-1814400-1,9.63,9.63,3D model only,
-RF_SMA_Vertical_5-1814832-1,9.50,9.50,3D model only,
-RJ45_Female_RB1-125BAG1A,14.30,14.30,3D model only,
-Reflective_Sensor_QRD1114,4.65,4.65,3D model only,
-Reflective_Sensor_QRE1113,1.60,1.60,3D model only,
-Relay_JSM1-12V-5,16.40,16.40,3D model only,
-Relay_Reed_9007-05-00,8.10,8.10,3D model only,
-Relay_THT_EC2,9.40,9.40,3D model only,
-Relay_THT_G5LE-14,19.10,19.10,3D model only,
+RF_SMA_Receptical_Vertical_CONSMA001-SMD-G,10.53,10.40,Datasheet and 3D model,"10.53 mm: CONSMA001-SMD-G datasheet, page 1"
+RF_SMA_RightAngle_5-1814400-1,9.63,9.63,Datasheet and 3D model,"9.63 mm: 5-1814400-2 (same series as 5-1814400-1) datasheet, page 2"
+RF_SMA_Vertical_5-1814832-1,9.70,9.50,Datasheet and 3D model,"9.7 mm: 5-1814832-1 datasheet, page 1"
+RJ45_Female_RB1-125BAG1A,15.11,14.30,Datasheet and 3D model,"15.11 mm: RB1-125BAG1A datasheet, page 2"
+Reflective_Sensor_QRD1114,4.90,4.65,Datasheet and 3D model,"4.9 mm: QRD1114 datasheet, page 6"
+Reflective_Sensor_QRE1113,1.70,1.60,Datasheet and 3D model,"1.7 mm: QRE1113 datasheet, page 7"
+Relay_JSM1-12V-5,16.80,16.40,Datasheet and 3D model,"16.8 mm: JSM1-12V-5 datasheet, page 4"
+Relay_Reed_9007-05-00,8.10,8.10,Datasheet and 3D model,"7.6 mm: 9007-05-00 datasheet, page 1"
+Relay_THT_EC2,9.40,9.40,Datasheet and 3D model,"9.4 mm: EC2-12NU datasheet, page 2"
+Relay_THT_G5LE-14,19.10,19.10,Datasheet and 3D model,"19 mm: G5LE-14 datasheet, page 3"
 Relay_THT_G5V-1,10.00,10.00,Datasheet and 3D model,"10 mm: G5V-1-DC12 datasheet, page 1"
-Relay_THT_G5V-2,11.50,11.50,3D model only,
-Rotary_Encoder_Switched_PEC11R,21.50,21.50,3D model only,
-SC-70-5,1.10,1.10,3D model only,
-SC-74,1.18,1.18,3D model only,
-SD_Holder_787231001,1.35,1.35,3D model only,
-SIM_473080001,2.00,2.00,3D model only,
-SIM_Nano_5045200691,1.30,1.30,3D model only,
+Relay_THT_G5V-2,11.50,11.50,Datasheet and 3D model,"11.5 mm: G5V-2-DC12 datasheet, page 4"
+Rotary_Encoder_Switched_PEC11R,22.30,21.50,Datasheet and 3D model,"22.3 mm: PEC11R-4215F-S0024 datasheet, page 2"
+SC-70-5,1.10,1.10,Datasheet and 3D model,"1.1 mm: SN74LVC1G07 datasheet, page 30"
+SC-74,1.18,1.18,Datasheet and 3D model,"1.1 mm: IP4220CZ6 datasheet, page 4"
+SD_Holder_787231001,1.48,1.35,Datasheet and 3D model,"1.48 mm: 787231001_sd datasheet, page 1"
+SIM_473080001,2.15,2.00,Datasheet and 3D model,"2.15 mm: 0473080001 datasheet, page 1"
+SIM_Nano_5045200691,1.30,1.30,Datasheet and 3D model,"1.3 mm: 5045200691 datasheet, page 1"
 SIP-3_P2.54mm,10.50,10.50,Datasheet and 3D model,"10.4 mm: R-78E5.0-0.5 datasheet, page 1"
-SIP-3_P2.54mm_OKI-78SR-5_1.5-W36-C,16.52,16.52,3D model only,
-SIP-4_W3.81mm,12.40,12.40,3D model only,
-SIP-9_P2.54mm,5.30,5.30,3D model only,
-SMD-14_Grideye,4.32,4.32,3D model only,
+SIP-3_P2.54mm_OKI-78SR-5_1.5-W36-C,16.52,16.52,Datasheet and 3D model,"16.5 mm: OKI-78SR-5/1.5-W36-C datasheet, page 2"
+SIP-4_W3.81mm,12.80,12.40,Datasheet and 3D model,"12.8 mm: KBP04G datasheet, page 4"
+SIP-9_P2.54mm,5.30,5.30,Datasheet and 3D model,"5.08 mm: 4609X-101-103LF datasheet, page 1"
+SMD-14_Grideye,4.32,4.32,Datasheet and 3D model,"4.3 mm: AMG8833 Grid-EYE (full datasheet) datasheet, page 3"
 SMD-2_3.2x1.5mm,0.93,0.93,Datasheet and 3D model,"0.9 mm: ECS-.327-12.5-34B-TR datasheet, page 1"
 SMD-2_3.2x2.5mm,0.80,0.80,Datasheet and 3D model,"0.8 mm: NX3225GD-8MHZ-STD-CRA-3 datasheet, page 1"
-SMD-4_3.3x2.8_PD15-22C_TR8,1.12,1.12,3D model only,
-SMD-4_3.4x2.7mm_P1.8mm,1.45,1.45,3D model only,
-SMD-4_4.4x3.85mm_P2.54mm,2.11,2.11,3D model only,
-SMD-4_4.6x7.62mm_P2.54mm,3.68,3.68,3D model only,
-SMD-4_5x4.4mm_P4mm,1.60,1.60,3D model only,
-SMD-5-6_3.83x2.79mm,2.75,2.75,3D model only,
-SMD-5-6_R_3.83x2.79mm,2.75,2.75,3D model only,
+SMD-4_3.3x2.8_PD15-22C_TR8,1.20,1.12,Datasheet and 3D model,"1.2 mm: PD15-22C-TR8 datasheet, page 2"
+SMD-4_3.4x2.7mm_P1.8mm,1.87,1.45,Datasheet and 3D model,"1.87 mm: QRE1113 datasheet, page 8"
+SMD-4_4.4x3.85mm_P2.54mm,2.40,2.11,Datasheet and 3D model,"2.4 mm: LTV-356T datasheet, page 3"
+SMD-4_4.6x7.62mm_P2.54mm,4.60,3.68,Datasheet and 3D model,"4.6 mm: LTV-816S-TA1 datasheet, page 3"
+SMD-4_5x4.4mm_P4mm,1.60,1.60,Datasheet and 3D model,"1.6 mm: MDB8S datasheet, page 4"
+SMD-5-6_3.83x2.79mm,2.79,2.75,Datasheet and 3D model,"2.79 mm: MABA-007159-000000 datasheet, page 1"
+SMD-5-6_R_3.83x2.79mm,2.95,2.75,Datasheet and 3D model,"2.95 mm: ETC1-1-13TR datasheet, page 3"
 SMD-8_5x3mm,1.00,0.95,Datasheet and 3D model,"1 mm: MS560702BA03-50 datasheet, page 1"
 SMD-8_7x5mm,1.80,1.66,Datasheet and 3D model,"1.8 mm: 570CAC000141DG datasheet, page 34"
-SOCKET_DIP-6_7.62mm_Conn,5.10,5.10,3D model only,
-SOCKET_DIP-8_7.62mm_Conn,5.10,5.10,3D model only,
+SOCKET_DIP-6_7.62mm_Conn,5.25,5.10,Datasheet and 3D model,"5.25 mm: A_06_LC_TT datasheet, page 1"
+SOCKET_DIP-8_7.62mm_Conn,5.25,5.10,Datasheet and 3D model,"5.25 mm: A_08_LC_TT datasheet, page 1"
 SOD-123,1.35,1.26,Datasheet and 3D model,"1.35 mm: 1N4148W-7-F datasheet, page 4"
-SOD-323,1.11,1.11,3D model only,
-SOD-323F,0.73,0.73,3D model only,
-SOD-523,0.63,0.63,3D model only,
-SOD-80,1.40,1.40,3D model only,
+SOD-323,1.20,1.11,Datasheet and 3D model,"1.2 mm: 1N4148WS datasheet, page 4"
+SOD-323F,0.90,0.73,Datasheet and 3D model,"0.9 mm: 1N4148WS (onsemi) datasheet, page 5"
+SOD-523,0.65,0.63,Datasheet and 3D model,"0.65 mm: 1N4148X datasheet, page 1"
+SOD-80,1.50,1.40,Datasheet and 3D model,"1.5 mm: LL4148 datasheet, page 4"
 SOIC-14_W3.9mm,1.75,1.75,Datasheet and 3D model,"1.75 mm: LM324DT datasheet, page 16"
 SOIC-16_W3.90mm,1.75,1.75,Datasheet and 3D model,"1.75 mm: ULN2003D1013TR datasheet, page 14"
 SOIC-16_W7.5mm,2.75,2.75,Datasheet and 3D model,"2.65 mm: Maxim drawing 21-0042, revision Q"
-SOIC-18_W7.5mm,2.75,2.75,3D model only,
+SOIC-18_W7.5mm,2.75,2.75,Datasheet and 3D model,"2.65 mm: ULN2803ADWR datasheet, page 19"
 SOIC-20_W7.5mm,2.75,2.75,Datasheet and 3D model,"2.65 mm: TI SLRS076B, drawing DW0020A 4220724/A, page 18"
-SOIC-24_W7.50mm,2.75,2.75,3D model only,
-SOIC-28_W7.5mm,2.75,2.75,3D model only,
-SOIC-6-5_W4.55mm,2.20,2.20,3D model only,
+SOIC-24_W7.50mm,2.75,2.75,Datasheet and 3D model,"2.64 mm: A3967SLBTR-T datasheet, page 15"
+SOIC-28_W7.5mm,2.75,2.75,Datasheet and 3D model,"2.65 mm: MCP23017 datasheet, page 31"
+SOIC-6-5_W4.55mm,2.30,2.20,Datasheet and 3D model,"2.3 mm: TLP2361 datasheet, page 15"
 SOIC-7-8_W3.9mm,1.75,1.60,Datasheet and 3D model,"1.75 mm: Power Integrations LinkSwitch-TN2, Rev. Q, 06/23, page 23"
-SOIC-8-1EP_W3.9mm,1.75,1.75,3D model only,
+SOIC-8-1EP_W3.9mm,1.75,1.75,Datasheet and 3D model,"1.75 mm: IXDN609SI datasheet, page 11"
 SOIC-8_5.84x3.91mm_Gap4.32mm,3.32,3.32,Datasheet and 3D model,"3.17 mm: Vishay 83647, Rev. 2.3, 13 July 2023, page 6"
 SOIC-8_W3.9mm,1.75,1.75,Datasheet and 3D model,"1.75 mm: Microchip DS20005167C, July 2014. Replacement guide: TB3101, page 22-23"
 SOIC-8_W3.9mm_Gap4.2mm,1.75,1.75,Datasheet and 3D model,"1.75 mm: TI ISO1540, drawing D0008A 4214825/C"
-SOIC-8_W5.3mm,2.16,2.16,3D model only,
+SOIC-8_W5.3mm,2.16,2.16,Datasheet and 3D model,"2.16 mm: ATtiny85 datasheet, page 208"
 SOIC-8_W5.6mm,2.16,2.16,Datasheet and 3D model,"2.16 mm: W25Q32JVSSIQ-TR datasheet, page 68"
-SOP-4_W3.81mm,2.10,2.10,3D model only,
+SOP-4_W3.81mm,2.16,2.10,Datasheet and 3D model,"2.16 mm: CPC1002NTR datasheet, page 6"
 SOT-143-4,1.12,1.10,Datasheet and 3D model,"1.12 mm: SP0503BAHTG datasheet, page 5"
 SOT-223,1.80,1.70,Datasheet and 3D model,"1.8 mm: LD1117S33CTR datasheet, page 29"
-SOT-223-4,1.70,1.70,3D model only,
+SOT-223-4,1.80,1.70,Datasheet and 3D model,"1.8 mm: LM317DCYR datasheet, page 35"
 SOT-23-3,1.20,1.20,Datasheet and 3D model,"1.15 mm: BSS138-7-F datasheet, page 5"
-SOT-23-6,1.55,1.55,3D model only,
-SOT-23-8,1.20,1.20,3D model only,
-SOT-23W,1.00,1.00,3D model only,
-SOT-3,0.50,0.50,3D model only,
-SOT-323,1.10,1.10,3D model only,
-SOT-353,1.10,1.10,3D model only,
+SOT-23-6,1.55,1.55,Datasheet and 3D model,"1.45 mm: SN74LVC2G17DBVR datasheet, page 25"
+SOT-23-8,1.45,1.20,Datasheet and 3D model,"1.45 mm: INA219 datasheet, page 36"
+SOT-23W,1.13,1.00,Datasheet and 3D model,"1.13 mm: A1324LLHLT/T datasheet, page 11"
+SOT-3,0.55,0.50,Datasheet and 3D model,"0.55 mm: TPD2EUSB30DRTR datasheet, page 20"
+SOT-323,1.10,1.10,Datasheet and 3D model,"1.1 mm: PESD1CAN-U datasheet, page 7"
+SOT-353,1.10,1.10,Datasheet and 3D model,"1.1 mm: SN74LVC1G125 datasheet, page 47"
 SOT-363,1.10,1.10,Datasheet and 3D model,"1.1 mm: Microchip DS20002147C, page 49"
-SOT-523,0.75,0.75,3D model only,
-SOT-553,0.63,0.63,3D model only,
+SOT-523,0.90,0.75,Datasheet and 3D model,"0.9 mm: DMG1012T-7 datasheet, page 6"
+SOT-553,0.63,0.63,Datasheet and 3D model,"0.6 mm: TPD2E001DRLR datasheet, page 21"
 SOT-563,0.63,0.63,Datasheet and 3D model,"0.6 mm: TMP112AIDRLT datasheet, page 3"
 SOT-753,1.55,1.55,Datasheet and 3D model,"1.45 mm: MCP73811T-420I-OT, MCP73812T-420I-OT datasheet, page 16"
 SOT23-6L,1.55,1.55,Datasheet and 3D model,"1.45 mm: USBLC6-2SC6 datasheet, page 12"
 SPH0645LM4H-B,0.98,0.98,Datasheet and 3D model,"0.98 mm: SPH0645LM4H-B datasheet, page 1"
-SSOP-16_W3.90mm,1.85,1.85,3D model only,
-SSOP-20_W3.9mm,1.63,1.63,3D model only,
-SSOP-20_W5.3mm,2.10,2.10,3D model only,
-SSOP-24_W5.30mm,2.10,2.10,3D model only,
+SSOP-16_W3.90mm,1.85,1.85,Datasheet and 3D model,"1.75 mm: FT230XS-U datasheet, page 32"
+SSOP-20_W3.9mm,1.75,1.63,Datasheet and 3D model,"1.75 mm: FT231XS-U datasheet, page 31"
+SSOP-20_W5.3mm,2.10,2.10,Datasheet and 3D model,"2 mm: AR1100-I_SS datasheet, page 41"
+SSOP-24_W5.30mm,2.10,2.10,Datasheet and 3D model,"2 mm: CD74HC4067 datasheet, page 27"
 SSOP-28_W5.30mm,2.10,2.10,Datasheet and 3D model,"2 mm: FTDI FT_001521 Version 1.5 (1.7 exists, site blocked), page 31"
 SiTIME_SMD-6-1EP,0.91,0.91,Datasheet and 3D model,"0.9 mm: SIT9102AI datasheet, page 1"
 Smoke_Sensor_MAX30105EFD+,1.57,1.57,Datasheet and 3D model,"1.55 mm: MAX30105EFD+ datasheet, page 2"
-Socket_DIP-14_7.62mm_Conn,5.10,5.10,3D model only,
-Socket_DIP-16_7.62mm_Conn,5.10,5.10,3D model only,
-Socket_DIP-18_7.62mm_Conn,5.10,5.10,3D model only,
-Socket_DIP-20_7.62mm_Conn,5.10,5.10,3D model only,
-Socket_DIP-24_15.24mm_Conn,5.10,5.10,3D model only,
-Socket_DIP-24_7.62mm_Conn,5.10,5.10,3D model only,
-Socket_DIP-28_15.24mm_Conn,5.10,5.10,3D model only,
-Socket_DIP-28_7.62mm_Conn,5.10,5.10,3D model only,
-Socket_DIP-32_15.24mm_Conn,5.10,5.10,3D model only,
-Socket_DIP-40_15.24mm_Conn,5.10,5.10,3D model only,
-Switch_Nav_12.4x12.4mm_SMD_JS5208,12.20,12.20,3D model only,
-Switch_Slide_11.6x4mm_EG1218,7.40,7.40,3D model only,
-Switch_Slide_11.6x4mm_SJ-3523-SMT,5.00,5.00,3D model only,
-Switch_Slide_JS202011SCQN,5.50,5.50,3D model only,
-Switch_Tactile_SMD_4.5x4.5mm_TL3315NF160Q,0.55,0.55,3D model only,
-Switch_Tactile_SMD_6x6mm,4.98,4.98,3D model only,
-Switch_Tactile_SMD_6x6mm_PTS645,4.30,4.30,3D model only,
-Switch_Tactile_SMD_B3U-1000P,1.60,1.60,3D model only,
-Switch_Tactile_THT_6x6mm,5.00,5.00,3D model only,
-Switch_Tactile_THT_6x6mm_MJTP1230,4.30,4.30,3D model only,
-Switch_Tactile_THT_B3F-1052,7.30,7.30,3D model only,
-Switch_Tactile_THT_B3F-1xxx,4.30,4.30,3D model only,
-Switch_Toggle_ATE1D-2M3-10-Z,17.81,17.81,3D model only,
-TCO_5.5mm_Radial,25.00,25.00,3D model only,
-TDFN-8-1EP,0.87,0.87,3D model only,
-TERM_BLOCK_1x3_P5.08MM,10.00,10.00,3D model only,
+Socket_DIP-14_7.62mm_Conn,5.25,5.10,Datasheet and 3D model,"5.25 mm: A_14_LC_TT datasheet, page 1"
+Socket_DIP-16_7.62mm_Conn,5.25,5.10,Datasheet and 3D model,"5.25 mm: A_16_LC_TT datasheet, page 1"
+Socket_DIP-18_7.62mm_Conn,5.25,5.10,Datasheet and 3D model,"5.25 mm: A_18_LC_TT datasheet, page 1"
+Socket_DIP-20_7.62mm_Conn,5.25,5.10,Datasheet and 3D model,"5.25 mm: A_20_LC_TT datasheet, page 1"
+Socket_DIP-24_15.24mm_Conn,5.25,5.10,Datasheet and 3D model,"5.25 mm: A_24_LC_TT datasheet, page 1"
+Socket_DIP-24_7.62mm_Conn,5.25,5.10,Datasheet and 3D model,"5.25 mm: A_24_LC_7_T datasheet, page 1"
+Socket_DIP-28_15.24mm_Conn,5.25,5.10,Datasheet and 3D model,"5.25 mm: A_28_LC_TT datasheet, page 1"
+Socket_DIP-28_7.62mm_Conn,5.25,5.10,Datasheet and 3D model,"5.25 mm: ED281DT datasheet, page 1"
+Socket_DIP-32_15.24mm_Conn,5.25,5.10,Datasheet and 3D model,"5.25 mm: A_32_LC_TT datasheet, page 1"
+Socket_DIP-40_15.24mm_Conn,5.25,5.10,Datasheet and 3D model,"5.25 mm: A_40_LC_TT datasheet, page 1"
+Switch_Nav_12.4x12.4mm_SMD_JS5208,12.20,12.20,Datasheet and 3D model,"12.2 mm: JS5208 datasheet, page 1"
+Switch_Slide_11.6x4mm_EG1218,7.90,7.40,Datasheet and 3D model,"7.9 mm: EG1218 datasheet, page 1"
+Switch_Slide_11.6x4mm_SJ-3523-SMT,5.50,5.00,Datasheet and 3D model,"5.5 mm: SJ-3523-SMT-TR datasheet, page 2"
+Switch_Slide_JS202011SCQN,5.50,5.50,Datasheet and 3D model,"5.5 mm: JS202011 (2) datasheet, page 3"
+Switch_Tactile_SMD_4.5x4.5mm_TL3315NF160Q,0.60,0.55,Datasheet and 3D model,"0.6 mm: TL3315NF160Q datasheet, page 1"
+Switch_Tactile_SMD_6x6mm,5.38,4.98,Datasheet and 3D model,"5.38 mm: FSM4JSMATR datasheet, page 2"
+Switch_Tactile_SMD_6x6mm_PTS645,4.40,4.30,Datasheet and 3D model,"4.4 mm: PTS645SM43SMTR92 datasheet, page 3"
+Switch_Tactile_SMD_B3U-1000P,1.75,1.60,Datasheet and 3D model,"1.75 mm: B3U-1000P datasheet, page 2"
+Switch_Tactile_THT_6x6mm,5.30,5.00,Datasheet and 3D model,"5.3 mm: 1825910-6 datasheet, page 1"
+Switch_Tactile_THT_6x6mm_MJTP1230,4.30,4.30,Datasheet and 3D model,"4.3 mm: MJTP1230 datasheet, page 3"
+Switch_Tactile_THT_B3F-1052,7.50,7.30,Datasheet and 3D model,"7.5 mm: B3F_1052 datasheet, page 5"
+Switch_Tactile_THT_B3F-1xxx,4.50,4.30,Datasheet and 3D model,"4.5 mm: B3F-1000 datasheet, page 4"
+Switch_Toggle_ATE1D-2M3-10-Z,18.00,17.81,Datasheet and 3D model,"18 mm: ATE1D-2M3-10-Z datasheet, page 2"
+TCO_5.5mm_Radial,26.50,25.00,Datasheet and 3D model,"26.5 mm: DFP10112 (TCO_5.5mm_Radial) datasheet, page 2"
+TDFN-8-1EP,0.90,0.87,Datasheet and 3D model,"0.9 mm: MR25H256CDC datasheet, page 21"
+TERM_BLOCK_1x3_P5.08MM,10.30,10.00,Datasheet and 3D model,"10.3 mm: OSTTC032162 datasheet, page 1"
 TFLGA-16_3x3.25mm,1.07,1.07,Datasheet and 3D model,"1.06 mm: ADXL362BCCZ-RL7 datasheet, page 1"
 TFLGA-16_3x3mm,1.02,1.02,Datasheet and 3D model,"1 mm: H3LIS331DLTR datasheet, page 1"
-TFQFN-24-1EP_4x4mm,0.77,0.77,3D model only,
-TFSOP-12-16_W3.00mm,0.95,0.95,3D model only,
-TFSOP-16_W3.00mm,0.95,0.95,3D model only,
+TFQFN-24-1EP_4x4mm,1.00,0.77,Datasheet and 3D model,"1 mm: CAP1188-1-CP-TR datasheet, page 86"
+TFSOP-12-16_W3.00mm,1.10,1.10,Datasheet and 3D model,"1.1 mm: LT3748 datasheet, page 32"
+TFSOP-16_W3.00mm,1.10,0.95,Datasheet and 3D model,"1.1 mm: LTC2991 datasheet, page 30"
 TLGA-8_3x5,1.25,1.21,Datasheet and 3D model,"1.25 mm: MPL115A1 datasheet, page 2"
-TO-18-3,6.83,6.83,3D model only,
-TO-204AA,9.00,9.00,3D model only,
-TO-220-11,21.10,21.10,3D model only,
-TO-220-3,18.77,18.77,3D model only,
-TO-220-3_Isolated,19.10,19.10,3D model only,
-TO-220-5,21.45,21.45,3D model only,
-TO-225AA,14.00,14.00,3D model only,
-TO-243AA,1.52,1.52,3D model only,
-TO-247-3,25.27,25.27,3D model only,
-TO-252-3,2.32,2.32,3D model only,
-TO-253-4,1.10,1.10,3D model only,
-TO-261-4,1.70,1.70,3D model only,
-TO-269AA,2.65,2.65,3D model only,
-TO-39-3,8.00,8.00,3D model only,
-TO-39-4,4.10,4.10,3D model only,
-TO-3P-5,22.70,22.70,3D model only,
-TO-3P-5_2-21F1A,28.50,28.50,3D model only,
-TO-92-3,7.30,7.30,3D model only,
-TO-92-3-135AN,7.30,7.30,3D model only,
-TO-92-3-135AR,7.30,7.30,3D model only,
-TO-92-3_E-Line_ZTX450,5.90,5.90,3D model only,
-TO-92-3_Formed_Leads,7.30,7.30,3D model only,
-TO-92-3_Formed_Leads_BS08D,6.00,6.00,3D model only,
-TO-92-3_Formed_Leads_TSSP58038,10.35,10.35,3D model only,
-TO-92Flat-3_OH090U,6.57,6.57,3D model only,
-TO-92Flat-3_US5881,5.05,5.05,3D model only,
-TOP-3_Vertical_Insulated,22.70,22.70,3D model only,
-TQFN-20-1EP_5x5mm,0.80,0.80,3D model only,
+TO-18-3,6.83,6.83,Datasheet and 3D model,"5.33 mm: 2N2222A datasheet, page 2"
+TO-204AA,9.00,9.00,Datasheet and 3D model,"8.51 mm: MJ21193 datasheet, page 6"
+TO-220-11,21.10,21.10,Datasheet and 3D model,"20.82 mm: LM3886T_NOPB datasheet, page 29"
+TO-220-3,22.86,18.77,Datasheet and 3D model,"22.86 mm: TIP30C datasheet, page 4"
+TO-220-3_Isolated,20.90,19.10,Datasheet and 3D model,"20.9 mm: 2SA1837(F,M) datasheet, page 1"
+TO-220-5,21.45,21.45,Datasheet and 3D model,"20.92 mm: LM1875 datasheet, page 16"
+TO-225AA,14.20,14.00,Datasheet and 3D model,"14.2 mm: KSA1220AYS datasheet, page 5"
+TO-243AA,1.60,1.52,Datasheet and 3D model,"1.6 mm: SKY65017-70LF datasheet, page 7"
+TO-247-3,25.27,25.27,Datasheet and 3D model,"24.45 mm: TIP142 datasheet, page 7"
+TO-252-3,2.38,2.32,Datasheet and 3D model,"2.38 mm: MC7805BDTRKG datasheet, page 26"
+TO-253-4,1.10,1.10,Datasheet and 3D model,"1.1 mm: PRTR5V0U2X,215 datasheet, page 7"
+TO-261-4,1.80,1.70,Datasheet and 3D model,"1.8 mm: LT3092 datasheet, page 21"
+TO-269AA,2.90,2.65,Datasheet and 3D model,"2.9 mm: MB6S datasheet, page 4"
+TO-39-3,8.00,8.00,Datasheet and 3D model,"6.6 mm: 2N2219A datasheet, page 2"
+TO-39-4,4.25,4.10,Datasheet and 3D model,"4.25 mm: MLX90614 datasheet, page 47"
+TO-3P-5,24.20,22.70,Datasheet and 3D model,"24.2 mm: 2SA1492 datasheet, page 1"
+TO-3P-5_2-21F1A,29.00,28.50,Datasheet and 3D model,"29 mm: 2SA1943-O(Q) datasheet, page 1"
+TO-92-3,7.30,7.30,Datasheet and 3D model,"5.34 mm: LM334 datasheet, page 28"
+TO-92-3-135AN,7.30,7.30,Datasheet and 3D model,"5.33 mm: 2N7000 datasheet, page 8"
+TO-92-3-135AR,8.77,7.30,Datasheet and 3D model,"8.77 mm: 2N7000TA datasheet, page 4"
+TO-92-3_E-Line_ZTX450,6.51,5.90,Datasheet and 3D model,"6.51 mm: ZTX450 datasheet, page 4"
+TO-92-3_Formed_Leads,9.34,7.30,Datasheet and 3D model,"9.34 mm: TL431CLPM datasheet, page 78"
+TO-92-3_Formed_Leads_BS08D,7.50,6.00,Datasheet and 3D model,"7.5 mm: BS08D-T112 datasheet, page 1"
+TO-92-3_Formed_Leads_TSSP58038,10.35,10.35,Datasheet and 3D model,"8.55 mm: TSSP58038 datasheet, page 6"
+TO-92Flat-3_OH090U,6.57,6.57,Datasheet and 3D model,"4.65 mm: OH090U datasheet, page 2"
+TO-92Flat-3_US5881,5.05,5.05,Datasheet and 3D model,"4.95 mm: US5881 datasheet, page 10"
+TOP-3_Vertical_Insulated,22.70,22.70,Datasheet and 3D model,"21.1 mm: BTA41-600BRG datasheet, page 7"
+TQFN-20-1EP_5x5mm,0.80,0.80,Datasheet and 3D model,"0.8 mm: MAX31865ATP+ package drawing 21-0140 Rev AM, page 2"
 TQFN-44-1EP_7x7mm,0.80,0.77,Datasheet and 3D model,"0.8 mm: MAX9744ETH+T datasheet, page 1"
 TQFP-100_12x12mm,1.20,1.10,Datasheet and 3D model,"1.2 mm: PIC32MX795F512L-80I_PT datasheet, page 404"
 TQFP-100_14x14mm,1.20,1.10,Datasheet and 3D model,"1.2 mm: ATMEGA2560-16AU datasheet, page 395"
 TQFP-32_7x7mm,1.20,1.10,Datasheet and 3D model,"1.2 mm: ATMEGA328P-AU datasheet, page 436"
-TQFP-44_10x10mm,1.10,1.10,3D model only,
-TQFP-48_7x7mm,1.10,1.10,3D model only,
-TQFP-64_7x7mm,1.50,1.50,3D model only,
-TSSOP-14_W4.4mm,1.20,1.20,3D model only,
-TSSOP-16-1EP_W4.40mm,1.20,1.20,3D model only,
-TSSOP-20-1EP_W4.4mm,1.20,1.20,3D model only,
+TQFP-44_10x10mm,1.20,1.10,Datasheet and 3D model,"1.2 mm: PIC18F4550-I-PT datasheet, page 416"
+TQFP-48_7x7mm,1.20,1.10,Datasheet and 3D model,"1.2 mm: ATSAMD21 datasheet, page 1001"
+TQFP-64_7x7mm,1.60,1.50,Datasheet and 3D model,"1.6 mm: W7500 datasheet, page 115"
+TSSOP-14_W4.4mm,1.20,1.20,Datasheet and 3D model,"1.2 mm: TXB0104PWR datasheet, page 52"
+TSSOP-16-1EP_W4.40mm,1.20,1.20,Datasheet and 3D model,"1.2 mm: DRV8833PWPR datasheet, page 26"
+TSSOP-20-1EP_W4.4mm,1.20,1.20,Datasheet and 3D model,"1.2 mm: TLC59711PWPR datasheet, page 36"
 TSSOP-20_W4.4mm,1.20,1.20,Datasheet and 3D model,"1.2 mm: STM32F030F4P6 datasheet, page 85"
-TSSOP-24_W4.40mm,0.97,0.97,3D model only,
-TSSOP-28-1EP_W4.40mm,1.10,1.10,3D model only,
+TSSOP-24_W4.40mm,1.20,0.97,Datasheet and 3D model,"1.2 mm: TCA9548APWR datasheet, page 36"
+TSSOP-28-1EP_W4.40mm,1.20,1.10,Datasheet and 3D model,"1.2 mm: DRV8825PWPR datasheet, page 33"
 TSSOP-28_W4.40mm,1.10,1.10,Datasheet and 3D model,"1.1 mm: NXP PCA9685 Rev. 4, page 44"
-TSSOP-28_W5.60mm,2.10,2.10,3D model only,
-TSSOP-8_W3mm,1.10,1.10,3D model only,
+TSSOP-28_W5.60mm,2.10,2.10,Datasheet and 3D model,"2 mm: CY7C65213-28PVXIT datasheet, page 24"
+TSSOP-8_W3mm,1.10,1.10,Datasheet and 3D model,"1.1 mm: INA333AIDGKR datasheet, page 28"
 TSSOP-8_W4.4mm,1.20,1.10,Datasheet and 3D model,"1.2 mm: SPV1040TTR datasheet, page 10"
-Term_Block_1x10_P5.08mm,10.00,10.00,3D model only,
-Term_Block_1x12_P5.08mm,10.00,10.00,3D model only,
-Term_Block_1x12_P5mm,10.00,10.00,3D model only,
+Term_Block_1x10_P5.08mm,10.30,10.00,Datasheet and 3D model,"10.3 mm: OSTTC102162 datasheet, page 1"
+Term_Block_1x12_P5.08mm,10.30,10.00,Datasheet and 3D model,"10.3 mm: OSTTC122162 datasheet, page 1"
+Term_Block_1x12_P5mm,10.30,10.00,Datasheet and 3D model,"10.3 mm: OSTTC120162 datasheet, page 1"
 Term_Block_1x2_P10.16mm,10.00,10.00,3D model only,
-Term_Block_1x2_P5.08MM,10.00,10.00,3D model only,
-Term_Block_1x2_P5mm,10.00,10.00,3D model only,
-Term_Block_1x3_P5mm,10.00,10.00,3D model only,
-Term_Block_1x4_P5.08mm,10.00,10.00,3D model only,
-Term_Block_1x4_P5mm,10.00,10.00,3D model only,
-Term_Block_1x5_P5.08mm,10.00,10.00,3D model only,
-Term_Block_1x5_P5mm,10.00,10.00,3D model only,
-Term_Block_1x6_P5.08mm,10.00,10.00,3D model only,
-Term_Block_1x6_P5mm,10.00,10.00,3D model only,
-Term_Block_1x7_P5.08mm,10.00,10.00,3D model only,
-Term_Block_1x7_P5mm,10.00,10.00,3D model only,
-Term_Block_1x8_P5.08mm,10.00,10.00,3D model only,
-Term_Block_1x8_P5mm,10.00,10.00,3D model only,
+Term_Block_1x2_P5.08MM,10.30,10.00,Datasheet and 3D model,"10.3 mm: OSTTC032162 datasheet, page 1"
+Term_Block_1x2_P5mm,10.30,10.00,Datasheet and 3D model,"10.3 mm: OSTTC030162 datasheet, page 1"
+Term_Block_1x3_P5mm,10.30,10.00,Datasheet and 3D model,"10.3 mm: OSTTC030162 datasheet, page 1"
+Term_Block_1x4_P5.08mm,10.30,10.00,Datasheet and 3D model,"10.3 mm: OSTTC042162 datasheet, page 1"
+Term_Block_1x4_P5mm,10.30,10.00,Datasheet and 3D model,"10.3 mm: OSTTC040162 datasheet, page 1"
+Term_Block_1x5_P5.08mm,10.30,10.00,Datasheet and 3D model,"10.3 mm: OSTTC052162 datasheet, page 1"
+Term_Block_1x5_P5mm,10.30,10.00,Datasheet and 3D model,"10.3 mm: OSTTC050162 datasheet, page 1"
+Term_Block_1x6_P5.08mm,10.30,10.00,Datasheet and 3D model,"10.3 mm: OSTTC062162 datasheet, page 1"
+Term_Block_1x6_P5mm,10.30,10.00,Datasheet and 3D model,"10.3 mm: OSTTC060162 datasheet, page 1"
+Term_Block_1x7_P5.08mm,10.30,10.00,Datasheet and 3D model,"10.3 mm: OSTTC072162 datasheet, page 1"
+Term_Block_1x7_P5mm,10.30,10.00,Datasheet and 3D model,"10.3 mm: OSTTC070162 datasheet, page 1"
+Term_Block_1x8_P5.08mm,10.30,10.00,Datasheet and 3D model,"10.3 mm: OSTTC082162 datasheet, page 1"
+Term_Block_1x8_P5mm,10.30,10.00,Datasheet and 3D model,"10.3 mm: OSTTC080162 datasheet, page 1"
 Terminal_Block_D1.3mm_P5mm,11.40,11.40,Datasheet and 3D model,"11.3 mm: 1935161 datasheet, page 1"
-Test-Point-Pin_SMD_D2.79mm,4.32,4.32,3D model only,
-Test_Jack_Horiz,5.16,5.16,3D model only,
-Test_Jack_Horiz_Red,5.16,5.16,3D model only,
-Test_Point_2.67x1.02mm,1.50,1.50,3D model only,
-Test_Point_3.43x1.78mm,2.30,2.30,3D model only,
-Test_Point_D1.02mm,4.60,4.60,3D model only,
-Test_Point_D1.02mm_Black,4.60,4.60,3D model only,
-Test_Point_D1.02mm_White,4.60,4.60,3D model only,
-Test_Point_D1.6mm,8.10,8.10,3D model only,
-Thermocouple_Connector_PCC-SMP-K,6.60,6.60,3D model only,
-Tilt_Switch_RB-220-07A_R,6.50,6.50,3D model only,
-Toggle_Switch_100SP1T1B4M2QE,29.36,29.36,3D model only,
-Toggle_Switch_100SP1T2B4M6QE,6.86,6.86,3D model only,
-Trans_SOT-223-4,1.70,1.70,3D model only,
-Trimpot_3.8mmx3.6mm_TC33X-2-103E,1.20,1.20,3D model only,
-UDFN-6-1EP_2x2mm,0.82,0.82,3D model only,
+Test-Point-Pin_SMD_D2.79mm,4.58,4.32,Datasheet and 3D model,"4.58 mm: 1508-0-57-15-00-00-03-0 datasheet, page 1"
+Test_Jack_Horiz,5.16,5.16,Datasheet and 3D model,"5.16 mm: 105-1103-001 datasheet, page 1"
+Test_Jack_Horiz_Red,5.16,5.16,Datasheet and 3D model,"5.16 mm: 105-1102-001 datasheet, page 1"
+Test_Point_2.67x1.02mm,1.50,1.50,Datasheet and 3D model,"1.5 mm: 5029 (Keystone K75p61, June 2025) datasheet, page 1"
+Test_Point_3.43x1.78mm,2.30,2.30,Datasheet and 3D model,"2.3 mm: 5029 (Keystone K75p61, June 2025) datasheet, page 1"
+Test_Point_D1.02mm,4.60,4.60,Datasheet and 3D model,"4.6 mm: Keystone 5000 test points datasheet, page 1"
+Test_Point_D1.02mm_Black,4.60,4.60,Datasheet and 3D model,"4.6 mm: Keystone 5000 test points datasheet, page 1"
+Test_Point_D1.02mm_White,4.60,4.60,Datasheet and 3D model,"4.6 mm: Keystone 5000 test points datasheet, page 1"
+Test_Point_D1.6mm,8.10,8.10,Datasheet and 3D model,"8.1 mm: Keystone 5000 test points datasheet, page 1"
+Thermocouple_Connector_PCC-SMP-K,6.60,6.60,Datasheet and 3D model,"6.3 mm: PCC-SMP-K (PRT-13612) datasheet, page 1"
+Tilt_Switch_RB-220-07A_R,6.50,6.50,Datasheet and 3D model,"6.5 mm: RB-220-07A R (RB series) datasheet, page 1"
+Toggle_Switch_100SP1T1B4M2QE,29.68,29.36,Datasheet and 3D model,"29.68 mm: 100SP1T1B4M2QE datasheet, page 2"
+Toggle_Switch_100SP1T2B4M6QE,6.86,6.86,Datasheet and 3D model,"6.86 mm: 100SP1T2B4M6QE datasheet, page 2"
+Trans_SOT-223-4,1.80,1.70,Datasheet and 3D model,"1.8 mm: Fairchild SOT-223 drawing MKT-MA04AREV3 in the 2N3904TA datasheet, page 10"
+Trimpot_3.8mmx3.6mm_TC33X-2-103E,1.50,1.20,Datasheet and 3D model,"1.5 mm: TC33X-2-103E datasheet, page 1"
+UDFN-6-1EP_2x2mm,0.82,0.82,Datasheet and 3D model,"0.65 mm: MAX44009 datasheet, page 19"
 UDFN-6-1EP_2x2mm_USON,0.65,0.64,Datasheet and 3D model,"0.65 mm: OPT3001DNPT datasheet, page 1"
-UFBGA_WLCSP-62,0.51,0.51,3D model only,
+UFBGA_WLCSP-62,0.55,0.51,Datasheet and 3D model,"0.55 mm: NRF51822-CFAC-R datasheet, page 55"
 UFDFN-10_2.5x1mm,0.65,0.59,Datasheet and 3D model,"0.65 mm: RCLAMP0524PATCT datasheet, page 11"
-UFDFN-6_1.45x1mm,0.63,0.63,3D model only,
-UFQFN-28-1EP_4x4mm,0.57,0.57,3D model only,
+UFDFN-6_1.45x1mm,0.63,0.63,Datasheet and 3D model,"0.6 mm: TPD4S012DRYR datasheet, page 18"
+UFQFN-28-1EP_4x4mm,0.60,0.57,Datasheet and 3D model,"0.6 mm: SX1509BIULTRT datasheet, page 39"
 UFQFN-32-1EP_5x5mm,0.60,0.60,Datasheet and 3D model,"0.6 mm: CSR1010A05-IQQM-R datasheet, page 2"
-UMCoax_Pin_1909763-1,1.25,1.25,3D model only,
-USB-C_Female_12401X,3.28,3.28,3D model only,
-USB-C_Female_CX70M-24P1,1.35,1.35,3D model only,
+UMCoax_Pin_1909763-1,1.50,1.25,Datasheet and 3D model,"1.5 mm: 1909763-1 datasheet, page 1"
+USB-C_Female_12401X,3.53,3.28,Datasheet and 3D model,"3.53 mm: 12401598E4#2A datasheet, page 1"
+USB-C_Female_CX70M-24P1,1.35,1.35,Datasheet and 3D model,"1.3 mm: CX70M-24P1 datasheet, page 5"
 USB-C_Female_E8124-015-01,3.20,3.20,3D model only,
-USB-C_Female_Vert_DX07S024WJ3R400,10.00,10.00,3D model only,
+USB-C_Female_Vert_DX07S024WJ3R400,10.00,10.00,Datasheet and 3D model,"10 mm: DX07S024WJ3R400 datasheet, page 10"
 USB-C_Male_EdgeMnt_DX07P024AJ1R1500,1.20,1.20,3D model only,
 USB-C_Male_EdgeMnt_DX07P024MJ1R1500,1.18,1.18,3D model only,
-USB-C_Rugged_RA_MUSBRM1C1M0,7.55,7.55,3D model only,
-USB_A_Female_AU-Y1006-3,3.95,3.95,3D model only,
+USB-C_Rugged_RA_MUSBRM1C1M0,7.80,7.55,Datasheet and 3D model,"7.8 mm: p-musbr-m1c1-xx datasheet, page 1"
+USB_A_Female_AU-Y1006-3,4.05,3.95,Datasheet and 3D model,"4.05 mm: AU-Y1006-3 datasheet, page 1"
 USB_A_Female_E8199-001-01,7.00,7.00,3D model only,
-USB_A_Female_UE27AC54100,7.40,7.40,3D model only,
-USB_A_Female_Vertical_RA_73725-0110BLF,14.28,14.28,3D model only,
-USB_Male_A_UP2-AH-1-TH,3.20,3.20,3D model only,
+USB_A_Female_UE27AC54100,7.40,7.40,Datasheet and 3D model,"7.37 mm: UE27AC54100 datasheet, page 1"
+USB_A_Female_Vertical_RA_73725-0110BLF,14.28,14.28,Datasheet and 3D model,"14.03 mm: 73725-0110BLF datasheet, page 1"
+USB_Male_A_UP2-AH-1-TH,3.60,3.20,Datasheet and 3D model,"3.6 mm: UP2-AH-1-TH datasheet, page 2"
 USB_Micro_AB_Female_0475890001,2.75,2.75,3D model only,
-USB_Micro_A_3.1_Female_GSB443T33HR,5.70,5.70,3D model only,
+USB_Micro_A_3.1_Female_GSB443T33HR,5.70,5.70,Datasheet and 3D model,"5.55 mm: gsb443t33hr datasheet, page 1"
 USB_Micro_B_Female_0473460001,2.70,2.70,3D model only,
-USB_Micro_B_Female_10103594-0001LF,2.72,2.72,3D model only,
-USB_Micro_B_Female_10118192,2.63,2.63,3D model only,
-USB_Micro_B_Female_10118193-0001LF,2.63,2.63,3D model only,
-USB_Micro_B_Female_10118194-0001LF,2.72,2.72,3D model only,
-USB_Micro_B_Female_1050170001,2.70,2.70,3D model only,
-USB_Micro_B_Female_Vert_1051330001,6.70,6.70,3D model only,
-USB_Micro_B_Male_UJ2-MIBH-4-SMT-TR,2.45,2.45,3D model only,
+USB_Micro_B_Female_10103594-0001LF,2.97,2.72,Datasheet and 3D model,"2.97 mm: 10103594 datasheet, page 1"
+USB_Micro_B_Female_10118192,3.08,2.63,Datasheet and 3D model,"3.08 mm: 10118192 datasheet, page 1"
+USB_Micro_B_Female_10118193-0001LF,3.03,2.63,Datasheet and 3D model,"3.03 mm: 10118193-0001LF datasheet, page 1"
+USB_Micro_B_Female_10118194-0001LF,2.93,2.72,Datasheet and 3D model,"2.93 mm: 10118194 datasheet, page 1"
+USB_Micro_B_Female_1050170001,2.83,2.70,Datasheet and 3D model,"2.83 mm: 1050170001 datasheet, page 1"
+USB_Micro_B_Female_Vert_1051330001,6.95,6.70,Datasheet and 3D model,"6.95 mm: 1051330001 datasheet, page 1"
+USB_Micro_B_Male_UJ2-MIBH-4-SMT-TR,2.86,2.45,Datasheet and 3D model,"2.86 mm: UJ2-MIBH-4-SMT-TR datasheet, page 2"
 USB_Mini_B_Female_548190519,3.95,3.95,3D model only,
-USB_Mini_B_Female_690-005-299-043,4.00,4.00,3D model only,
-USB_Mini_B_Female_UJ2-MBH-1-SMT-TR,4.00,4.00,3D model only,
-USB_Mini_B_Female_UX60-MB-5ST,3.95,3.95,3D model only,
+USB_Mini_B_Female_690-005-299-043,4.00,4.00,Datasheet and 3D model,"3.95 mm: 690-005-299-043 datasheet, page 1"
+USB_Mini_B_Female_UJ2-MBH-1-SMT-TR,4.21,4.00,Datasheet and 3D model,"4.21 mm: UJ2-MBH-1-SMT-TR datasheet, page 2"
+USB_Mini_B_Female_UX60-MB-5ST,3.95,3.95,Datasheet and 3D model,"3.95 mm: UX60-MB-5ST datasheet, page 4"
 VFLGA-12_2x2mm,1.02,1.02,Datasheet and 3D model,"1 mm: LIS3MDLTR datasheet, page 26"
 VFLGA-16_3x3mm,1.02,1.02,Datasheet and 3D model,"1 mm: LIS331DLHTR datasheet, page 1"
-VFQFN-16-1EP_3x3mm,0.79,0.79,3D model only,
+VFQFN-16-1EP_3x3mm,0.90,0.79,Datasheet and 3D model,"0.9 mm: PE42423MLBA-Z datasheet, page 11"
 VFQFN-28-1EP_5x5mm,1.00,0.92,Datasheet and 3D model,"1 mm: CP2102-GMR datasheet, page 13"
 VFQFN-28-1EP_5x5mm_EP3.15x3.15mm,0.92,0.92,Datasheet and 3D model,"0.9 mm: A4988SETTR-T datasheet, page 1"
-VFQFN-28-1EP_5x5mm_EP3.1x3.1mm,0.92,0.92,3D model only,
-VFQFN-40-1EP_6x6mm,0.78,0.78,3D model only,
-VFQFN-64-1EP_9x9mm,0.75,0.75,3D model only,
+VFQFN-28-1EP_5x5mm_EP3.1x3.1mm,0.92,0.92,Datasheet and 3D model,"0.9 mm: TMC2202_TMC2208_TMC2224_datasheet_rev1.14 datasheet, page 77"
+VFQFN-40-1EP_6x6mm,1.00,0.78,Datasheet and 3D model,"1 mm: CC2541F256RHAR datasheet, page 34"
+VFQFN-64-1EP_9x9mm,1.00,0.75,Datasheet and 3D model,"1 mm: CC3200R1M2RGCR datasheet, page 71"
 VL53L0CXV0DH_1,1.01,1.01,Datasheet and 3D model,"1 mm: VL53L0CXV0DH_1 datasheet, page 1"
-VOC_Sensor_LGA-10-1EP-2.7x4mm_CCS811B,1.06,1.06,3D model only,
+VOC_Sensor_LGA-10-1EP-2.7x4mm_CCS811B,1.10,1.06,Datasheet and 3D model,"1.1 mm: CCS811 datasheet, page 26"
 VQFN-16_3x3mm,1.02,1.02,Datasheet and 3D model,"1 mm: MMA8452QR1 datasheet, page 1"
-VQFN-28-1EP_6x6mm,0.93,0.93,3D model only,
-VSON-10-1EP_3x3mm,0.77,0.77,3D model only,
+VQFN-28-1EP_6x6mm,1.00,0.93,Datasheet and 3D model,"1 mm: SX1272IMLTRT datasheet, page 125"
+VSON-10-1EP_3x3mm,1.00,0.77,Datasheet and 3D model,"1 mm: TPS61200DRCR datasheet, page 28"
 WFDFN-14-1EP_3x3mm,0.80,0.77,Datasheet and 3D model,"0.8 mm: MAX9814ETD+T datasheet, page 13"
 WFDFN-6_1.5x1.5mm,0.77,0.77,Datasheet and 3D model,"0.75 mm: BQ29700DSET datasheet, page 1"
-WFDFN-8-1EP_3x3mm,0.77,0.77,3D model only,
+WFDFN-8-1EP_3x3mm,0.80,0.77,Datasheet and 3D model,"0.8 mm: LTC2943 datasheet, page 18"
 WFQFN-10_2x2mm,0.76,0.76,Datasheet and 3D model,"0.75 mm: SI1145-A10-GMR datasheet, page 63"
-WFQFN-38-1EP_5x7mm,0.77,0.77,3D model only,
+WFQFN-38-1EP_5x7mm,0.80,0.77,Datasheet and 3D model,"0.8 mm: LTC4020 datasheet, page 40"
 WIFI_Module_ATWINC1500-MR210PB,2.10,2.10,Datasheet and 3D model,"2.1 mm: Microchip DS70005304F, page 28"
 WIFI_Module_ESP8266_2491,3.00,3.00,Datasheet and 3D model,"3 mm: 2491 datasheet, page 2"
-WIFI_Module_WF111-E-V1,2.10,2.10,3D model only,
-WIFI_Module_WF121-A-V2,2.10,2.10,3D model only,
-WQFN-16-1EP_4x4mm,0.75,0.75,3D model only,
-WQFN-20-1EP_4x4mm,0.78,0.78,3D model only,
+WIFI_Module_WF111-E-V1,2.30,2.10,Datasheet and 3D model,"2.3 mm: WF111-E-V1 datasheet, page 27"
+WIFI_Module_WF121-A-V2,2.30,2.10,Datasheet and 3D model,"2.3 mm: WF121-A-V2 datasheet, page 29"
+WQFN-16-1EP_4x4mm,0.80,0.75,Datasheet and 3D model,"0.8 mm: FT230XS-U datasheet, page 34"
+WQFN-20-1EP_4x4mm,0.80,0.78,Datasheet and 3D model,"0.8 mm: TPA2016D2RTJR datasheet, page 47"
 WQFN-24-1EP_4x4mm,0.80,0.77,Datasheet and 3D model,"0.8 mm: CP2104-F03-GM datasheet, page 10"
-WSON-8_2x2mm,0.77,0.77,3D model only,
-WiFi_Module_MRF24WG0MA,2.70,2.70,3D model only,
+WSON-8_2x2mm,0.80,0.77,Datasheet and 3D model,"0.8 mm: DRV8837DSGR datasheet, page 27"
+WiFi_Module_MRF24WG0MA,2.70,2.70,Datasheet and 3D model,"2.7 mm: MRF24WG0MA-I-RM datasheet, page 8"
 Wifi_Module_ESP8266_WRL-13678,5.24,5.24,3D model only,
 Wifi_Module_RN171,3.18,3.18,Datasheet and 3D model,"3.18 mm: RN171-I-RM datasheet, page 2"
 WizNet_Module_WIZ810MJ,17.10,17.10,3D model only,
-XBEE-20_THT,3.50,3.50,3D model only,
-XBEE-20_THT_Whip,29.08,29.08,3D model only,
-XBEE_PRO-20_THT,7.09,7.09,3D model only,
-XBEE_PRO-20_THT_PCB_Antenna,3.50,3.50,3D model only,
+XBEE-20_THT,3.56,3.50,Datasheet and 3D model,"3.56 mm: XB24_API_001 datasheet, page 34"
+XBEE-20_THT_Whip,29.08,29.08,Datasheet and 3D model,"29.08 mm: XB24CZ7WIT_004 datasheet, page 34"
+XBEE_PRO-20_THT,7.11,7.09,Datasheet and 3D model,"7.11 mm: XBP24CZ7SIT_004 datasheet, page 34"
+XBEE_PRO-20_THT_PCB_Antenna,3.50,3.50,Datasheet and 3D model,"3.3 mm: XBP9B_DPST_001 datasheet, page 24"
 XBEE_PRO-20_THT_UFL,4.04,4.04,3D model only,
 XBEE_PRO-20_THT_Whip,29.08,29.08,3D model only,
-XBEE_and_XBEE-PRO_37_SMD,3.17,3.17,3D model only,
+XBEE_and_XBEE-PRO_37_SMD,3.56,3.17,Datasheet and 3D model,"3.56 mm: XB24CZ7UIS_004 datasheet, page 33"
 XDFN-2_1x0.60mm,0.50,0.46,Datasheet and 3D model,"0.5 mm: TPD1E10B06DPYR datasheet, page 1"
-Zigbee_Module_MRF24J40MA,1.70,1.70,3D model only,
-Zigbee_Module_MRF24J40MD,3.35,3.35,3D model only,
+Zigbee_Module_MRF24J40MA,1.70,1.70,Datasheet and 3D model,"1.7 mm: MRF24J40MA-I-RM datasheet, page 7"
+Zigbee_Module_MRF24J40MD,3.48,3.35,Datasheet and 3D model,"3.48 mm: MRF24J40MD-I-RM datasheet, page 5"

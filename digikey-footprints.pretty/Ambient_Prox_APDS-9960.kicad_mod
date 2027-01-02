@@ -5,7 +5,7 @@
 	(footprint "Ambient_Prox_APDS-9960"
 		(layer "F.Cu")
 		(descr "file:///C:/Users/chad_rosencrans/Downloads/AV02-4191EN_DS_Ambient_Prox_APDS-9960_2015-11-13.pdf")
-		(height 1.35)
+		(height 1.55)
 		(property "Reference" "REF**"
 			(at 0 -2.36 0)
 			(layer "F.SilkS")
@@ -633,7 +633,7 @@
 			(type extruded)
 			(uuid "f72a905b-5d6a-5cdb-9653-5f04a7788007")
 			(hide yes)
-			(overall_height 1.35)
+			(overall_height 1.55)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

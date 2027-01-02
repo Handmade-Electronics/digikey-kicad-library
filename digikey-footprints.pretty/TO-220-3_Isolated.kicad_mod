@@ -5,7 +5,7 @@
 	(footprint "TO-220-3_Isolated"
 		(layer "F.Cu")
 		(descr "TO-220 with a plastic-covered tab, Toshiba 2SA1837")
-		(height 19.1)
+		(height 20.9)
 		(property "Reference" "REF**"
 			(at 2.62 -4.1 0)
 			(layer "F.SilkS")
@@ -437,7 +437,7 @@
 			(type extruded)
 			(uuid "b1158b4e-5b5a-5c8c-b59a-91bef176dbd9")
 			(hide yes)
-			(overall_height 19.1)
+			(overall_height 20.9)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

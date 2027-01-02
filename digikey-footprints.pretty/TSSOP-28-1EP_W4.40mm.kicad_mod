@@ -5,7 +5,7 @@
 	(footprint "TSSOP-28-1EP_W4.40mm"
 		(layer "F.Cu")
 		(descr "http://www.ti.com/lit/ds/symlink/tlc5940.pdf")
-		(height 1.1)
+		(height 1.2)
 		(property "Reference" "REF**"
 			(at 0.2 -5.37 0)
 			(layer "F.SilkS")
@@ -1573,7 +1573,7 @@
 			(type extruded)
 			(uuid "64048e79-70df-500c-8911-d4474ac11715")
 			(hide yes)
-			(overall_height 1.1)
+			(overall_height 1.2)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

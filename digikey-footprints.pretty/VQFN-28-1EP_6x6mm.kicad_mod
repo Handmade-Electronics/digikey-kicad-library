@@ -5,7 +5,7 @@
 	(footprint "VQFN-28-1EP_6x6mm"
 		(layer "F.Cu")
 		(descr "http://www.semtech.com/images/datasheet/sx1272.pdf")
-		(height 0.93)
+		(height 1)
 		(property "Reference" "REF**"
 			(at 0 -4.63 0)
 			(layer "F.SilkS")
@@ -1333,7 +1333,7 @@
 			(type extruded)
 			(uuid "26f1d7f1-3f6e-5de0-9f21-b2a540fba50d")
 			(hide yes)
-			(overall_height 0.93)
+			(overall_height 1)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

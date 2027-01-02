@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "XBEE_PRO-20_THT"
 		(layer "F.Cu")
-		(height 7.09)
+		(height 7.11)
 		(property "Reference" "REF**"
 			(at 0 -18.49 0)
 			(layer "F.SilkS")
@@ -2077,7 +2077,7 @@
 			(type extruded)
 			(uuid "fd9ff84f-ba7d-510c-a643-a4f886bbe26c")
 			(hide yes)
-			(overall_height 7.09)
+			(overall_height 7.11)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)

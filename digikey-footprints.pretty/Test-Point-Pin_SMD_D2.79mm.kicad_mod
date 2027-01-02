@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "Test-Point-Pin_SMD_D2.79mm"
 		(layer "F.Cu")
-		(height 4.32)
+		(height 4.58)
 		(property "Reference" "REF**"
 			(at 0 -3.98 0)
 			(layer "F.SilkS")
@@ -188,7 +188,7 @@
 			(type extruded)
 			(uuid "7e0cf3f2-9f70-5ccb-a85e-63d33b72aa64")
 			(hide yes)
-			(overall_height 4.32)
+			(overall_height 4.58)
 			(body_pcb_gap 0)
 			(layer auto)
 			(material plastic)
