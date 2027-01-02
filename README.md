@@ -3,27 +3,26 @@
 ## What the version name means
 
 ```
-v3.0.0-rc1-HE.1
- │ │ │  │   │ └─ Release: goes up if we have to fix this same version
- │ │ │  │   └─── HE: Handmade Electronics
- │ │ │  └─────── Release candidate: a test version. Gone when the final version is out
- │ │ └────────── Small fix: a few small corrections
- │ └──────────── Update: new checks, new footprints or many corrections
- └────────────── Major: a large change, such as needing a newer KiCad
+v10-HE.3.0
+ │  │  │ └─ Goes up for a few small corrections
+ │  │  └─── Goes up for new parts, new checks or many corrections
+ │  └────── HE: Handmade Electronics. Our own version number follows
+ └───────── The KiCad version you need
 ```
 
-The first number tells you which KiCad you need: **version 2 is for KiCad 10, and version 3 is for KiCad 11.** A name without "rc" is a finished version.
+- **Before HE:** the KiCad version the files are for.
+- **After HE:** our library version. Releases with the same HE number have the same parts and corrections.
 
 ## Which version do I need?
 
 | Your KiCad | Use this release | Status | |
 |---|---|---|---|
-| **KiCad 10** | **v2.3.0-HE.1** | Finished. Use this one for real projects | [Download](https://github.com/Handmade-Electronics/digikey-kicad-library/releases/tag/v2.3.0-HE.1) · [What changed](https://github.com/Handmade-Electronics/digikey-kicad-library/blob/v2.3.0-HE.1/CHANGELOG.md) |
-| **KiCad 11** (release candidate 1 or newer) | **v3.0.0-rc1-HE.1** | Test version | [Download](https://github.com/Handmade-Electronics/digikey-kicad-library/releases/tag/v3.0.0-rc1-HE.1) · [What changed](https://github.com/Handmade-Electronics/digikey-kicad-library/blob/v3.0.0-rc1-HE.1/CHANGELOG.md) |
+| **KiCad 10** | **v10-HE.3.0** | Finished. Use this one for real projects | [Download](https://github.com/Handmade-Electronics/digikey-kicad-library/releases/tag/v10-HE.3.0) · [What changed](https://github.com/Handmade-Electronics/digikey-kicad-library/blob/v10-HE.3.0/CHANGELOG.md) |
+| **KiCad 11** (release candidate 1 or newer) | **v11-rc1-HE.3.0** | Test version | [Download](https://github.com/Handmade-Electronics/digikey-kicad-library/releases/tag/v11-rc1-HE.3.0) · [What changed](https://github.com/Handmade-Electronics/digikey-kicad-library/blob/v11-rc1-HE.3.0/CHANGELOG.md) |
 | KiCad 9 or older | None of ours | | See [older versions of KiCad](#older-versions-of-kicad) |
 
-- **KiCad 10 cannot open version 3.** Its files use KiCad 11's new format.
-- **Version 3 is for testing.** KiCad 11 is not finished, and its file format may still change.
+- **KiCad 10 cannot open the KiCad 11 version.** Its files use KiCad 11's new format.
+- **The KiCad 11 version is for testing.** KiCad 11 is not finished, and its file format may still change.
 - Read the change log before you update, whichever number went up.
 
 ## About this library
@@ -36,11 +35,11 @@ A KiCad library of 1,073 parts. Each symbol is linked to one footprint and has t
 
 **[What the words mean](DEFINITIONS.md)**
 
-## What is different in version 3
+## What is different in the KiCad 11 version
 
-The two versions have the same parts, pads, holes and fixes. Version 3 uses KiCad 11's file format and adds these KiCad 11 features:
+The two versions have the same parts, pads, holes and fixes. The KiCad 11 version uses KiCad 11's file format and adds these KiCad 11 features:
 
-- **Part height.** Every footprint stores how far the part rises above the board. Most of these heights come from our 3D models and have not been compared with a datasheet. [part-heights.csv](https://github.com/Handmade-Electronics/digikey-kicad-library/blob/v3.0.0-rc1-HE.1/part-heights.csv) shows the source of each one.
+- **Part height.** Every footprint stores how far the part rises above the board. Most of these heights come from our 3D models and have not been compared with a datasheet. [part-heights.csv](https://github.com/Handmade-Electronics/digikey-kicad-library/blob/v11-rc1-HE.3.0/part-heights.csv) shows the source of each one.
 - **Simple 3D bodies.** Every footprint also has a plain block for export to mechanical design software in IDF format. It is switched off in the 3D viewer, so you see the detailed model.
 - **Footprint links.** Every symbol lists the exact footprint made for it.
 - **Pin maps.** A symbol can now use a footprint whose pads are numbered differently. Only PZT2222A needs this today.
@@ -71,7 +70,7 @@ Claude, an AI assistant, does most of the measuring, comparing and editing. The 
 
 - **Check the footprint against the part's datasheet.** Our corrections come from documents. We have not test-fitted the parts.
 - **Check that the part is still sold.** Status labels such as Active may be out of date.
-- **Look at the parts we could not fully check:** DS2413P+, MAX31865ATP+ and E8199-001-01. For 30 more footprints we had no usable manufacturer's drawing. They are listed in the [change log](CHANGELOG.md), under "Not checked" in v2.2.0-HE.1.
+- **Look at the parts we could not fully check:** DS2413P+, MAX31865ATP+ and E8199-001-01. For 30 more footprints we had no usable manufacturer's drawing. They are listed in the [change log](CHANGELOG.md), under "Not checked" in v10-HE.2.0.
 - **Set the smallest hole to 0.2 mm.** Many footprints have vias with 0.2 mm holes under the chip. In KiCad, go to *File → Board Setup → Design Rules → Constraints*.
 - **Ask your board manufacturer about the vias.** Check that they can drill 0.2 mm holes. Ask for **tented** vias, which means covered with solder mask. You do not need filled vias, but ask about them if a part will run hot.
 
@@ -102,7 +101,14 @@ KiCad puts `PCM_` in front of the library names. Keep it, because the symbols us
 
 **To remove:** find the library on the **Installed** tab and uninstall it.
 
-**Version numbers:** KiCad cannot show names such as v3.0.0-rc1, so it shows that test version as 2.99.1.
+**Version numbers in KiCad:** KiCad's package list only shows plain numbers.
+
+| KiCad shows | Our release |
+|---|---|
+| 10.3.0 | v10-HE.3.0, for KiCad 10 |
+| 11.3.0 | v11-rc1-HE.3.0, for KiCad 11 release candidate 1 |
+
+The first number is the KiCad version. The other two are our HE number.
 
 #### Install the package from a file
 
@@ -121,7 +127,7 @@ The steps are the same for both versions.
 2. In KiCad, choose **Preferences → Manage Symbol Libraries**. On the **Global Libraries** tab, click the folder button. Open the `digikey-symbols` folder and select all the `.kicad_sym` files.
 3. Choose **Preferences → Manage Footprint Libraries**. On the **Global Libraries** tab, click the folder button and select the `digikey-footprints.pretty` folder.
 4. Check that the footprint library's nickname is exactly `digikey-footprints`. The symbols use this name to find their footprints.
-5. **KiCad 11 only:** if it copied your settings from KiCad 10, remove the old DigiKey libraries from both lists first. They point to the version 2 files.
+5. **KiCad 11 only:** if it copied your settings from KiCad 10, remove the old DigiKey libraries from both lists first. They point to the KiCad 10 files.
 
 Every footprint has a 3D model stored inside it, so the 3D viewer needs no extra setup. Just under half of the models are KiCad's own. Most of the others were drawn for this library from the manufacturers' drawings, and they are simplified.
 
@@ -137,7 +143,7 @@ Damien LaRocque keeps versions for KiCad [6](https://github.com/IamPhytan/digike
 
 ## What is in the library
 
-| Folder or file | Contents | Version 2 | Version 3 |
+| Folder or file | Contents | KiCad 10 | KiCad 11 |
 |---|---|---|---|
 | `digikey-symbols` | Symbols, grouped by DigiKey's part families | Yes | Yes |
 | `digikey-footprints.pretty` | Footprints | Yes | Yes |
