@@ -16,7 +16,7 @@ Compare your board with the entry below. To bring in the correction, use
 
 ---
 
-## v2.0.0-HE.1
+## v10-HE.0.0
 
 Compared with Digi-Key's library as it was when this fork was made.
 
