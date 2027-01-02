@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "1508-0-57-15-00-00-03-0"
 		(pin_names
 			(offset 1.016)
@@ -174,6 +174,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Test-Point-Pin_SMD_D2.79mm")
 		)
 		(symbol "1508-0-57-15-00-00-03-0_0_1"
 			(circle
@@ -388,6 +391,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:Test_Point_D1.02mm")
+		)
 		(symbol "5000_0_1"
 			(circle
 				(center 0 0)
@@ -600,6 +606,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Test_Point_D1.02mm_Black")
 		)
 		(symbol "5001_0_1"
 			(circle
@@ -814,6 +823,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:Test_Point_D1.02mm_White")
+		)
 		(symbol "5002_0_1"
 			(circle
 				(center 0 0)
@@ -1026,6 +1038,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Test_Point_D1.6mm")
 		)
 		(symbol "5011_0_1"
 			(circle
@@ -1240,6 +1255,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:Test_Point_2.67x1.02mm")
+		)
 		(symbol "5015_0_1"
 			(circle
 				(center 0 0)
@@ -1452,6 +1470,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Test_Point_3.43x1.78mm")
 		)
 		(symbol "5016_0_1"
 			(circle
@@ -1666,6 +1687,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:PC_TEST-POINT_MINI_3.43x1.78mm")
+		)
 		(symbol "5017_0_1"
 			(circle
 				(center 0 0)
@@ -1879,6 +1903,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:PC_Test_Point_Mini_3.8x2.03mm")
+		)
 		(symbol "5029_0_1"
 			(circle
 				(center 0 0)
@@ -2086,6 +2113,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:PROBE_PAD_0805")
 		)
 		(symbol "RCT-0C_0_1"
 			(circle
@@ -2295,6 +2325,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:PROBE_PAD_0603")
+		)
 		(symbol "RCU-0C_0_1"
 			(circle
 				(center 0 0)
@@ -2503,6 +2536,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:PROBE_PAD_1206")
+		)
 		(symbol "RCW-0C_1_1"
 			(circle
 				(center 0 0)
@@ -2708,6 +2744,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:PC_TEST_POINT_SMD")
 		)
 		(symbol "S1751-46R_0_1"
 			(circle

@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "AD620ANZ"
 		(pin_names
 			(offset 0)
@@ -174,6 +174,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-8_W7.62mm")
 		)
 		(symbol "AD620ANZ_1_0"
 			(polyline
@@ -557,6 +560,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-8_W7.62mm")
 		)
 		(symbol "AD623ANZ_1_0"
 			(polyline
@@ -950,6 +956,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-8_W3.9mm")
 		)
 		(symbol "AD8032BRZ-REEL7_0_1"
 			(polyline
@@ -1380,6 +1389,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-753")
+		)
 		(symbol "AD8605ARTZ-REEL7_1_0"
 			(polyline
 				(pts
@@ -1696,6 +1708,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TSSOP-8_W3mm")
 		)
 		(symbol "INA333AIDGKR_0_1"
 			(rectangle
@@ -2030,6 +2045,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-8_W7.62mm")
 		)
 		(symbol "LF356N_NOPB_0_0"
 			(text "A"
@@ -2433,6 +2451,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-14_W3.9mm")
 		)
 		(symbol "LM324ADR_0_0"
 			(polyline
@@ -3089,6 +3110,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-14_W3mm")
+		)
 		(symbol "LM324AN_0_0"
 			(polyline
 				(pts
@@ -3731,6 +3755,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-14_W3.9mm")
 		)
 		(symbol "LM324DT_0_0"
 			(polyline
@@ -4423,6 +4450,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-14_W3mm")
+		)
 		(symbol "LM324N_0_0"
 			(polyline
 				(pts
@@ -5078,6 +5108,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-14_W3mm")
+		)
 		(symbol "LM324N488_Obsolete_0_0"
 			(polyline
 				(pts
@@ -5721,6 +5754,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-8_W7.62mm")
+		)
 		(symbol "LM358AN_Obsolete_0_1"
 			(polyline
 				(pts
@@ -6160,6 +6196,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-8_W3.9mm")
+		)
 		(symbol "LM358DR_0_0"
 			(polyline
 				(pts
@@ -6598,6 +6637,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-8_W3.9mm")
 		)
 		(symbol "LM358DT_0_1"
 			(polyline
@@ -7050,6 +7092,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-8_W7.62mm")
+		)
 		(symbol "LM358N_Obsolete_0_1"
 			(polyline
 				(pts
@@ -7501,6 +7546,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-8_W7.62mm")
+		)
 		(symbol "LM358P_0_1"
 			(polyline
 				(pts
@@ -7930,6 +7978,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-8_W7.62mm")
+		)
 		(symbol "LM741CN_NOPB_1_0"
 			(polyline
 				(pts
@@ -8334,6 +8385,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-8_W7.62mm")
 		)
 		(symbol "LMC6482IN_NOPB_0_1"
 			(polyline
@@ -8774,6 +8828,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-8_W3.9mm")
+		)
 		(symbol "LMV358IDR_0_0"
 			(polyline
 				(pts
@@ -9203,6 +9260,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-753")
+		)
 		(symbol "MCP6001T-I_OT_0_1"
 			(polyline
 				(pts
@@ -9532,6 +9592,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-8_W7.62mm")
+		)
 		(symbol "MCP6002-I_P_0_1"
 			(polyline
 				(pts
@@ -9648,24 +9711,6 @@
 				)
 			)
 			(pin power_in line
-				(at 0 5.08 270)
-				(length 2.54)
-				(name "VDD"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "8"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
 				(at 0 -5.08 90)
 				(length 2.54)
 				(name "VSS"
@@ -9676,6 +9721,24 @@
 					)
 				)
 				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 5.08 270)
+				(length 2.54)
+				(name "VDD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -9696,16 +9759,16 @@
 		)
 		(symbol "MCP6002-I_P_2_1"
 			(pin power_in line
-				(at -2.54 7.62 270)
+				(at -2.54 -7.62 90)
 				(length 2.54)
-				(name "VDD"
+				(name "VSS"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "8"
+				(number "4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -9768,16 +9831,16 @@
 				)
 			)
 			(pin power_in line
-				(at -2.54 -7.62 90)
+				(at -2.54 7.62 270)
 				(length 2.54)
-				(name "VSS"
+				(name "VDD"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "4"
+				(number "8"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -9970,6 +10033,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-14_W3mm")
 		)
 		(symbol "MCP6004-I_P_0_0"
 			(polyline
@@ -10614,6 +10680,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-8_W7.62mm")
+		)
 		(symbol "NE5532P_0_0"
 			(polyline
 				(pts
@@ -11053,6 +11122,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-8_W7.62mm")
+		)
 		(symbol "OPA2134PA_0_0"
 			(polyline
 				(pts
@@ -11482,6 +11554,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-6")
+		)
 		(symbol "OPA334AIDBVT_0_0"
 			(polyline
 				(pts
@@ -11864,6 +11939,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-8_W7.62mm")
 		)
 		(symbol "TL072CP_0_0"
 			(polyline
@@ -12303,6 +12381,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-8_W7.62mm")
 		)
 		(symbol "TL072IP_0_1"
 			(polyline
@@ -12754,6 +12835,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-14_W3mm")
 		)
 		(symbol "TL074CN_0_0"
 			(polyline
@@ -13398,6 +13482,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-8_W7.62mm")
+		)
 		(symbol "TL082IP_0_0"
 			(polyline
 				(pts
@@ -13836,6 +13923,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-14_W3mm")
 		)
 		(symbol "TL084CN_0_1"
 			(polyline
@@ -14480,6 +14570,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-8_W7.62mm")
+		)
 		(symbol "TLV2462CP_0_0"
 			(polyline
 				(pts
@@ -14908,6 +15001,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-8_W7.62mm")
 		)
 		(symbol "UA741CP_NonStock_1_0"
 			(polyline

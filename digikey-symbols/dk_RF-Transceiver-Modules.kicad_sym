@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "2491"
 		(pin_names
 			(offset 1.016)
@@ -173,6 +173,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:WIFI_Module_ESP8266_2491")
 		)
 		(symbol "2491_0_1"
 			(rectangle
@@ -651,6 +654,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Bluetooth_Module_450-0064")
 		)
 		(symbol "450-0064_Obsolete_0_1"
 			(rectangle
@@ -1810,6 +1816,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:WIFI_Module_ATWINC1500-MR210PB")
+		)
 		(symbol "ATWINC1500-MR210PB_0_1"
 			(rectangle
 				(start 10.16 17.78)
@@ -2526,6 +2535,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Bluetooth_Module_BC118")
 		)
 		(symbol "BC118_1103394_Obsolete_0_1"
 			(rectangle
@@ -3347,6 +3359,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Bluetooth_Module_BC127")
 		)
 		(symbol "BC127-1103383_Obsolete_0_1"
 			(rectangle
@@ -4455,6 +4470,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:Bluetooth_Module_BL600-SA")
+		)
 		(symbol "BL600-SA_Obsolete_0_1"
 			(rectangle
 				(start -12.7 25.4)
@@ -5438,6 +5456,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:Bluetooth_Module_BLE112-A-V1")
+		)
 		(symbol "BLE112-A-V1_0_1"
 			(rectangle
 				(start -10.16 12.7)
@@ -6167,6 +6188,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Bluetooth_Module_BLE113-A-M256K")
 		)
 		(symbol "BLE113-A-M256K_Obsolete_0_1"
 			(rectangle
@@ -7007,6 +7031,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:Bluetooth_Module_BLE113-A-V1")
+		)
 		(symbol "BLE113-A-V1_Obsolete_0_1"
 			(rectangle
 				(start -12.7 20.32)
@@ -7845,6 +7872,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Bluetooth_Module_BLE121LR-A-M256K")
 		)
 		(symbol "BLE121LR-A-M256K_0_1"
 			(rectangle
@@ -8686,6 +8716,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:Bluetooth_Module_BM77")
+		)
 		(symbol "BM77SPPS3MC2-0007AA_Obsolete_1_1"
 			(rectangle
 				(start -10.16 12.7)
@@ -9468,6 +9501,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Bluetooth_Module_BMD-300")
 		)
 		(symbol "BMD-300-A-R_0_1"
 			(rectangle
@@ -10506,6 +10542,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:RF_Module_COM-13909")
+		)
 		(symbol "COM-13909_1_1"
 			(rectangle
 				(start -10.16 12.7)
@@ -10982,6 +11021,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Bluetooth_Module_CYBLE-022001-00")
 		)
 		(symbol "CYBLE-022001-00_Obsolete_0_1"
 			(rectangle
@@ -11551,6 +11593,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:RF_Location_Tracking_DWM1000")
 		)
 		(symbol "DWM1000_0_1"
 			(rectangle
@@ -12173,6 +12218,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:ESP32-WROOM-32")
 		)
 		(symbol "ESP32-WROOM-32_NRND_0_1"
 			(rectangle
@@ -13068,6 +13116,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:Zigbee_Module_MRF24J40MA")
+		)
 		(symbol "MRF24J40MA-I_RM_0_1"
 			(rectangle
 				(start -7.62 7.62)
@@ -13475,6 +13526,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Zigbee_Module_MRF24J40MD")
 		)
 		(symbol "MRF24J40MD-I_RM_0_1"
 			(rectangle
@@ -13895,6 +13949,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:WiFi_Module_MRF24WG0MA")
 		)
 		(symbol "MRF24WG0MA-I_RM_Obsolete_0_1"
 			(rectangle
@@ -14751,6 +14808,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:RF_ISM_Module_MRF89XAM9A")
+		)
 		(symbol "MRF89XAM9A-I_RM_1_1"
 			(rectangle
 				(start -10.16 10.16)
@@ -15154,6 +15214,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Cellular_Modem_NL-SW-EVDO-V")
 		)
 		(symbol "NL-SW-EVDO-V_Obsolete_0_1"
 			(rectangle
@@ -15703,6 +15766,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Cellular_Modem_NL-SW-LTE-GELS3-C")
 		)
 		(symbol "NL-SW-LTE-GELS3-C_Discontinued_0_1"
 			(rectangle
@@ -16255,6 +16321,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:Cellular_Modem_NL-SW-LTE-TSVG")
+		)
 		(symbol "NL-SW-LTE-TSVG_Obsolete_1_1"
 			(rectangle
 				(start -10.16 12.7)
@@ -16804,6 +16873,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:Bluetooth_Module_RFD22301")
+		)
 		(symbol "RFD22301_Obsolete_1_0"
 			(pin bidirectional line
 				(at 17.78 0 180)
@@ -17335,6 +17407,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Bluetooth_Module_RFD77101")
 		)
 		(symbol "RFD77101_Obsolete_1_0"
 			(pin bidirectional line
@@ -18339,6 +18414,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Wifi_Module_RN171")
 		)
 		(symbol "RN171-I_RM_1_1"
 			(rectangle
@@ -19427,6 +19505,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:LORA_Module_RM103")
+		)
 		(symbol "RN2483A-I_RM103_Discontinued_0_1"
 			(rectangle
 				(start -17.78 25.4)
@@ -20464,6 +20545,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:Bluetooth_Module_RN4020")
+		)
 		(symbol "RN4020-V_RM_0_1"
 			(rectangle
 				(start -12.7 12.7)
@@ -20622,6 +20706,24 @@
 					)
 				)
 			)
+			(pin power_in line
+				(at 0 -17.78 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin output line
 				(at 17.78 7.62 180)
 				(length 2.54)
@@ -20723,6 +20825,24 @@
 					)
 				)
 				(number "15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 5.08 -17.78 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -20867,42 +20987,6 @@
 					)
 				)
 				(number "24"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 0 -17.78 90)
-				(length 2.54)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "9"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 5.08 -17.78 90)
-				(length 2.54)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "16"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -21087,6 +21171,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:Bluetooth_Module_RN4020")
+		)
 		(symbol "RN4020-V_RM120_0_1"
 			(rectangle
 				(start -12.7 12.7)
@@ -21245,6 +21332,24 @@
 					)
 				)
 			)
+			(pin power_in line
+				(at 0 -17.78 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin output line
 				(at 17.78 7.62 180)
 				(length 2.54)
@@ -21346,6 +21451,24 @@
 					)
 				)
 				(number "15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 5.08 -17.78 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -21491,42 +21614,6 @@
 					)
 				)
 				(number "24"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 0 -17.78 90)
-				(length 2.54)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "9"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 5.08 -17.78 90)
-				(length 2.54)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "16"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -21711,6 +21798,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:Bluetooth_Module_RN4020")
+		)
 		(symbol "RN4020-V_RM123_0_1"
 			(rectangle
 				(start -12.7 12.7)
@@ -21869,6 +21959,24 @@
 					)
 				)
 			)
+			(pin power_in line
+				(at 5.08 -15.24 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin output line
 				(at 17.78 7.62 180)
 				(length 2.54)
@@ -21970,6 +22078,24 @@
 					)
 				)
 				(number "15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 7.62 -15.24 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -22115,42 +22241,6 @@
 					)
 				)
 				(number "24"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 5.08 -15.24 90)
-				(length 2.54)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "9"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 7.62 -15.24 90)
-				(length 2.54)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "16"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -22334,6 +22424,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Bluetooth_Module_RN42-I_RM")
 		)
 		(symbol "RN42-I_RM_NRND_0_1"
 			(rectangle
@@ -23122,6 +23215,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:Bluetooth_Module_RN42")
+		)
 		(symbol "RN42HID-I_RM_NRND_1_0"
 			(pin unspecified line
 				(at 15.24 -20.32 180)
@@ -23907,6 +24003,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:Bluetooth_Module_RN4677-VRM100")
+		)
 		(symbol "RN4677-V_RM100_Obsolete_0_1"
 			(rectangle
 				(start -7.62 27.94)
@@ -24690,6 +24789,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Bluetooth_Module_RN52-IRM")
 		)
 		(symbol "RN52-I_RM_Obsolete_0_1"
 			(rectangle
@@ -25782,6 +25884,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:RF_Module_SPBT2632C2A.AT2")
+		)
 		(symbol "SPBT2632C2A_AT2_Obsolete_0_1"
 			(rectangle
 				(start -7.62 12.7)
@@ -26278,6 +26383,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:RF_Module_SPWF01SA.11")
 		)
 		(symbol "SPWF01SA_11_Obsolete_0_1"
 			(rectangle
@@ -27009,6 +27117,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:WIFI_Module_WF111-E-V1")
 		)
 		(symbol "WF111-E-V1_0_1"
 			(rectangle
@@ -27793,6 +27904,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:WIFI_Module_WF121-A-V2")
 		)
 		(symbol "WF121-A-V2_Obsolete_0_1"
 			(rectangle
@@ -28977,6 +29091,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:Wifi_Module_ESP8266_WRL-13678")
+		)
 		(symbol "WRL-13678_Obsolete_0_1"
 			(rectangle
 				(start 7.62 5.08)
@@ -29311,6 +29428,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Bluetooth_Module_WT12-A-AI5")
 		)
 		(symbol "WT12-A-AI5_0_1"
 			(rectangle
@@ -30061,6 +30181,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Bluetooth_Module_WT32I-A-AI6")
 		)
 		(symbol "WT32I-A-AI6_0_1"
 			(rectangle
@@ -31153,6 +31276,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:XBEE-20_THT")
+		)
 		(symbol "XB24-API-001_Obsolete_0_1"
 			(rectangle
 				(start -20.32 17.78)
@@ -31703,6 +31829,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:XBEE-20_THT_Whip")
 		)
 		(symbol "XB24CAWIT-001_NRND_0_1"
 			(rectangle
@@ -32256,6 +32385,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:XBEE-20_THT")
+		)
 		(symbol "XB24CZ7PIT-004_NRND_0_1"
 			(rectangle
 				(start -17.78 17.78)
@@ -32806,6 +32938,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:XBEE_and_XBEE-PRO_37_SMD")
 		)
 		(symbol "XB24CZ7UIS-004_NRND_0_1"
 			(rectangle
@@ -33673,6 +33808,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:XBEE-20_THT_Whip")
+		)
 		(symbol "XB24CZ7WIT-004_NRND_0_1"
 			(rectangle
 				(start -15.24 12.7)
@@ -34225,6 +34363,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:XBEE_PRO-20_THT")
+		)
 		(symbol "XB2B-WFST-001_NRND_0_1"
 			(rectangle
 				(start -17.78 17.78)
@@ -34775,6 +34916,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:XBEE_PRO-20_THT_Whip")
 		)
 		(symbol "XB2B-WFWT-001_NRND_0_1"
 			(rectangle
@@ -35328,6 +35472,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:XBEE_PRO-20_THT")
+		)
 		(symbol "XBP24-DMSIT-250_Obsolete_0_1"
 			(rectangle
 				(start -17.78 17.78)
@@ -35878,6 +36025,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:XBEE_PRO-20_THT")
 		)
 		(symbol "XBP24CZ7SIT-004_NRND_0_1"
 			(rectangle
@@ -36430,6 +36580,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:XBEE_PRO-20_THT")
+		)
 		(symbol "XBP9B-DMST-002_0_1"
 			(rectangle
 				(start -17.78 15.24)
@@ -36981,6 +37134,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:XBEE_PRO-20_THT")
+		)
 		(symbol "XBP9B-DMSTB002_0_1"
 			(rectangle
 				(start -17.78 17.78)
@@ -37530,6 +37686,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:XBEE_PRO-20_THT_UFL")
 		)
 		(symbol "XBP9B-DMUT-002_0_1"
 			(rectangle
@@ -38082,6 +38241,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:XBEE_PRO-20_THT_Whip")
+		)
 		(symbol "XBP9B-DMWT-002_0_1"
 			(rectangle
 				(start -12.7 27.94)
@@ -38633,6 +38795,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:XBEE_PRO-20_THT_PCB_Antenna")
 		)
 		(symbol "XBP9B-DPST-001_0_1"
 			(rectangle

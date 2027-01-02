@@ -10,6 +10,7 @@ Each section shows only what changed since the version before it. If you're movi
 
 **Contents**
 
+- [v3.0.0-rc1-HE.1](#v300-rc1-he1)
 - [v2.3.0-HE.1](#v230-he1)
   - [🟠 May not fit or solder well](#-may-not-fit-or-solder-well)
   - [🟡 Minor](#-minor)
@@ -34,6 +35,37 @@ Changes are listed with the most serious first:
 Compare your board with the entry below. To bring in the correction, use
 *Tools → Update Symbols from Library* in the schematic editor, then
 *Update PCB from Schematic* and *Tools → Update Footprints from Library* in the board editor.
+
+---
+
+## v3.0.0-rc1-HE.1
+
+**This is a test version for KiCad 11.** KiCad 10 cannot open these symbols and footprints.
+
+**It has the same parts, pads, holes and fixes as v2.3.0-HE.1.** Only the file format and the KiCad 11 features below are new.
+
+#### KiCad 11 features
+
+| Feature | What it does | Where we used it |
+|---|---|---|
+| **Part height** | Stores how far the part rises above the board | All 504 footprints |
+| **Simple 3D body** | A plain block with the part's outline and height. KiCad uses it when you export a board to mechanical design software in IDF format. It is switched off in the 3D viewer, because it would cover the detailed model | All 504 footprints |
+| **Footprint link** | The symbol lists the exact footprint made for it | All 1,073 symbols |
+| **Pin map** | Lets a symbol use a footprint whose pads are numbered differently | PZT2222A. It can now also use `SOT-223-4`, where the metal tab is pad 4 instead of pad 2 |
+| **Non-component pad** | Marks copper that no part is soldered to | DRV8833PWPR: the copper on the back of the board that spreads heat (`TSSOP-16-1EP_W4.40mm`). Its size and place are the same |
+
+Only one part has a pin map, because every other symbol already matches the pad numbers of its own footprint.
+
+**Where the heights come from:** for 117 footprints, a datasheet gives the height. For the other 387, the height is measured from our 3D model and has not been compared with a datasheet. See [part-heights.csv](part-heights.csv) for each one. If clearance is tight, check the datasheet.
+
+#### Files left out
+
+| What | Why |
+|---|---|
+| `src` folder | It held second copies of the symbols. KiCad does not use them |
+| `.lib` and `.dcm` files | The symbol format from KiCad 5 and older. The `.kicad_sym` files hold the same parts |
+
+Both are still in the KiCad 10 version.
 
 ---
 

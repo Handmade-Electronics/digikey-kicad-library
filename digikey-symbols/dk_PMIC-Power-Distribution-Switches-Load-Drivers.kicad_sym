@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "MIC2026-1YM-TR"
 		(pin_names
 			(offset 1.016)
@@ -174,6 +174,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-8_W3.9mm")
 		)
 		(symbol "MIC2026-1YM-TR_0_1"
 			(rectangle
@@ -509,6 +512,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-753")
+		)
 		(symbol "STMPS2141STR_0_1"
 			(rectangle
 				(start -7.62 2.54)
@@ -789,6 +795,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-753")
+		)
 		(symbol "TPS2051BDBVR_0_1"
 			(rectangle
 				(start -5.08 2.54)
@@ -1068,6 +1077,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-6")
 		)
 		(symbol "TPS27081ADDCR_0_1"
 			(rectangle

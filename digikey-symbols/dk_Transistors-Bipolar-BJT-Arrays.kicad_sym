@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "MBT3904DW1T1G"
 		(pin_names
 			(offset 0)
@@ -174,6 +174,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-363")
 		)
 		(symbol "MBT3904DW1T1G_0_1"
 			(rectangle
@@ -709,6 +712,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-16_W7.62mm")
 		)
 		(symbol "ULN2003A_0_1"
 			(polyline
@@ -1305,6 +1311,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-16_W3.90mm")
 		)
 		(symbol "ULN2003ADR_0_1"
 			(polyline
@@ -2786,6 +2795,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-16_W7.62mm")
+		)
 		(symbol "ULN2003AN_0_1"
 			(rectangle
 				(start -5.08 12.7)
@@ -3593,6 +3605,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-16_W3.90mm")
 		)
 		(symbol "ULN2003D1013TR_0_1"
 			(polyline
@@ -5073,6 +5088,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-18_W7.62mm")
+		)
 		(symbol "ULN2803A_0_1"
 			(polyline
 				(pts
@@ -5706,6 +5724,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-18_W7.5mm")
 		)
 		(symbol "ULN2803ADWR_Obsolete_0_1"
 			(rectangle
@@ -7184,6 +7205,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-18_W7.62mm")
 		)
 		(symbol "ULQ2803A_0_1"
 			(polyline

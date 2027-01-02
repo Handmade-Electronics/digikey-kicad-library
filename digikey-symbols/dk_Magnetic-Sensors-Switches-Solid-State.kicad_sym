@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "OH090U"
 		(pin_names
 			(offset 1.016)
@@ -173,6 +173,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92Flat-3_OH090U")
 		)
 		(symbol "OH090U_0_1"
 			(rectangle
@@ -499,6 +502,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92Flat-3_US5881")
 		)
 		(symbol "US5881LUA-AAA-000-BU_0_1"
 			(rectangle

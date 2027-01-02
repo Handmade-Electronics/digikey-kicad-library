@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "QRD1114"
 		(pin_names
 			(offset 1.016)
@@ -173,6 +173,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Reflective_Sensor_QRD1114")
 		)
 		(symbol "QRD1114_0_1"
 			(polyline
@@ -734,6 +737,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:Reflective_Sensor_QRE1113")
+		)
 		(symbol "QRE1113_0_1"
 			(polyline
 				(pts
@@ -1293,6 +1299,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SMD-4_3.4x2.7mm_P1.8mm")
 		)
 		(symbol "QRE1113GR_0_1"
 			(polyline

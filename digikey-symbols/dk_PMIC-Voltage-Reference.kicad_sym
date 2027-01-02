@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "ADR510ARTZ-REEL7"
 		(pin_names
 			(offset 0)
@@ -173,6 +173,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
 		)
 		(symbol "ADR510ARTZ-REEL7_0_1"
 			(polyline
@@ -465,6 +468,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
 		)
 		(symbol "LM4040D25FTA_0_1"
 			(polyline
@@ -779,6 +785,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "MCP1525T-I_TT_0_1"
 			(rectangle
 				(start -5.08 2.54)
@@ -1022,6 +1031,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "MCP1541T-I_TT_0_1"
 			(rectangle
 				(start -5.08 2.54)
@@ -1262,6 +1274,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "REF3012AIDBZR_1_1"
 			(rectangle
 				(start -5.08 2.54)
@@ -1500,6 +1515,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "REF3025AIDBZR_1_1"
 			(rectangle
 				(start 5.08 2.54)
@@ -1737,6 +1755,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
 		)
 		(symbol "REF3030AIDBZR_1_1"
 			(rectangle
@@ -1979,6 +2000,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
 		)
 		(symbol "TL431AIDBZR_0_1"
 			(polyline
@@ -2273,6 +2297,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "TL431AQDBZR_215_0_1"
 			(polyline
 				(pts
@@ -2565,6 +2592,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
 		)
 		(symbol "TL431CLPM_0_1"
 			(polyline

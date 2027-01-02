@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "4N25"
 		(pin_names
 			(offset 1.016)
@@ -173,6 +173,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-6_W7.62mm")
 		)
 		(symbol "4N25_0_1"
 			(rectangle
@@ -579,6 +582,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-6_W7.62mm")
+		)
 		(symbol "4N35_0_1"
 			(rectangle
 				(start -3.81 3.81)
@@ -983,6 +989,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-8_5.84x3.91mm_Gap4.32mm")
 		)
 		(symbol "ILD207T_0_1"
 			(rectangle
@@ -1509,6 +1518,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SMD-4_4.4x3.85mm_P2.54mm")
+		)
 		(symbol "LTV-356T_0_1"
 			(rectangle
 				(start -3.81 3.81)
@@ -1865,6 +1877,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SMD-4_4.6x7.62mm_P2.54mm")
 		)
 		(symbol "LTV-816S-TA1_0_1"
 			(rectangle
@@ -2223,6 +2238,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-4_W7.62mm")
+		)
 		(symbol "LTV-817_0_1"
 			(rectangle
 				(start -3.81 3.81)
@@ -2579,6 +2597,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-16_W7.62mm")
 		)
 		(symbol "LTV-847_0_1"
 			(rectangle

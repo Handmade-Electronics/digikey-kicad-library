@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "LNK304DG-TL_NRND"
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -170,6 +170,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-7-8_W3.9mm")
 		)
 		(symbol "LNK304DG-TL_NRND_0_1"
 			(rectangle
@@ -482,6 +485,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-7-8_W3.9mm")
 		)
 		(symbol "LNK306DG-TL_NRND_0_1"
 			(rectangle

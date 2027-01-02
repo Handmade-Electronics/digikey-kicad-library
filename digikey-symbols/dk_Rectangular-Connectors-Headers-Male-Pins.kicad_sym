@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "0015912120"
 		(pin_names
 			(offset 1.016)
@@ -173,6 +173,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:PinHeader_2x6_P2.54mm_Vertical_SMD")
 		)
 		(symbol "0015912120_0_1"
 			(rectangle
@@ -580,6 +583,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:PinHeader_1x3_P2.54mm_Drill1.02mm")
+		)
 		(symbol "0022232031_1_1"
 			(rectangle
 				(start -1.27 0)
@@ -854,6 +860,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:PinHeader_1x4_P2.54mm_Drill1.02mm")
 		)
 		(symbol "0022232041_1_1"
 			(rectangle
@@ -1158,6 +1167,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:HeaderPin_2x2_P4.2_Drill1.4mm")
 		)
 		(symbol "0039281043_0_1"
 			(polyline
@@ -1488,6 +1500,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:PinHeader_2x7_P2mm_Drill1mm")
 		)
 		(symbol "0878311420_1_1"
 			(rectangle
@@ -2083,6 +2098,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:PinHeader_2x7_P2mm_SMD")
+		)
 		(symbol "0878321420_1_1"
 			(rectangle
 				(start -2.54 8.89)
@@ -2676,6 +2694,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:PinHeader_2x5_P1.27mm")
+		)
 		(symbol "20021121-00010C4LF_1_1"
 			(rectangle
 				(start -2.54 6.35)
@@ -3154,6 +3175,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:PinHeader_1x2_P2.54mm_Drill1.02mm")
+		)
 		(symbol "22-23-2021_1_1"
 			(rectangle
 				(start -1.27 0)
@@ -3399,6 +3423,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:PinHeader_2x5_P2.54mm_Drill1.2mm")
 		)
 		(symbol "302-S101_1_1"
 			(rectangle
@@ -3877,6 +3904,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:PinHeader_2x5_P1.27mm_Drill.7mm")
 		)
 		(symbol "3220-10-0100-00_0_1"
 			(rectangle
@@ -4358,6 +4388,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:PinHeader_1x3_P2.54_Drill1.1mm")
+		)
 		(symbol "61300311121_1_1"
 			(rectangle
 				(start -1.27 1.27)
@@ -4633,6 +4666,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:PinHeader_1x2_P2.54mm_Drill1.02mm")
+		)
 		(symbol "640456-2_1_1"
 			(rectangle
 				(start -1.27 0)
@@ -4878,6 +4914,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:PinHeader_1x3_P2.54mm_640456-3")
 		)
 		(symbol "640456-3_1_1"
 			(rectangle
@@ -5152,6 +5191,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:PinHeader_6x2_P2.54mm_Vertical")
 		)
 		(symbol "67996-412HLF_0_1"
 			(rectangle
@@ -5557,6 +5599,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:PinHeader_6x2_P2.54mm_Horizontal")
 		)
 		(symbol "68021-412HLF_0_1"
 			(rectangle
@@ -5964,6 +6009,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:PinHeader_1x2_P2mm_Drill1mm")
+		)
 		(symbol "B2B-PH-K-S_LF__SN__1_1"
 			(rectangle
 				(start -1.27 0)
@@ -6209,6 +6257,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:PinHeader_1x2_P2mm")
 		)
 		(symbol "B2B-PH-SM4-TB_LF__SN__1_1"
 			(rectangle
@@ -6456,6 +6507,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:PinHeader_1x2_P2.5mm_Drill1.1mm")
+		)
 		(symbol "B2B-XH-A_LF__SN__1_1"
 			(rectangle
 				(start -1.27 0)
@@ -6701,6 +6755,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:PinHeader_1x2_P3.96mm_Drill1.7mm")
 		)
 		(symbol "B2P-VH_LF__SN__0_1"
 			(rectangle
@@ -6949,6 +7006,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:PinHeader_1x3_P2mm_Drill1mm")
 		)
 		(symbol "B3B-PH-K-S_LF__SN__1_1"
 			(rectangle
@@ -7226,6 +7286,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:PinHeader_1x3_P2.5mm_Drill1.1mm")
+		)
 		(symbol "B3B-XH-A_LF__SN__1_1"
 			(rectangle
 				(start -1.27 0)
@@ -7500,6 +7563,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:PinHeader_1x4_P2mm_Drill1mm")
 		)
 		(symbol "B4B-PH-K-S_LF__SN__1_1"
 			(rectangle
@@ -7805,6 +7871,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:PinHeader_1x4_P2.5mm_Drill1.1mm")
+		)
 		(symbol "B4B-XH-A_LF__SN__1_1"
 			(rectangle
 				(start -1.27 0)
@@ -8108,6 +8177,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:PinHeader_1x5_P2.5mm_Drill1.1mm")
 		)
 		(symbol "B5B-XH-A_LF__SN__1_1"
 			(rectangle
@@ -8442,6 +8514,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:PinHeader_2x5_P1.27_SMD")
 		)
 		(symbol "FTSH-105-01-F-DV-K_1_1"
 			(rectangle
@@ -8921,6 +8996,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:PinHeader_2x5_P1.27_SMD")
+		)
 		(symbol "FTSH-105-01-L-DV-K_1_1"
 			(rectangle
 				(start -2.54 6.35)
@@ -9399,6 +9477,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:PinHeader_1x2_P2.54mm")
+		)
 		(symbol "M20-9990246_1_1"
 			(rectangle
 				(start -1.27 0)
@@ -9645,6 +9726,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:PinHeader_1x40_P2.54_Drill1mm")
 		)
 		(symbol "PRPC040SAAN-RC_1_1"
 			(rectangle
@@ -10994,6 +11078,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:PinHeader_1x2_P2mm_Drill1mm_RA")
+		)
 		(symbol "S2B-PH-K-S_LF__SN__1_1"
 			(rectangle
 				(start -1.27 0)
@@ -11239,6 +11326,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:PinHeader_2x1mm_P2mm_SMD_RA")
 		)
 		(symbol "S2B-PH-SM4-TB_LF__SN__1_1"
 			(rectangle

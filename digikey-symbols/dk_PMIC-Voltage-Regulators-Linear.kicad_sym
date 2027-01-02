@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "AP2114H-3_3TRG1"
 		(pin_names
 			(offset 0.0254)
@@ -174,6 +174,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-223")
 		)
 		(symbol "AP2114H-3_3TRG1_0_1"
 			(rectangle
@@ -433,6 +436,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-223")
+		)
 		(symbol "AZ1117CH-3_3TRG1_0_1"
 			(rectangle
 				(start -5.08 2.54)
@@ -691,6 +697,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-8_W3.9mm")
 		)
 		(symbol "L4931ABD33-TR_0_1"
 			(rectangle
@@ -1023,6 +1032,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-8_W3.9mm")
+		)
 		(symbol "L4931ABD50-TR_0_1"
 			(rectangle
 				(start -7.62 5.08)
@@ -1354,6 +1366,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-8_W3.9mm")
+		)
 		(symbol "L4931CD120-TR_Obsolete_0_1"
 			(rectangle
 				(start -5.08 5.08)
@@ -1684,6 +1699,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
+		)
 		(symbol "L4931CZ50-AP_0_1"
 			(rectangle
 				(start -5.08 2.54)
@@ -1924,6 +1942,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-220-3")
+		)
 		(symbol "L7805CV_1_1"
 			(rectangle
 				(start -5.08 2.54)
@@ -2161,6 +2182,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-223")
 		)
 		(symbol "LD1117S33CTR_1_1"
 			(rectangle
@@ -2418,6 +2442,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-220-3")
+		)
 		(symbol "LD1117V33_1_1"
 			(rectangle
 				(start -5.08 2.54)
@@ -2657,6 +2684,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-223")
 		)
 		(symbol "LM1117MPX-3_3_NOPB_0_1"
 			(rectangle
@@ -2915,6 +2945,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-223-4")
 		)
 		(symbol "LM317DCYR_0_1"
 			(rectangle
@@ -3177,6 +3210,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-220-3")
+		)
 		(symbol "LM317T_0_1"
 			(rectangle
 				(start -5.08 2.54)
@@ -3431,6 +3467,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-220-3")
 		)
 		(symbol "LM317T488_Obsolete_0_1"
 			(rectangle
@@ -3687,6 +3726,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-220-3")
+		)
 		(symbol "LM317TG_0_1"
 			(rectangle
 				(start -5.08 2.54)
@@ -3926,6 +3968,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-220-3")
 		)
 		(symbol "LM337T_NRND_0_1"
 			(rectangle
@@ -4167,6 +4212,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-220-3")
+		)
 		(symbol "LM7805CT_Obsolete_0_1"
 			(rectangle
 				(start -5.08 2.54)
@@ -4406,6 +4454,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-220-3")
 		)
 		(symbol "LM7812CT_Obsolete_0_1"
 			(rectangle
@@ -4647,6 +4698,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3")
+		)
 		(symbol "LM78L05ACZ_NOPB_0_1"
 			(rectangle
 				(start -5.08 2.54)
@@ -4887,6 +4941,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-753")
 		)
 		(symbol "LP2985-33DBVR_0_1"
 			(rectangle
@@ -5163,6 +5220,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-753")
 		)
 		(symbol "LP5907MFX-3_3_NOPB_0_1"
 			(rectangle
@@ -5441,6 +5501,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-753")
+		)
 		(symbol "LT1761ES5-3_3_TRMPBF_0_1"
 			(rectangle
 				(start -7.62 5.08)
@@ -5718,6 +5781,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-753")
+		)
 		(symbol "LT1964ES5-BYP_TRMPBF_0_1"
 			(rectangle
 				(start -5.08 2.54)
@@ -5994,6 +6060,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-252-3")
+		)
 		(symbol "MC7805BDTRKG_0_1"
 			(rectangle
 				(start -5.08 2.54)
@@ -6233,6 +6302,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-220-3")
 		)
 		(symbol "MC7805CT-BP_0_1"
 			(rectangle
@@ -6474,6 +6546,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-220-3")
+		)
 		(symbol "MC7805CTG_0_1"
 			(rectangle
 				(start -5.08 2.54)
@@ -6713,6 +6788,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3")
 		)
 		(symbol "MCP1700-3302E_TO_0_1"
 			(rectangle
@@ -6954,6 +7032,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "MCP1700T-3302E_TT_0_1"
 			(rectangle
 				(start -5.08 2.54)
@@ -7193,6 +7274,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-753")
 		)
 		(symbol "MIC5219-3_3YM5-TR_0_1"
 			(rectangle
@@ -7473,6 +7557,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-223")
+		)
 		(symbol "NCP1117ST33T3G_0_1"
 			(rectangle
 				(start -5.08 2.54)
@@ -7730,6 +7817,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-223")
 		)
 		(symbol "NCP1117ST50T3G_0_1"
 			(rectangle

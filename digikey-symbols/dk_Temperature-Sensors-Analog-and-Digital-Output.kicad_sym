@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "AMG8833"
 		(pin_names
 			(offset 1.016)
@@ -174,6 +174,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SMD-14_Grideye")
 		)
 		(symbol "AMG8833_0_1"
 			(rectangle
@@ -617,6 +620,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3")
+		)
 		(symbol "DS18B20__0_1"
 			(rectangle
 				(start -5.08 5.08)
@@ -860,6 +866,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3")
 		)
 		(symbol "DS18B20_PAR_0_1"
 			(rectangle
@@ -1249,6 +1258,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3")
+		)
 		(symbol "DS18S20__0_1"
 			(rectangle
 				(start -5.08 5.08)
@@ -1493,6 +1505,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3")
+		)
 		(symbol "LM34DZ_NOPB_0_1"
 			(rectangle
 				(start 7.62 5.08)
@@ -1508,16 +1523,16 @@
 		)
 		(symbol "LM34DZ_NOPB_1_1"
 			(pin power_in line
-				(at 0 -7.62 90)
+				(at 0 7.62 270)
 				(length 2.54)
-				(name "GND"
+				(name "VDD"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "3"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1544,16 +1559,16 @@
 				)
 			)
 			(pin power_in line
-				(at 0 7.62 270)
+				(at 0 -7.62 90)
 				(length 2.54)
-				(name "VDD"
+				(name "GND"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "1"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1736,6 +1751,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-220-3")
 		)
 		(symbol "LM35DT_NOPB_0_1"
 			(rectangle
@@ -1981,6 +1999,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3")
+		)
 		(symbol "LM35DZ_NOPB_0_1"
 			(rectangle
 				(start 7.62 5.08)
@@ -1996,16 +2017,16 @@
 		)
 		(symbol "LM35DZ_NOPB_1_1"
 			(pin power_in line
-				(at 0 -7.62 90)
+				(at 0 7.62 270)
 				(length 2.54)
-				(name "GND"
+				(name "VDD"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "3"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2032,16 +2053,16 @@
 				)
 			)
 			(pin power_in line
-				(at 0 7.62 270)
+				(at 0 -7.62 90)
 				(length 2.54)
-				(name "VDD"
+				(name "GND"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "1"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2223,6 +2244,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3")
 		)
 		(symbol "MAX31820MCR__0_1"
 			(rectangle
@@ -2468,6 +2492,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3")
+		)
 		(symbol "MCP9700A-E_TO_0_1"
 			(rectangle
 				(start 7.62 5.08)
@@ -2711,6 +2738,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
 		)
 		(symbol "MCP9700AT-E_TT_0_1"
 			(rectangle
@@ -2956,6 +2986,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "MCP9700T-E_TT_0_1"
 			(rectangle
 				(start 7.62 5.08)
@@ -2971,16 +3004,16 @@
 		)
 		(symbol "MCP9700T-E_TT_1_1"
 			(pin power_in line
-				(at 0 -7.62 90)
+				(at 0 7.62 270)
 				(length 2.54)
-				(name "GND"
+				(name "VDD"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "3"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3007,16 +3040,16 @@
 				)
 			)
 			(pin power_in line
-				(at 0 7.62 270)
+				(at 0 -7.62 90)
 				(length 2.54)
-				(name "VDD"
+				(name "GND"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "1"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3199,6 +3232,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3")
 		)
 		(symbol "MCP9701A-E_TO_0_1"
 			(rectangle
@@ -3444,6 +3480,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "MCP9701AT-E_TT_0_1"
 			(rectangle
 				(start 7.62 5.08)
@@ -3687,6 +3726,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-39-4")
 		)
 		(symbol "MLX90614ESF-BAA-000-TU_1_1"
 			(rectangle
@@ -3948,6 +3990,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "TC1047AVNBTR_0_1"
 			(rectangle
 				(start 5.08 5.08)
@@ -4191,6 +4236,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DSBGA-8_1.6x1.6mm")
 		)
 		(symbol "TMP006AIYZFR_Obsolete_0_1"
 			(rectangle
@@ -4526,6 +4574,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-563")
+		)
 		(symbol "TMP102AIDRLR_0_1"
 			(rectangle
 				(start -7.62 7.62)
@@ -4824,6 +4875,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-563")
+		)
 		(symbol "TMP112AIDRLT_0_1"
 			(rectangle
 				(start -7.62 7.62)
@@ -5121,6 +5175,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3")
 		)
 		(symbol "TMP36GT9Z_0_1"
 			(rectangle

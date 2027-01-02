@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "CD40106BE"
 		(pin_names
 			(offset 0.0254)
@@ -175,6 +175,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-14_W3mm")
 		)
 		(symbol "CD40106BE_0_1"
 			(rectangle
@@ -1321,6 +1324,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-14_W3mm")
+		)
 		(symbol "CD4011BE_0_1"
 			(rectangle
 				(start -7.62 10.16)
@@ -2096,6 +2102,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-14_W3mm")
+		)
 		(symbol "CD4093BE_0_1"
 			(rectangle
 				(start -5.08 10.16)
@@ -2870,6 +2879,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-14_W3.9mm")
 		)
 		(symbol "MC14093BDR2G_0_1"
 			(rectangle
@@ -3742,6 +3754,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-14_W3mm")
+		)
 		(symbol "SN74HC00N_0_1"
 			(rectangle
 				(start -5.08 22.86)
@@ -4468,6 +4483,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-14_W3mm")
 		)
 		(symbol "SN74HC04N_0_1"
 			(rectangle
@@ -5338,6 +5356,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-14_W3mm")
+		)
 		(symbol "SN74HC08N_0_1"
 			(rectangle
 				(start -5.08 7.62)
@@ -6064,6 +6085,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-14_W3mm")
 		)
 		(symbol "SN74HC14N_0_1"
 			(rectangle
@@ -6933,6 +6957,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-14_W3mm")
 		)
 		(symbol "SN74HC32N_0_1"
 			(rectangle
@@ -7809,6 +7836,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-14_W3mm")
+		)
 		(symbol "SN74LS00N_0_1"
 			(rectangle
 				(start -7.62 10.16)
@@ -8583,6 +8613,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-14_W3mm")
 		)
 		(symbol "SN74LS02N_0_1"
 			(rectangle
@@ -9503,6 +9536,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-14_W3mm")
+		)
 		(symbol "SN74LS04N_0_1"
 			(rectangle
 				(start -5.08 12.7)
@@ -10372,6 +10408,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-14_W3mm")
+		)
 		(symbol "SN74LS08N_0_1"
 			(rectangle
 				(start -5.08 7.62)
@@ -11054,6 +11093,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-14_W3mm")
 		)
 		(symbol "SN74LS32N_0_1"
 			(rectangle
@@ -11930,6 +11972,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-753")
+		)
 		(symbol "SN74LVC1G04DBVR_0_1"
 			(rectangle
 				(start -5.08 2.54)
@@ -12259,6 +12304,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-753")
+		)
 		(symbol "SN74LVC1G08DBVR_1_1"
 			(arc
 				(start 0 5.08)
@@ -12551,6 +12599,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SC-70-5")
+		)
 		(symbol "SN74LVC1G08DCKR_1_1"
 			(arc
 				(start 0 5.08)
@@ -12842,6 +12893,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-753")
 		)
 		(symbol "SN74LVC1G14DBVR_0_1"
 			(rectangle

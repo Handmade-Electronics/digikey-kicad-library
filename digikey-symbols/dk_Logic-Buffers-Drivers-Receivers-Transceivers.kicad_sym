@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "CD4050BE"
 		(pin_names
 			(offset 1.016)
@@ -174,6 +174,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-16_W7.62mm")
 		)
 		(symbol "CD4050BE_0_1"
 			(rectangle
@@ -656,6 +659,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-753")
+		)
 		(symbol "NC7SZ125M5X_0_1"
 			(polyline
 				(pts
@@ -1018,6 +1024,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-353")
+		)
 		(symbol "NC7SZ125P5X_0_1"
 			(rectangle
 				(start -5.08 5.08)
@@ -1369,6 +1378,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-363")
 		)
 		(symbol "NC7WZ07P6X_0_1"
 			(rectangle
@@ -1788,6 +1800,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-363")
 		)
 		(symbol "NC7WZ17P6X_0_1"
 			(rectangle
@@ -2231,6 +2246,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-14_W3mm")
 		)
 		(symbol "SN74AHCT125N_0_1"
 			(rectangle
@@ -3007,6 +3025,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-753")
+		)
 		(symbol "SN74LVC1G07DBVR_0_1"
 			(rectangle
 				(start -5.08 5.08)
@@ -3349,6 +3370,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SC-70-5")
+		)
 		(symbol "SN74LVC1G07DCKR_0_1"
 			(rectangle
 				(start -5.08 5.08)
@@ -3690,6 +3714,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-753")
 		)
 		(symbol "SN74LVC1G125DBVR_0_1"
 			(polyline
@@ -4055,6 +4082,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-353")
+		)
 		(symbol "SN74LVC1G125DCKR_0_1"
 			(rectangle
 				(start -5.08 5.08)
@@ -4407,6 +4437,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-753")
+		)
 		(symbol "SN74LVC1G17DBVR_0_1"
 			(rectangle
 				(start -5.08 5.08)
@@ -4747,6 +4780,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SC-70-5")
 		)
 		(symbol "SN74LVC1G17DCKR_0_1"
 			(rectangle
@@ -5111,6 +5147,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-20_W7.62mm")
 		)
 		(symbol "SN74LVC245AN_0_1"
 			(rectangle
@@ -5662,6 +5701,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-6")
 		)
 		(symbol "SN74LVC2G17DBVR_0_1"
 			(rectangle

@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "100SP1T1B4M2QE"
 		(pin_names
 			(offset 0)
@@ -174,6 +174,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Toggle_Switch_100SP1T1B4M2QE")
 		)
 		(symbol "100SP1T1B4M2QE_0_1"
 			(circle
@@ -463,6 +466,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Toggle_Switch_100SP1T2B4M6QE")
 		)
 		(symbol "100SP1T2B4M6QE_0_1"
 			(rectangle
@@ -781,6 +787,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Switch_Toggle_ATE1D-2M3-10-Z")
 		)
 		(symbol "ATE1D-2M3-10-Z_0_1"
 			(circle

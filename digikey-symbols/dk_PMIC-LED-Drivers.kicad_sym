@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "A6211GLJTR-T"
 		(pin_names
 			(offset 1.016)
@@ -175,6 +175,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-8-1EP_W3.9mm")
 		)
 		(symbol "A6211GLJTR-T_0_1"
 			(rectangle
@@ -527,6 +530,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SSOP-28_W5.30mm")
 		)
 		(symbol "IS31FL3731-SALS2_0_1"
 			(rectangle
@@ -1222,6 +1228,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:WQFN-24-1EP_4x4mm")
+		)
 		(symbol "LP55231SQE_NOPB_0_1"
 			(rectangle
 				(start -10.16 2.54)
@@ -1861,6 +1870,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TSSOP-28_W4.40mm")
 		)
 		(symbol "PCA9685PW_112_Obsolete_0_1"
 			(rectangle
@@ -2556,6 +2568,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TSSOP-28_W4.40mm")
+		)
 		(symbol "PCA9685PW_Q900_118_0_1"
 			(rectangle
 				(start -10.16 20.32)
@@ -3249,6 +3264,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TSSOP-28_W4.40mm")
 		)
 		(symbol "TLC59116IPWR_0_1"
 			(rectangle
@@ -3945,6 +3963,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-16_W7.62mm")
+		)
 		(symbol "TLC5916IN_0_1"
 			(rectangle
 				(start 7.62 5.08)
@@ -4422,6 +4443,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TSSOP-28-1EP_W4.40mm")
 		)
 		(symbol "TLC5940PWPR_0_1"
 			(rectangle
@@ -5135,6 +5159,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TSSOP-20-1EP_W4.4mm")
+		)
 		(symbol "TLC59711PWPR_0_1"
 			(rectangle
 				(start -7.62 10.16)
@@ -5704,6 +5731,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-753")
+		)
 		(symbol "TPS61040DBVR_0_1"
 			(rectangle
 				(start -5.08 5.08)
@@ -5985,6 +6015,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-753")
+		)
 		(symbol "TPS61041DBVR_0_1"
 			(rectangle
 				(start -5.08 5.08)
@@ -6265,6 +6298,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-6")
 		)
 		(symbol "TPS61165DBVR_1_1"
 			(rectangle

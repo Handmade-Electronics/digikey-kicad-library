@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "CC1101RGPR"
 		(pin_names
 			(offset 1.016)
@@ -173,6 +173,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:QFN-20-1EP_4x4mm_RevA")
 		)
 		(symbol "CC1101RGPR_0_1"
 			(rectangle
@@ -740,6 +743,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:QFN-32-1EP_5x5mm")
 		)
 		(symbol "CC1200RHBT_0_1"
 			(rectangle
@@ -1523,6 +1529,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:VFQFN-40-1EP_6x6mm")
 		)
 		(symbol "CC2541F256RHAR_0_1"
 			(rectangle
@@ -2450,6 +2459,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:QFN-48-1EP_7x7mm")
 		)
 		(symbol "CC2650F128RGZT_0_1"
 			(rectangle
@@ -3521,6 +3533,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:VFQFN-64-1EP_9x9mm")
 		)
 		(symbol "CC3200R1M2RGCR_0_1"
 			(rectangle
@@ -4881,6 +4896,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:UFQFN-32-1EP_5x5mm")
+		)
 		(symbol "CSR1010A05-IQQM-R_0_1"
 			(rectangle
 				(start -17.78 30.48)
@@ -5663,6 +5681,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:QFN-48-1EP_6x6mm")
 		)
 		(symbol "DW1000-I-TR13_0_1"
 			(rectangle
@@ -6735,6 +6756,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:QFN-20-1EP_4x4mm_RevA")
+		)
 		(symbol "NRF24L01P-R7_0_1"
 			(rectangle
 				(start -10.16 10.16)
@@ -7301,6 +7325,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:QFN-20-1EP_4x4mm_RevA")
 		)
 		(symbol "NRF24L01P-T_0_1"
 			(rectangle
@@ -7880,6 +7907,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:QFN-48-1EP_6x6mm")
 		)
 		(symbol "NRF51422-QFAC-R_NRND_0_1"
 			(rectangle
@@ -8963,6 +8993,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:UFBGA_WLCSP-62")
 		)
 		(symbol "NRF51822-CFAC-R_Obsolete_0_1"
 			(rectangle
@@ -10291,6 +10324,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:QFN-48-1EP_6x6mm")
+		)
 		(symbol "NRF51822-QFAA-R7_NRND_0_1"
 			(rectangle
 				(start -20.32 43.18)
@@ -11373,6 +11409,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:QFN-48-1EP_6x6mm")
 		)
 		(symbol "NRF51822-QFAA-T_NRND_0_1"
 			(rectangle
@@ -12457,6 +12496,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:QFN-48-1EP_6x6mm")
+		)
 		(symbol "NRF51822-QFAB-R7_NRND_0_1"
 			(rectangle
 				(start -20.32 43.18)
@@ -13356,7 +13398,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "NRF51822-QFAC-R_NRND"
+	(symbol "NRF51822-QFAC-R7_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -13366,7 +13408,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at -17.78 45.72 0)
+			(at -17.78 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13375,8 +13417,8 @@
 				)
 			)
 		)
-		(property "Value" "NRF51822-QFAC-R_NRND"
-			(at 21.59 -60.96 0)
+		(property "Value" "NRF51822-QFAC-R7_NRND"
+			(at 22.86 -60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13421,7 +13463,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key_PN" "1490-1042-1-ND"
+		(property "Digi-Key_PN" "1490-1049-1-ND"
 			(at 5.08 10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13433,7 +13475,7 @@
 				(justify left)
 			)
 		)
-		(property "MPN" "NRF51822-QFAC-R"
+		(property "MPN" "NRF51822-QFAC-R7"
 			(at 5.08 12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13481,7 +13523,7 @@
 				(justify left)
 			)
 		)
-		(property "DK_Detail_Page" "/product-detail/en/nordic-semiconductor-asa/NRF51822-QFAC-R/1490-1042-1-ND/5044282"
+		(property "DK_Detail_Page" "/product-detail/en/nordic-semiconductor-asa/NRF51822-QFAC-R7/1490-1049-1-ND/5125206"
 			(at 5.08 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13529,7 +13571,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "1490-1042-1-ND"
+		(property "ki_keywords" "1490-1049-1-ND"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13540,7 +13582,10 @@
 				)
 			)
 		)
-		(symbol "NRF51822-QFAC-R_NRND_0_1"
+		(associated_footprints
+			(footprint "digikey-footprints:QFN-48-1EP_6x6mm")
+		)
+		(symbol "NRF51822-QFAC-R7_NRND_0_1"
 			(rectangle
 				(start -20.32 43.18)
 				(end 10.16 -53.34)
@@ -13553,7 +13598,7 @@
 				)
 			)
 		)
-		(symbol "NRF51822-QFAC-R_NRND_1_1"
+		(symbol "NRF51822-QFAC-R7_NRND_1_1"
 			(pin power_in line
 				(at -5.08 48.26 270)
 				(length 5.08)
@@ -14439,7 +14484,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "NRF51822-QFAC-R7_NRND"
+	(symbol "NRF51822-QFAC-R_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -14449,7 +14494,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at -17.78 44.45 0)
+			(at -17.78 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14458,8 +14503,8 @@
 				)
 			)
 		)
-		(property "Value" "NRF51822-QFAC-R7_NRND"
-			(at 22.86 -60.96 0)
+		(property "Value" "NRF51822-QFAC-R_NRND"
+			(at 21.59 -60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14504,7 +14549,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key_PN" "1490-1049-1-ND"
+		(property "Digi-Key_PN" "1490-1042-1-ND"
 			(at 5.08 10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14516,7 +14561,7 @@
 				(justify left)
 			)
 		)
-		(property "MPN" "NRF51822-QFAC-R7"
+		(property "MPN" "NRF51822-QFAC-R"
 			(at 5.08 12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14564,7 +14609,7 @@
 				(justify left)
 			)
 		)
-		(property "DK_Detail_Page" "/product-detail/en/nordic-semiconductor-asa/NRF51822-QFAC-R7/1490-1049-1-ND/5125206"
+		(property "DK_Detail_Page" "/product-detail/en/nordic-semiconductor-asa/NRF51822-QFAC-R/1490-1042-1-ND/5044282"
 			(at 5.08 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14612,7 +14657,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "1490-1049-1-ND"
+		(property "ki_keywords" "1490-1042-1-ND"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14623,7 +14668,10 @@
 				)
 			)
 		)
-		(symbol "NRF51822-QFAC-R7_NRND_0_1"
+		(associated_footprints
+			(footprint "digikey-footprints:QFN-48-1EP_6x6mm")
+		)
+		(symbol "NRF51822-QFAC-R_NRND_0_1"
 			(rectangle
 				(start -20.32 43.18)
 				(end 10.16 -53.34)
@@ -14636,7 +14684,7 @@
 				)
 			)
 		)
-		(symbol "NRF51822-QFAC-R7_NRND_1_1"
+		(symbol "NRF51822-QFAC-R_NRND_1_1"
 			(pin power_in line
 				(at -5.08 48.26 270)
 				(length 5.08)
@@ -15705,6 +15753,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:QFN-48-1EP_6x6mm")
 		)
 		(symbol "NRF52832-QFAA-R_0_1"
 			(rectangle
@@ -16777,6 +16828,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:QFN-32-1EP_5x5mm")
+		)
 		(symbol "NRF8001-R2Q32-T_0_1"
 			(rectangle
 				(start -12.7 15.24)
@@ -17560,6 +17614,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:VQFN-28-1EP_6x6mm")
+		)
 		(symbol "SX1272IMLTRT_0_1"
 			(rectangle
 				(start -12.7 20.32)
@@ -18270,6 +18327,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:VQFN-28-1EP_6x6mm")
 		)
 		(symbol "SX1276IMLTRT_0_1"
 			(rectangle

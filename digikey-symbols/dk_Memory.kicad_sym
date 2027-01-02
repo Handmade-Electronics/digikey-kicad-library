@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "MB85RS64VPNF-G-JNERE1"
 		(pin_names
 			(offset 1.016)
@@ -174,6 +174,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-8_W3.9mm")
 		)
 		(symbol "MB85RS64VPNF-G-JNERE1_0_1"
 			(rectangle
@@ -509,6 +512,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TDFN-8-1EP")
+		)
 		(symbol "MR25H256CDC_NRND_0_1"
 			(rectangle
 				(start -5.08 2.54)
@@ -843,6 +849,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-8_W5.6mm")
 		)
 		(symbol "W25Q32JVSSIQ_TR_0_1"
 			(rectangle

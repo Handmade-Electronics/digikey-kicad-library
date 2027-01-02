@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "MAX232N"
 		(pin_names
 			(offset 1.016)
@@ -174,6 +174,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-16_W7.62mm")
 		)
 		(symbol "MAX232N_0_1"
 			(rectangle
@@ -651,6 +654,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-16_W7.62mm")
 		)
 		(symbol "MAX3232CPE__0_1"
 			(rectangle
@@ -1130,6 +1136,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-8_W3.9mm")
+		)
 		(symbol "MCP2551-I_SN_NRND_0_1"
 			(rectangle
 				(start -7.62 7.62)
@@ -1464,6 +1473,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-8_W3.9mm")
+		)
 		(symbol "SN65HVD230DR_0_1"
 			(rectangle
 				(start -5.08 0)
@@ -1797,6 +1809,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-8_W3.9mm")
 		)
 		(symbol "SN75176BDR_0_1"
 			(rectangle
@@ -2463,6 +2478,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-8_W3.9mm")
+		)
 		(symbol "SP3485EN-L_TR_0_1"
 			(rectangle
 				(start -5.08 0)
@@ -3076,6 +3094,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:HTQFP-100_14x14mm")
 		)
 		(symbol "TFP401APZP_1_1"
 			(rectangle

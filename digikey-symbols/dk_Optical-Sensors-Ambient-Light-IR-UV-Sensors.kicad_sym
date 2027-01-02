@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "APDS-9960_Obsolete"
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -171,6 +171,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Ambient_Prox_APDS-9960")
 		)
 		(symbol "APDS-9960_Obsolete_0_1"
 			(rectangle
@@ -503,6 +506,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:UDFN-6-1EP_2x2mm")
+		)
 		(symbol "MAX44009EDT_T_LTB_1_0"
 			(pin power_in line
 				(at 0 -7.62 90)
@@ -815,6 +821,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-8_W7.62mm")
 		)
 		(symbol "OPT101P_0_1"
 			(rectangle
@@ -1149,6 +1158,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:UDFN-6-1EP_2x2mm_USON")
+		)
 		(symbol "OPT3001DNPT_0_1"
 			(rectangle
 				(start -7.62 7.62)
@@ -1466,6 +1478,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:4-SMD_2.35x2.95mm")
+		)
 		(symbol "SFH_5711-2_3-Z_0_0"
 			(polyline
 				(pts
@@ -1505,18 +1520,6 @@
 			)
 			(polyline
 				(pts
-					(xy -4.699 0.381) (xy -4.699 1.27) (xy -3.175 1.27)
-				)
-				(stroke
-					(width 0.1778)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
 					(xy -4.699 0.381) (xy -5.08 -0.381) (xy -4.318 -0.381) (xy -4.699 0.381)
 				)
 				(stroke
@@ -1525,6 +1528,18 @@
 				)
 				(fill
 					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -4.699 0.381) (xy -4.699 1.27) (xy -3.175 1.27)
+				)
+				(stroke
+					(width 0.1778)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(polyline
@@ -1853,6 +1868,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:WFQFN-10_2x2mm")
 		)
 		(symbol "SI1145-A10-GMR_NRND_1_1"
 			(rectangle
@@ -2221,6 +2239,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:Light_to_Freq_TSL235R-LF")
+		)
 		(symbol "TSL235R-LF_NRND_1_1"
 			(rectangle
 				(start 5.08 5.08)
@@ -2462,6 +2483,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:OPLGA-6_VEML6070")
 		)
 		(symbol "VEML6070_Obsolete_0_1"
 			(rectangle
@@ -2757,6 +2781,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:LGA-12_4.8x2.8_VL6180")
 		)
 		(symbol "VL6180XV0NR_1_Obsolete_0_1"
 			(rectangle

@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "ICM7555IPAZ"
 		(pin_names
 			(offset 1.016)
@@ -175,6 +175,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-8_W7.62mm")
 		)
 		(symbol "ICM7555IPAZ_1_1"
 			(rectangle
@@ -508,6 +511,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-8_W7.62mm")
 		)
 		(symbol "LM555CN_NOPB_0_1"
 			(rectangle
@@ -844,6 +850,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-8_W3.9mm")
+		)
 		(symbol "NE555DR_0_1"
 			(rectangle
 				(start -8.89 0)
@@ -1178,6 +1187,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-8_W7.62mm")
 		)
 		(symbol "NE555P_0_1"
 			(rectangle
@@ -1514,6 +1526,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-8_W3.9mm")
+		)
 		(symbol "TLC555CDR_0_1"
 			(rectangle
 				(start -8.89 5.08)
@@ -1849,6 +1864,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-8_W7.62mm")
+		)
 		(symbol "TLC555CP_0_1"
 			(rectangle
 				(start -8.89 0)
@@ -2183,6 +2201,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-6")
 		)
 		(symbol "TPL5110DDCT_0_1"
 			(rectangle

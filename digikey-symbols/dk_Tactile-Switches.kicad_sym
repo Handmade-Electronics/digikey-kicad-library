@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "1825910-6"
 		(pin_names
 			(offset 1.016)
@@ -173,6 +173,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Switch_Tactile_THT_6x6mm")
 		)
 		(symbol "1825910-6_0_1"
 			(polyline
@@ -530,6 +533,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:Switch_Tactile_THT_6x6mm")
+		)
 		(symbol "1825910-7_0_1"
 			(polyline
 				(pts
@@ -885,6 +891,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Switch_Tactile_THT_B3F-1xxx")
 		)
 		(symbol "B3F-1000_0_1"
 			(polyline
@@ -1242,6 +1251,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:Switch_Tactile_THT_B3F-1052")
+		)
 		(symbol "B3F-1052_0_1"
 			(polyline
 				(pts
@@ -1598,6 +1610,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:Switch_Tactile_SMD_B3U-1000P")
+		)
 		(symbol "B3U-1000P_0_1"
 			(polyline
 				(pts
@@ -1893,6 +1908,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Switch_Tactile_SMD_6x6mm")
 		)
 		(symbol "FSM4JSMATR_0_1"
 			(polyline
@@ -2250,6 +2268,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:Switch_Tactile_THT_6x6mm_MJTP1230")
+		)
 		(symbol "MJTP1230_0_1"
 			(polyline
 				(pts
@@ -2606,6 +2627,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:Switch_Tactile_SMD_6x6mm_PTS645")
+		)
 		(symbol "PTS645SM43SMTR92_LFS_0_1"
 			(polyline
 				(pts
@@ -2961,6 +2985,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Switch_Tactile_SMD_4.5x4.5mm_TL3315NF160Q")
 		)
 		(symbol "TL3315NF160Q_0_1"
 			(polyline

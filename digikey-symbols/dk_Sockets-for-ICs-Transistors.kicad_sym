@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "A_06-LC-TT"
 		(pin_names
 			(offset 1.016)
@@ -174,6 +174,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOCKET_DIP-6_7.62mm_Conn")
 		)
 		(symbol "A_06-LC-TT_1_1"
 			(rectangle
@@ -547,6 +550,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOCKET_DIP-8_7.62mm_Conn")
 		)
 		(symbol "A_08-LC-TT_1_1"
 			(rectangle
@@ -978,6 +984,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Socket_DIP-14_7.62mm_Conn")
 		)
 		(symbol "A_14-LC-TT_1_1"
 			(rectangle
@@ -1583,6 +1592,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Socket_DIP-16_7.62mm_Conn")
 		)
 		(symbol "A_16-LC-TT_1_1"
 			(rectangle
@@ -2246,6 +2258,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Socket_DIP-18_7.62mm_Conn")
 		)
 		(symbol "A_18-LC-TT_1_1"
 			(rectangle
@@ -2967,6 +2982,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Socket_DIP-20_7.62mm_Conn")
 		)
 		(symbol "A_20-LC-TT_1_1"
 			(rectangle
@@ -3757,6 +3775,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Socket_DIP-24_15.24mm_Conn")
 		)
 		(symbol "A_24-LC-TT_1_1"
 			(rectangle
@@ -4664,6 +4685,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:Socket_DIP-24_7.62mm_Conn")
+		)
 		(symbol "A_24-LC_7-T_1_1"
 			(rectangle
 				(start -3.81 15.24)
@@ -5569,6 +5593,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Socket_DIP-28_15.24mm_Conn")
 		)
 		(symbol "A_28-LC-TT_1_1"
 			(rectangle
@@ -6591,6 +6618,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Socket_DIP-32_15.24mm_Conn")
 		)
 		(symbol "A_32-LC-TT_1_1"
 			(rectangle
@@ -7729,6 +7759,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Socket_DIP-40_15.24mm_Conn")
 		)
 		(symbol "A_40-LC-TT_1_1"
 			(rectangle
@@ -9099,6 +9132,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Socket_DIP-28_7.62mm_Conn")
 		)
 		(symbol "ED281DT_0_1"
 			(rectangle

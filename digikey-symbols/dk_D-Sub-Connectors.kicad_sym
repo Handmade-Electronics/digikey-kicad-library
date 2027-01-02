@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "5747840-3"
 		(pin_names
 			(offset 1.016)
@@ -175,6 +175,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DSUB-9_Jack_5747840-3")
 		)
 		(symbol "5747840-3_0_1"
 			(polyline
@@ -857,6 +860,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DSUB-9_Receptical_A-DF_09_A_KG-T2S")
 		)
 		(symbol "A-DF_09_A_KG-T2S_0_1"
 			(polyline

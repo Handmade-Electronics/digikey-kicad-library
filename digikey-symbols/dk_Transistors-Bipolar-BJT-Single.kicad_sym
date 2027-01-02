@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "2N2219A"
 		(pin_names
 			(offset 0)
@@ -174,6 +174,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-39-3")
 		)
 		(symbol "2N2219A_0_1"
 			(polyline
@@ -489,6 +492,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-18-3")
 		)
 		(symbol "2N2222_0_1"
 			(polyline
@@ -806,6 +812,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-18-3")
+		)
 		(symbol "2N2222A_0_1"
 			(polyline
 				(pts
@@ -1121,6 +1130,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-39-3")
+		)
 		(symbol "2N2905A_0_1"
 			(polyline
 				(pts
@@ -1435,6 +1447,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-18-3")
 		)
 		(symbol "2N2907A_0_1"
 			(polyline
@@ -1752,6 +1767,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-204AA")
+		)
 		(symbol "2N3055G_0_1"
 			(polyline
 				(pts
@@ -2068,6 +2086,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3")
+		)
 		(symbol "2N3904_0_1"
 			(polyline
 				(pts
@@ -2172,24 +2193,6 @@
 					)
 				)
 			)
-			(pin passive line
-				(at 2.54 5.08 270)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -2201,6 +2204,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2383,6 +2404,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
 		)
 		(symbol "2N3904-AP_0_1"
 			(polyline
@@ -2700,6 +2724,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3")
+		)
 		(symbol "2N3904BU_0_1"
 			(polyline
 				(pts
@@ -3015,6 +3042,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
 		)
 		(symbol "2N3904TA_0_1"
 			(polyline
@@ -3332,6 +3362,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
+		)
 		(symbol "2N3904TF_0_1"
 			(polyline
 				(pts
@@ -3648,6 +3681,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
+		)
 		(symbol "2N3904TFR_0_1"
 			(polyline
 				(pts
@@ -3962,6 +3998,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3")
 		)
 		(symbol "2N3906_0_1"
 			(polyline
@@ -4278,6 +4317,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
+		)
 		(symbol "2N3906-AP_0_1"
 			(polyline
 				(pts
@@ -4592,6 +4634,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3")
 		)
 		(symbol "2N3906BU_0_1"
 			(polyline
@@ -4908,6 +4953,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
+		)
 		(symbol "2N3906TA_0_1"
 			(polyline
 				(pts
@@ -5223,6 +5271,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
+		)
 		(symbol "2N3906TFR_0_1"
 			(polyline
 				(pts
@@ -5537,6 +5588,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
 		)
 		(symbol "2N4401-AP_0_1"
 			(polyline
@@ -5854,6 +5908,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3")
+		)
 		(symbol "2N4401BU_0_1"
 			(polyline
 				(pts
@@ -6170,6 +6227,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
+		)
 		(symbol "2N4401TFR_0_1"
 			(polyline
 				(pts
@@ -6484,6 +6544,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
 		)
 		(symbol "2N4403-AP_0_1"
 			(polyline
@@ -6800,6 +6863,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3")
+		)
 		(symbol "2N4403BU_0_1"
 			(polyline
 				(pts
@@ -7115,6 +7181,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
+		)
 		(symbol "2N4403TFR_0_1"
 			(polyline
 				(pts
@@ -7429,6 +7498,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3")
 		)
 		(symbol "2N5087_0_1"
 			(polyline
@@ -7746,6 +7818,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3")
+		)
 		(symbol "2N5088BU_Obsolete_0_1"
 			(polyline
 				(pts
@@ -8060,6 +8135,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3")
 		)
 		(symbol "2N5401_NonStock_0_1"
 			(polyline
@@ -8377,6 +8455,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
+		)
 		(symbol "2N5551TA_0_1"
 			(polyline
 				(pts
@@ -8691,6 +8772,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-3P-5")
 		)
 		(symbol "2SA1492_0_1"
 			(polyline
@@ -9007,6 +9091,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-220-3_Isolated")
+		)
 		(symbol "2SA1837_F_M__Obsolete_0_1"
 			(polyline
 				(pts
@@ -9322,6 +9409,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-3P-5_2-21F1A")
+		)
 		(symbol "2SA1943-O_Q__0_1"
 			(polyline
 				(pts
@@ -9636,6 +9726,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-3P-5")
 		)
 		(symbol "2SB1560_0_1"
 			(polyline
@@ -9953,6 +10046,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-3P-5")
+		)
 		(symbol "2SC3856_0_1"
 			(polyline
 				(pts
@@ -10268,6 +10364,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-3P-5_2-21F1A")
 		)
 		(symbol "2SC5200-O_Q__NonStock_0_1"
 			(polyline
@@ -10585,6 +10684,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-3P-5")
+		)
 		(symbol "2SD2390_0_1"
 			(polyline
 				(pts
@@ -10899,6 +11001,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
 		)
 		(symbol "BC32725TA_0_1"
 			(polyline
@@ -11216,6 +11321,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
+		)
 		(symbol "BC33725TA_0_1"
 			(polyline
 				(pts
@@ -11531,6 +11639,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
 		)
 		(symbol "BC33740TA_0_1"
 			(polyline
@@ -11848,6 +11959,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
+		)
 		(symbol "BC546BTA_0_1"
 			(polyline
 				(pts
@@ -12163,6 +12277,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
 		)
 		(symbol "BC547BTA_0_1"
 			(polyline
@@ -12480,6 +12597,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
+		)
 		(symbol "BC548BTA_0_1"
 			(polyline
 				(pts
@@ -12795,6 +12915,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
 		)
 		(symbol "BC548CTA_0_1"
 			(polyline
@@ -13112,6 +13235,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
+		)
 		(symbol "BC549CTA_0_1"
 			(polyline
 				(pts
@@ -13199,16 +13325,16 @@
 		)
 		(symbol "BC549CTA_1_1"
 			(pin passive line
-				(at 2.54 -5.08 90)
+				(at 2.54 5.08 270)
 				(length 2.54)
-				(name "E"
+				(name "C"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "3"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -13235,16 +13361,16 @@
 				)
 			)
 			(pin passive line
-				(at 2.54 5.08 270)
+				(at 2.54 -5.08 90)
 				(length 2.54)
-				(name "C"
+				(name "E"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "1"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -13426,6 +13552,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
 		)
 		(symbol "BC556BTA_0_1"
 			(polyline
@@ -13742,6 +13871,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
+		)
 		(symbol "BC557BTA_0_1"
 			(polyline
 				(pts
@@ -14056,6 +14188,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
 		)
 		(symbol "BC560CTA_Obsolete_0_1"
 			(polyline
@@ -14372,6 +14507,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "BC807-40_215_0_1"
 			(polyline
 				(pts
@@ -14477,24 +14615,6 @@
 				)
 			)
 			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
 				(at 2.54 5.08 270)
 				(length 2.54)
 				(name "E"
@@ -14505,6 +14625,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -14687,6 +14825,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
 		)
 		(symbol "BC817-25-TP_0_1"
 			(polyline
@@ -15004,6 +15145,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "BC817-25LT1G_0_1"
 			(polyline
 				(pts
@@ -15319,6 +15463,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
 		)
 		(symbol "BC817-40_215_0_1"
 			(polyline
@@ -15636,6 +15783,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "BC846B_215_0_1"
 			(polyline
 				(pts
@@ -15951,6 +16101,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
 		)
 		(symbol "BC847BLT1G_0_1"
 			(polyline
@@ -16268,6 +16421,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "BC847B_215_0_1"
 			(polyline
 				(pts
@@ -16583,6 +16739,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "BC847C_215_0_1"
 			(polyline
 				(pts
@@ -16670,24 +16829,6 @@
 		)
 		(symbol "BC847C_215_1_1"
 			(pin input line
-				(at 2.54 -7.62 90)
-				(length 5.08)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
 				(at -8.89 0 0)
 				(length 5.08)
 				(name "B"
@@ -16698,6 +16839,24 @@
 					)
 				)
 				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 2.54 -7.62 90)
+				(length 5.08)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -16897,6 +17056,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-220-3")
 		)
 		(symbol "D45H11_0_1"
 			(polyline
@@ -17214,6 +17376,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "FMMT458TA_0_1"
 			(polyline
 				(pts
@@ -17530,6 +17695,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "FMMT493TA_0_1"
 			(polyline
 				(pts
@@ -17844,6 +18012,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-225AA")
 		)
 		(symbol "KSA1220AYS_Obsolete_0_1"
 			(polyline
@@ -18161,6 +18332,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
+		)
 		(symbol "KSC1815YTA_0_1"
 			(polyline
 				(pts
@@ -18476,6 +18650,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
 		)
 		(symbol "KSC1845FTA_0_1"
 			(polyline
@@ -18793,6 +18970,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3")
+		)
 		(symbol "KSP2222ABU_0_1"
 			(polyline
 				(pts
@@ -19109,6 +19289,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-204AA")
+		)
 		(symbol "MJ15003G_0_1"
 			(polyline
 				(pts
@@ -19214,24 +19397,6 @@
 				)
 			)
 			(pin passive line
-				(at 2.54 5.08 270)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
 				(at 2.54 -5.08 90)
 				(length 2.54)
 				(name "E"
@@ -19242,6 +19407,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -19424,6 +19607,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-204AA")
 		)
 		(symbol "MJ15024G_0_1"
 			(polyline
@@ -19739,6 +19925,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-204AA")
 		)
 		(symbol "MJ21193G_0_1"
 			(polyline
@@ -20056,6 +20245,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-220-3")
+		)
 		(symbol "MJE15030G_0_1"
 			(polyline
 				(pts
@@ -20370,6 +20562,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-220-3")
 		)
 		(symbol "MJE15031G_0_1"
 			(polyline
@@ -20687,6 +20882,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-220-3")
+		)
 		(symbol "MJE15032G_0_1"
 			(polyline
 				(pts
@@ -21002,6 +21200,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-220-3")
+		)
 		(symbol "MJE15033G_0_1"
 			(polyline
 				(pts
@@ -21316,6 +21517,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-220-3")
 		)
 		(symbol "MJE2955TTU_0_1"
 			(polyline
@@ -21633,6 +21837,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-220-3")
+		)
 		(symbol "MJE3055T_0_1"
 			(polyline
 				(pts
@@ -21949,6 +22156,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "MMBT2222A-7-F_0_1"
 			(polyline
 				(pts
@@ -22264,6 +22474,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
 		)
 		(symbol "MMBT2222A-TP_0_1"
 			(polyline
@@ -22593,6 +22806,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "MMBT2222ALT1G_0_1"
 			(polyline
 				(pts
@@ -22908,6 +23124,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
 		)
 		(symbol "MMBT2222ALT3G_0_1"
 			(polyline
@@ -23237,6 +23456,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "MMBT2222A_Obsolete_0_1"
 			(polyline
 				(pts
@@ -23553,6 +23775,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "MMBT2222LT1G_0_1"
 			(polyline
 				(pts
@@ -23868,6 +24093,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "MMBT2907A-7-F_0_1"
 			(polyline
 				(pts
@@ -23973,24 +24201,6 @@
 				)
 			)
 			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
 				(at 2.54 5.08 270)
 				(length 2.54)
 				(name "E"
@@ -24001,6 +24211,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -24183,6 +24411,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "MMBT2907A-TP_0_1"
 			(polyline
 				(pts
@@ -24288,24 +24519,6 @@
 				)
 			)
 			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
 				(at 2.54 5.08 270)
 				(length 2.54)
 				(name "E"
@@ -24316,6 +24529,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -24510,6 +24741,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "MMBT2907ALT1G_0_1"
 			(polyline
 				(pts
@@ -24615,24 +24849,6 @@
 				)
 			)
 			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
 				(at 2.54 5.08 270)
 				(length 2.54)
 				(name "E"
@@ -24643,6 +24859,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -24837,6 +25071,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "MMBT2907A_Obsolete_0_1"
 			(polyline
 				(pts
@@ -24942,24 +25179,6 @@
 				)
 			)
 			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
 				(at 2.54 5.08 270)
 				(length 2.54)
 				(name "E"
@@ -24970,6 +25189,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -25152,6 +25389,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
 		)
 		(symbol "MMBT3904-7-F_0_1"
 			(polyline
@@ -25468,6 +25708,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
 		)
 		(symbol "MMBT3904-TP_0_1"
 			(polyline
@@ -25797,6 +26040,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "MMBT3904LT1G_0_1"
 			(polyline
 				(pts
@@ -26112,6 +26358,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
 		)
 		(symbol "MMBT3904LT3G_0_1"
 			(polyline
@@ -26429,6 +26678,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-323")
+		)
 		(symbol "MMBT3904WT1G_0_1"
 			(polyline
 				(pts
@@ -26744,6 +26996,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
 		)
 		(symbol "MMBT3904_215_0_1"
 			(polyline
@@ -27073,6 +27328,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "MMBT3904_Obsolete_0_1"
 			(polyline
 				(pts
@@ -27388,6 +27646,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "MMBT3906-7-F_0_1"
 			(polyline
 				(pts
@@ -27493,24 +27754,6 @@
 				)
 			)
 			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
 				(at 2.54 5.08 270)
 				(length 2.54)
 				(name "E"
@@ -27521,6 +27764,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -27703,6 +27964,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "MMBT3906-TP_0_1"
 			(polyline
 				(pts
@@ -27808,24 +28072,6 @@
 				)
 			)
 			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
 				(at 2.54 5.08 270)
 				(length 2.54)
 				(name "E"
@@ -27836,6 +28082,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -28029,6 +28293,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
 		)
 		(symbol "MMBT3906LT1G_0_1"
 			(polyline
@@ -28357,6 +28624,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "MMBT3906_Obsolete_0_1"
 			(polyline
 				(pts
@@ -28462,24 +28732,6 @@
 				)
 			)
 			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
 				(at 2.54 5.08 270)
 				(length 2.54)
 				(name "E"
@@ -28490,6 +28742,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -28672,6 +28942,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
 		)
 		(symbol "MMBT4401-7-F_0_1"
 			(polyline
@@ -29001,6 +29274,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "MMBT4401LT1G_0_1"
 			(polyline
 				(pts
@@ -29329,6 +29605,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "MMBT4401_Obsolete_0_1"
 			(polyline
 				(pts
@@ -29655,6 +29934,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
 		)
 		(symbol "MMBT4403LT1G_0_1"
 			(polyline
@@ -29983,6 +30265,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "MMBT4403_Obsolete_0_1"
 			(polyline
 				(pts
@@ -30088,24 +30373,6 @@
 				)
 			)
 			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
 				(at 2.54 5.08 270)
 				(length 2.54)
 				(name "E"
@@ -30116,6 +30383,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -30298,6 +30583,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
 		)
 		(symbol "MMBT5551LT1G_0_1"
 			(polyline
@@ -30627,6 +30915,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "MMBTA06LT1G_0_1"
 			(polyline
 				(pts
@@ -30955,6 +31246,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "MMBTA06_Obsolete_0_1"
 			(polyline
 				(pts
@@ -31270,6 +31564,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
 		)
 		(symbol "MMBTA42LT1G_0_1"
 			(polyline
@@ -31587,6 +31884,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "MMSS8050-H-TP_0_1"
 			(polyline
 				(pts
@@ -31902,6 +32202,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3")
 		)
 		(symbol "MPSA06_0_1"
 			(polyline
@@ -32219,6 +32522,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
+		)
 		(symbol "MPSA06-AP_0_1"
 			(polyline
 				(pts
@@ -32534,6 +32840,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3")
 		)
 		(symbol "MPSA42_0_1"
 			(polyline
@@ -32851,6 +33160,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
+		)
 		(symbol "MPSA42-AP_Obsolete_0_1"
 			(polyline
 				(pts
@@ -33166,6 +33478,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
+		)
 		(symbol "MPSA56-AP_0_1"
 			(polyline
 				(pts
@@ -33480,6 +33795,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
 		)
 		(symbol "MPSA92-AP_Obsolete_0_1"
 			(polyline
@@ -33797,6 +34115,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "PMBT2222A_215_0_1"
 			(polyline
 				(pts
@@ -34112,6 +34433,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "PMBT3906_215_0_1"
 			(polyline
 				(pts
@@ -34217,24 +34541,6 @@
 				)
 			)
 			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
 				(at 2.54 5.08 270)
 				(length 2.54)
 				(name "E"
@@ -34245,6 +34551,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -34427,6 +34751,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3")
 		)
 		(symbol "PN2222A_0_1"
 			(polyline
@@ -34744,6 +35071,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3")
+		)
 		(symbol "PN2222ABU_0_1"
 			(polyline
 				(pts
@@ -35059,6 +35389,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
 		)
 		(symbol "PN2222ATF_0_1"
 			(polyline
@@ -35376,6 +35709,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
+		)
 		(symbol "PN2222ATFR_0_1"
 			(polyline
 				(pts
@@ -35690,6 +36026,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_Formed_Leads")
 		)
 		(symbol "PN2907A-AP_Obsolete_0_1"
 			(polyline
@@ -36006,6 +36345,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3")
+		)
 		(symbol "PN2907ABU_0_1"
 			(polyline
 				(pts
@@ -36320,6 +36662,17 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:Trans_SOT-223-4")
+			(footprint "digikey-footprints:SOT-223-4"
+				(map "SOT-223 tab is pad 4")
+			)
+		)
+		(pin_maps
+			(pin_map "SOT-223 tab is pad 4"
+				(entry "2" "[2,4]")
 			)
 		)
 		(symbol "PZT2222A_Obsolete_0_1"
@@ -36638,6 +36991,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-220-3")
+		)
 		(symbol "TIP102_0_1"
 			(polyline
 				(pts
@@ -36953,6 +37309,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-220-3")
 		)
 		(symbol "TIP120_0_1"
 			(polyline
@@ -37282,6 +37641,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-220-3")
+		)
 		(symbol "TIP120488_Obsolete_0_1"
 			(polyline
 				(pts
@@ -37610,6 +37972,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-220-3")
+		)
 		(symbol "TIP120G_0_1"
 			(polyline
 				(pts
@@ -37924,6 +38289,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-220-3")
 		)
 		(symbol "TIP122G_0_1"
 			(polyline
@@ -38240,6 +38608,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-247-3")
+		)
 		(symbol "TIP142_0_1"
 			(polyline
 				(pts
@@ -38327,24 +38698,6 @@
 		)
 		(symbol "TIP142_1_1"
 			(pin input line
-				(at 2.54 -7.62 90)
-				(length 5.08)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
 				(at -8.89 0 0)
 				(length 5.08)
 				(name "B"
@@ -38373,6 +38726,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 2.54 -7.62 90)
+				(length 5.08)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -38554,6 +38925,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-220-3")
 		)
 		(symbol "TIP30C_Obsolete_0_1"
 			(polyline
@@ -38869,6 +39243,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-247-3")
 		)
 		(symbol "TIP36C_0_1"
 			(polyline
@@ -39186,6 +39563,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-220-3")
+		)
 		(symbol "TIP41C_Obsolete_0_1"
 			(polyline
 				(pts
@@ -39500,6 +39880,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-220-3")
 		)
 		(symbol "TIP42C_Obsolete_0_1"
 			(polyline
@@ -39816,6 +40199,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-92-3_E-Line_ZTX450")
 		)
 		(symbol "ZTX450_0_1"
 			(polyline

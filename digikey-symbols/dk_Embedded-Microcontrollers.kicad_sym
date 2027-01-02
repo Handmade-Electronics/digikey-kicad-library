@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "ATMEGA2560-16AU"
 		(pin_names
 			(offset 1.016)
@@ -185,6 +185,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TQFP-100_14x14mm")
 		)
 		(symbol "ATMEGA2560-16AU_1_1"
 			(rectangle
@@ -2187,6 +2190,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TQFP-32_7x7mm")
+		)
 		(symbol "ATMEGA328-AU_0_1"
 			(rectangle
 				(start -10.16 12.7)
@@ -2953,6 +2959,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-28_W7.62mm")
+		)
 		(symbol "ATMEGA328-PU_0_1"
 			(rectangle
 				(start -10.16 27.94)
@@ -3646,6 +3655,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TQFP-32_7x7mm")
 		)
 		(symbol "ATMEGA328P-AU_0_1"
 			(rectangle
@@ -4414,6 +4426,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TQFP-32_7x7mm")
+		)
 		(symbol "ATMEGA328P-AUR_0_1"
 			(rectangle
 				(start -10.16 22.86)
@@ -5180,6 +5195,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-28_W7.62mm")
+		)
 		(symbol "ATMEGA328P-PU_0_1"
 			(rectangle
 				(start -8.89 30.48)
@@ -5873,6 +5891,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TQFP-32_7x7mm")
 		)
 		(symbol "ATMEGA328PB-AU_0_1"
 			(rectangle
@@ -6639,6 +6660,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TQFP-44_10x10mm")
 		)
 		(symbol "ATMEGA32U4-AU_0_1"
 			(rectangle
@@ -7621,6 +7645,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TQFP-48_7x7mm")
 		)
 		(symbol "ATSAMD21G18A-AUT_0_1"
 			(rectangle
@@ -8677,6 +8704,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-8_W7.62mm")
+		)
 		(symbol "ATTINY45-20PU_0_1"
 			(rectangle
 				(start -5.08 5.08)
@@ -9011,6 +9041,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-14_W3mm")
 		)
 		(symbol "ATTINY84A-PU_0_1"
 			(rectangle
@@ -9455,6 +9488,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-8_W7.62mm")
+		)
 		(symbol "ATTINY85-20PU_0_1"
 			(rectangle
 				(start -2.54 7.62)
@@ -9790,6 +9826,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-8_W5.3mm")
+		)
 		(symbol "ATTINY85-20SU_0_1"
 			(rectangle
 				(start -5.08 5.08)
@@ -10123,6 +10162,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-20_W7.62mm")
 		)
 		(symbol "MSP430G2553IN20_0_1"
 			(rectangle
@@ -10674,6 +10716,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-8_W7.62mm")
+		)
 		(symbol "PIC12F675-I_P_0_1"
 			(rectangle
 				(start -5.08 10.16)
@@ -11007,6 +11052,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-8_W7.62mm")
 		)
 		(symbol "PIC12F683-I_P_0_1"
 			(rectangle
@@ -11342,6 +11390,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-18_W7.62mm")
 		)
 		(symbol "PIC16F628A-I_P_0_1"
 			(rectangle
@@ -11856,6 +11907,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-20_W7.62mm")
 		)
 		(symbol "PIC16F690-I_P_0_1"
 			(rectangle
@@ -12406,6 +12460,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-40_W15.24mm")
 		)
 		(symbol "PIC16F877A-I_P_0_1"
 			(rectangle
@@ -13317,6 +13374,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TQFP-44_10x10mm")
 		)
 		(symbol "PIC18F4550-I_PT_0_1"
 			(rectangle
@@ -14309,6 +14369,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TQFP-100_12x12mm")
 		)
 		(symbol "PIC32MX795F512L-80I_PT_1_1"
 			(rectangle
@@ -16311,6 +16374,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TSSOP-20_W4.4mm")
+		)
 		(symbol "STM32F030F4P6_0_1"
 			(rectangle
 				(start -7.62 10.16)
@@ -16859,6 +16925,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:LQFP-32_7x7mm")
 		)
 		(symbol "STM32F030K6T6_0_1"
 			(rectangle
@@ -17625,6 +17694,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:LQFP-64_10x10mm")
 		)
 		(symbol "STM32F405RGT6_0_1"
 			(rectangle
@@ -18967,6 +19039,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:LQFP-100_14x14mm")
 		)
 		(symbol "STM32F407VGT6_0_1"
 			(rectangle
@@ -20958,6 +21033,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TQFP-64_7x7mm")
+		)
 		(symbol "W7500_0_1"
 			(rectangle
 				(start -12.7 30.48)
@@ -22300,6 +22378,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-28_W7.62mm")
 		)
 		(symbol "X000048_0_1"
 			(rectangle

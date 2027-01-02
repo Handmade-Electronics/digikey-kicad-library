@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "LM2903DR"
 		(pin_names
 			(offset 0)
@@ -184,6 +184,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-8_W3.9mm")
 		)
 		(symbol "LM2903DR_0_1"
 			(circle
@@ -605,6 +608,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-8_W7.62mm")
+		)
 		(symbol "LM311N_NOPB_0_1"
 			(polyline
 				(pts
@@ -987,6 +993,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-8_W7.62mm")
 		)
 		(symbol "LM311P_0_1"
 			(rectangle
@@ -1557,6 +1566,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-14_W3.9mm")
 		)
 		(symbol "LM339ADR_0_1"
 			(circle
@@ -2184,6 +2196,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-14_W3mm")
+		)
 		(symbol "LM339AN_0_1"
 			(circle
 				(center -5.715 2.54)
@@ -2798,6 +2813,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-14_W3.9mm")
+		)
 		(symbol "LM339DT_0_1"
 			(polyline
 				(pts
@@ -3400,6 +3418,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-14_W3mm")
 		)
 		(symbol "LM339N_0_1"
 			(circle
@@ -4027,6 +4048,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-14_W3mm")
+		)
 		(symbol "LM339N488_Obsolete_0_1"
 			(polyline
 				(pts
@@ -4630,6 +4654,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-8_W3.9mm")
+		)
 		(symbol "LM393DR_0_1"
 			(circle
 				(center -5.715 2.54)
@@ -5060,6 +5087,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOIC-8_W3.9mm")
+		)
 		(symbol "LM393DT_0_1"
 			(polyline
 				(pts
@@ -5479,6 +5509,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DIP-8_W7.62mm")
+		)
 		(symbol "LM393N_LTB_0_1"
 			(polyline
 				(pts
@@ -5888,6 +5921,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-753")
+		)
 		(symbol "LT1716CS5_TRMPBF_0_1"
 			(polyline
 				(pts
@@ -6205,6 +6241,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-753")
+		)
 		(symbol "TL331IDBVR_0_1"
 			(circle
 				(center -5.715 2.54)
@@ -6496,6 +6535,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-6")
 		)
 		(symbol "TPS3700DDCR_0_1"
 			(rectangle

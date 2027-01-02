@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "CDSOT23-SM712"
 		(pin_names
 			(offset 0)
@@ -173,6 +173,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
 		)
 		(symbol "CDSOT23-SM712_0_1"
 			(rectangle
@@ -789,6 +792,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOD-523")
+		)
 		(symbol "ESD5Z3_3T1G_0_1"
 			(polyline
 				(pts
@@ -1027,6 +1033,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SC-74")
 		)
 		(symbol "IP4220CZ6_125_0_1"
 			(rectangle
@@ -1868,6 +1877,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "NUP2105LT1G_0_1"
 			(polyline
 				(pts
@@ -2291,6 +2303,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-323")
 		)
 		(symbol "PESD1CAN-UX_NRND_0_1"
 			(rectangle
@@ -2774,6 +2789,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
 		)
 		(symbol "PESD1CAN_215_NRND_0_1"
 			(rectangle
@@ -3306,6 +3324,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "PESD2CAN_215_NRND_0_1"
 			(rectangle
 				(start -5.08 5.08)
@@ -3837,6 +3858,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:ESD_0603_PGB1010603MR")
+		)
 		(symbol "PGB1010603MR_0_1"
 			(polyline
 				(pts
@@ -4099,6 +4123,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TO-253-4")
 		)
 		(symbol "PRTR5V0U2X_215_0_1"
 			(rectangle
@@ -4679,6 +4706,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-6")
 		)
 		(symbol "RCLAMP0504S_TCT_0_1"
 			(rectangle
@@ -5539,6 +5569,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:UFDFN-10_2.5x1mm")
 		)
 		(symbol "RCLAMP0524PATCT_0_1"
 			(rectangle
@@ -6522,6 +6555,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:UFDFN-10_2.5x1mm")
+		)
 		(symbol "RCLAMP0524P_TCT_NRND_0_1"
 			(rectangle
 				(start -10.16 12.7)
@@ -7504,6 +7540,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-3")
+		)
 		(symbol "SM712_TCT_0_1"
 			(rectangle
 				(start -4.0132 4.318)
@@ -8048,6 +8087,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-143-4")
+		)
 		(symbol "SP0503BAHTG_0_1"
 			(polyline
 				(pts
@@ -8475,6 +8517,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-23-6")
 		)
 		(symbol "SRV05-4_TCT_0_1"
 			(rectangle
@@ -9352,6 +9397,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:XDFN-2_1x0.60mm")
+		)
 		(symbol "TPD1E10B06DPYR_0_1"
 			(rectangle
 				(start -5.0292 3.048)
@@ -9710,6 +9758,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-553")
 		)
 		(symbol "TPD2E001DRLR_0_1"
 			(rectangle
@@ -10313,6 +10364,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT-3")
+		)
 		(symbol "TPD2EUSB30DRTR_1_1"
 			(rectangle
 				(start -5.08 4.318)
@@ -10457,6 +10511,18 @@
 			)
 			(polyline
 				(pts
+					(xy 0 0.762) (xy -1.016 -0.762) (xy 1.016 -0.762) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
 					(xy 0 0.762) (xy -0.762 0.762) (xy -1.016 0.508)
 				)
 				(stroke
@@ -10477,18 +10543,6 @@
 				)
 				(fill
 					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 0.762) (xy -1.016 -0.762) (xy 1.016 -0.762) (xy 0 0.762)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
 				)
 			)
 			(polyline
@@ -10864,6 +10918,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:UFDFN-6_1.45x1mm")
+		)
 		(symbol "TPD4S012DRYR_0_1"
 			(rectangle
 				(start -5.08 0)
@@ -11162,6 +11219,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT23-6L")
 		)
 		(symbol "USBLC6-2SC6_0_1"
 			(rectangle
@@ -12074,6 +12134,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:SOT23-6L")
 		)
 		(symbol "USBLC6-4SC6_0_1"
 			(rectangle

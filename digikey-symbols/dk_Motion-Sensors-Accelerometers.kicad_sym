@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20251024)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(symbol "ADXL326BCPZ-RL7"
 		(pin_names
 			(offset 1.016)
@@ -173,6 +173,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:LFQFN-16-1EP_4x4mm")
 		)
 		(symbol "ADXL326BCPZ-RL7_0_1"
 			(rectangle
@@ -685,6 +688,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:LFQFN-16-1EP_4x4mm")
+		)
 		(symbol "ADXL335BCPZ-RL7_0_1"
 			(rectangle
 				(start -7.62 10.16)
@@ -1192,6 +1198,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:LFQFN-16-1EP_3x3mm")
+		)
 		(symbol "ADXL337BCPZ-RL7_NRND_0_1"
 			(rectangle
 				(start -7.62 12.7)
@@ -1687,6 +1696,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:LGA-14_3x5mm_RevA")
+		)
 		(symbol "ADXL343BCCZ_0_1"
 			(rectangle
 				(start -10.16 12.7)
@@ -2127,6 +2139,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:LGA-14_3x5mm_RevA")
 		)
 		(symbol "ADXL345BCCZ_0_1"
 			(rectangle
@@ -2569,6 +2584,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:LGA-14_3x5mm_RevA")
+		)
 		(symbol "ADXL345BCCZ-RL_0_1"
 			(rectangle
 				(start -12.7 12.7)
@@ -3010,6 +3028,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:LGA-14_3x5mm_RevA")
+		)
 		(symbol "ADXL345BCCZ-RL7_0_1"
 			(rectangle
 				(start -5.08 10.16)
@@ -3450,6 +3471,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:TFLGA-16_3x3.25mm")
 		)
 		(symbol "ADXL362BCCZ-RL7_0_1"
 			(rectangle
@@ -3927,6 +3951,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:LFQFN-16-1EP_3x3mm")
 		)
 		(symbol "ADXL377BCPZ-RL7_Obsolete_0_1"
 			(rectangle
@@ -4423,6 +4450,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:TFLGA-16_3x3mm")
+		)
 		(symbol "H3LIS331DLTR_0_1"
 			(rectangle
 				(start -10.16 -12.7)
@@ -4900,6 +4930,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:VFLGA-12_2x2mm")
+		)
 		(symbol "LIS2DH12TR_0_1"
 			(rectangle
 				(start -10.16 -10.16)
@@ -5304,6 +5337,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:LGA-14_2x2mm")
 		)
 		(symbol "LIS2DHTR_0_1"
 			(rectangle
@@ -5758,6 +5794,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:VFLGA-12_2x2mm")
+		)
 		(symbol "LIS2HH12TR_0_1"
 			(rectangle
 				(start -10.16 7.62)
@@ -6162,6 +6201,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:VFLGA-16_3x3mm")
 		)
 		(symbol "LIS331DLHTR_0_1"
 			(rectangle
@@ -6639,6 +6681,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:VFLGA-16_3x3mm")
 		)
 		(symbol "LIS3DHTR_0_1"
 			(rectangle
@@ -7129,6 +7174,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:VFLGA-16_3x3mm")
+		)
 		(symbol "LIS3DSHTR_Obsolete_0_1"
 			(rectangle
 				(start -10.16 12.7)
@@ -7606,6 +7654,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DFN-10_3x3mm")
+		)
 		(symbol "MMA7660FCR1_Obsolete_0_1"
 			(rectangle
 				(start -10.16 7.62)
@@ -7974,6 +8025,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:VQFN-16_3x3mm")
 		)
 		(symbol "MMA8451QR1_Obsolete_0_1"
 			(rectangle
@@ -8452,6 +8506,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:VQFN-16_3x3mm")
+		)
 		(symbol "MMA8451QT_Obsolete_0_1"
 			(rectangle
 				(start -7.62 12.7)
@@ -8928,6 +8985,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:VQFN-16_3x3mm")
 		)
 		(symbol "MMA8452QR1_Obsolete_0_1"
 			(rectangle
@@ -9406,6 +9466,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:VQFN-16_3x3mm")
+		)
 		(symbol "MMA8452QT_Obsolete_0_1"
 			(rectangle
 				(start -7.62 12.7)
@@ -9883,6 +9946,9 @@
 				)
 			)
 		)
+		(associated_footprints
+			(footprint "digikey-footprints:DFN-10_2x2mm")
+		)
 		(symbol "MMA8652FCR1_Obsolete_0_1"
 			(rectangle
 				(start -7.62 7.62)
@@ -10251,6 +10317,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(associated_footprints
+			(footprint "digikey-footprints:DFN-10_2x2mm")
 		)
 		(symbol "MMA8653FCR1_Obsolete_0_1"
 			(rectangle
