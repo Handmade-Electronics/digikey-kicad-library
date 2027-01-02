@@ -19,15 +19,15 @@ Many connectors and radio modules also show where the edge of your board goes. R
 ## What the version name means
 
 ```
-v2.2.0-HE.1
- │ │ │  │ └─ Release: goes up if we have to fix this same version
- │ │ │  └─── HE: Handmade Electronics
- │ │ └────── Small fix: a few small corrections
- │ └──────── Update: new checks, new footprints or many corrections
- └────────── Major: a large change, such as needing a newer KiCad
+v10-HE.2.0
+ │  │  │ └─ Goes up for a few small corrections
+ │  │  └─── Goes up for new parts, new checks or many corrections
+ │  └────── HE: Handmade Electronics. Our own version number follows
+ └───────── The KiCad version you need
 ```
 
-So v2.2.0-HE.1 is the second update to version 2, and our first release of it.
+- **Before HE:** the KiCad version the files are for.
+- **After HE:** our library version. Releases with the same HE number have the same parts and corrections.
 
 Read the [change log](CHANGELOG.md) before you update, whichever number went up.
 
@@ -39,7 +39,7 @@ Claude, an AI assistant, does most of the measuring, comparing and editing. The 
 
 - **Check the footprint against the part's datasheet.** Our corrections come from documents. We have not test-fitted the parts.
 - **Check that the part is still sold.** Status labels such as Active may be out of date.
-- **Look at the parts we could not fully check:** DS2413P+, MAX31865ATP+ and E8199-001-01. For 30 more footprints we had no usable manufacturer's drawing. They are listed in the [change log](CHANGELOG.md), under "Not checked" in v2.2.0-HE.1.
+- **Look at the parts we could not fully check:** DS2413P+, MAX31865ATP+ and E8199-001-01. For 30 more footprints we had no usable manufacturer's drawing. They are listed in the [change log](CHANGELOG.md), under "Not checked" in v10-HE.2.0.
 - **Set the smallest hole to 0.2 mm.** Many footprints have vias with 0.2 mm holes under the chip. In KiCad, go to *File → Board Setup → Design Rules → Constraints*.
 - **Ask your board manufacturer about the vias.** Check that they can drill 0.2 mm holes. Ask them to fill or cover the vias under solder paste.
 

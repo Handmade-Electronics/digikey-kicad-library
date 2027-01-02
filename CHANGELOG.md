@@ -2,7 +2,7 @@
 
 This fork is maintained by Handmade Electronics. It is not an official DigiKey release.
 
-New to our version names, such as v2.2.0-HE.1? See [what the version name means](README.md#what-the-version-name-means).
+New to our version names, such as v10-HE.2.0? See [what the version name means](README.md#what-the-version-name-means).
 
 Not sure what a word means, such as "via" or "courtyard"? See the [definitions](DEFINITIONS.md).
 
@@ -10,14 +10,14 @@ Each section shows only what changed since the version before it. If you're movi
 
 **Contents**
 
-- [v2.2.0-HE.1](#v220-he1)
+- [v10-HE.2.0](#v10-he20)
   - [🔴 Could ruin a board](#-could-ruin-a-board)
   - [🟠 May not fit or solder well](#-may-not-fit-or-solder-well)
   - [🟡 Minor](#-minor)
   - [⚪ Not checked](#-not-checked)
   - [Added](#added)
-- [v2.1.0-HE.1](#v210-he1)
-- [v2.0.0-HE.1](#v200-he1)
+- [v10-HE.1.0](#v10-he10)
+- [v10-HE.0.0](#v10-he00)
 
 Looking for one part? Press Ctrl+F (Command+F on a Mac) and type its part number. To see every heading, use GitHub's **Outline** button at the top right of this file.
 
@@ -37,9 +37,9 @@ Compare your board with the entry below. To bring in the correction, use
 
 ---
 
-## v2.2.0-HE.1
+## v10-HE.2.0
 
-Compared with v2.1.0-HE.1.
+Compared with v10-HE.1.0.
 
 This version is about the copper on your board. We checked the vias, ground pads and no-copper areas for high-power parts, radio parts, sensors and processors. We also compared the pads with the manufacturers' drawings, or with KiCad's own footprints when the manufacturer gives no pad layout, and corrected the ones that were wrong.
 
@@ -50,7 +50,7 @@ In the "Checked against" column:
 - **Our choice** means the manufacturer gives no size or position, so we chose it.
 - **KiCad:** means the manufacturer gives only the chip's own size, so we used the pad sizes from that KiCad footprint.
 
-If a part number is a link, the pads or vias changed. The link opens a picture: red is v2.1.0-HE.1, green is the layout now, and dashed lines are holes.
+If a part number is a link, the pads or vias changed. The link opens a picture: red is v10-HE.1.0, green is the layout now, and dashed lines are holes.
 
 Check your board if you used one of these:
 
@@ -77,7 +77,7 @@ Check your board if you used one of these:
 
 | Part | Footprint | What was wrong | Now | Checked against |
 |---|---|---|---|---|
-| [RB1-125BAG1A](pad-changes/v2.2.0/RJ45_Female_RB1-125BAG1A.png) | RJ45_Female_RB1-125BAG1A | The two shield holes were 1.2 mm out of position, and 1.5 mm wide | Holes moved 1.2 mm and now 1.6 mm wide | UDE drawing RB1-125BAG1A, rev XA, page 2 |
+| [RB1-125BAG1A](pad-changes/v10-HE.2.0/RJ45_Female_RB1-125BAG1A.png) | RJ45_Female_RB1-125BAG1A | The two shield holes were 1.2 mm out of position, and 1.5 mm wide | Holes moved 1.2 mm and now 1.6 mm wide | UDE drawing RB1-125BAG1A, rev XA, page 2 |
 
 ### 🟠 May not fit or solder well
 
@@ -85,25 +85,25 @@ Check your board if you used one of these:
 
 | Part | Footprint | What was wrong | Now | Checked against |
 |---|---|---|---|---|
-| [2000-1-2-41-00-BK](pad-changes/v2.2.0/HDMI_A_Female_2000-1-2-41-00-BK.png) | HDMI_A_Female_2000-1-2-41-00-BK | The two locating holes were plated but had no copper ring | Plain holes, 1.3 mm | CnC Tech drawing 2000-1-2-41-00-BK, rev A1 |
-| [5747840-3](pad-changes/v2.2.0/DSUB-9_Jack_5747840-3.png) | DSUB-9_Jack_5747840-3 | Copper ring around the two shell holes only 0.17 mm wide | Ring 0.42 mm wide | **Manufacturer's drawing not seen.** Ring size: our choice |
-| [73725-0110BLF](pad-changes/v2.2.0/USB_A_Female_Vertical_RA_73725-0110BLF.png) | USB_A_Female_Vertical_RA_73725-0110BLF | Pin pads only 0.08 mm apart | Pads 1.92 → 1.6 mm | Amphenol drawing 73725, rev AM, hole sizes only. Pad size: our choice |
-| [74320-9010](pad-changes/v2.2.0/DVI_Female_74320-9010.png) | DVI_Female_74320-9010 | Thin copper ring on pads C1 to C5 | Pads 1.0 → 1.1 mm | Molex SD-74320-026, hole sizes only. Pad size: our choice |
-| [CC3200R1M2RGCR](pad-changes/v2.2.0/VFQFN-64-1EP_9x9mm.png) | VFQFN-64-1EP_9x9mm | Pin pads too wide, leaving little room between them. No vias | Pin pads 0.35 → 0.25 mm wide, and 36 vias | KiCad: <code>QFN-64-1EP_9x9mm_<br>P0.5mm_EP6x6mm</code> for the pin pads. TI CC3200 datasheet, SWAS032F, page 72 asks for vias. Positions: our choice |
-| [CSR1010A05-IQQM-R](pad-changes/v2.2.0/UFQFN-32-1EP_5x5mm.png) | UFQFN-32-1EP_5x5mm | Pin pads too wide, leaving little room between them | Pin pads 0.325 → 0.25 mm wide | KiCad: <code>QFN-32-1EP_5x5mm_<br>P0.5mm_EP3.3x3.3mm</code> |
-| [DX07S024WJ3R400](pad-changes/v2.2.0/USB-C_Female_Vert_DX07S024WJ3R400.png) | USB-C_Female_Vert_DX07S024WJ3R400 | Signal pads too short | Pads 1.15 → 1.3 mm long | JAE DX07 Series product information v3.0, page 11 |
-| [E8199-001-01](pad-changes/v2.2.0/USB_A_Female_E8199-001-01.png) | USB_A_Female_E8199-001-01 | Pin pads too close together | Pads 1.7 → 1.4 mm | **No manufacturer's drawing found.** Pad size: our choice |
-| [LIS2DHTR](pad-changes/v2.2.0/LGA-14_2x2mm.png) | LGA-14_2x2mm | Pads only 0.05 mm apart | Pads 0.3 → 0.2 mm wide | KiCad: <code>LGA-14_2x2mm_<br>P0.35mm_<br>LayoutBorder3x4y</code> |
-| [LPS25HBTR](pad-changes/v2.2.0/LLGA-10_2.5x2.5mm_LPS25HB.png) | LLGA-10_2.5x2.5mm_LPS25HB | Pads of three different sizes, some too close together | All pads 0.4 × 0.55 mm | KiCad: <code>ST_HLGA-10_2.5x2.5mm_<br>P0.6mm_<br>LayoutBorder3x2y</code> |
-| [LSM6DS3TR](pad-changes/v2.2.0/LGA-14L_2.5x3mm__LSM6DS3.png) | LGA-14L_2.5x3mm__LSM6DS3 | Pads too large and too close together | Pads 0.35 × 0.625 mm | KiCad: <code>LGA-14_3x2.5mm_<br>P0.5mm_<br>LayoutBorder3x4y</code> |
-| [LT3757EMSE#PBF](pad-changes/v2.2.0/MSOP-10-1EP_W3mm.png) | MSOP-10-1EP_W3mm | Center pad 0.5 mm too long, and pin pads too long. Shared with a different-size part | Center pad 1.88 × 1.68 mm, pin pads 0.3 × 0.889 mm, 4 vias | Analog Devices LT3757 datasheet, Rev. H, drawing 05-08-1664. Page 26 asks for vias. Positions: our choice |
-| [LTC3588EMSE-1#PBF](pad-changes/v2.2.0/MSOP-10-1EP_W3mm.png) | MSOP-10-1EP_W3mm | Center pad 0.5 mm too long, and pin pads too long. Shared with a different-size part | Center pad 1.88 × 1.68 mm, pin pads 0.3 × 0.889 mm, 4 vias | Linear Technology LTC3588-1 datasheet, Rev C, drawing 05-08-1664. Page 7 asks for vias. Positions: our choice |
-| [MRF24WG0MA-I/RM](pad-changes/v2.2.0/WiFi_Module_MRF24WG0MA.png) | WiFi_Module_MRF24WG0MA | Both pad rows 0.23 mm too far out | Both rows moved in 0.23 mm | Microchip DS70686B, page 9 |
-| [SFH 2701](pad-changes/v2.2.0/Photodiode_1206.png) | Photodiode_1206 | Pads 1.8 mm tall and 0.1 mm too far out | Pads 1.5 × 1.5 mm, moved in 0.1 mm | Osram SFH 2701 datasheet, version 1.2, page 6 |
-| [SIT1533AI-H4-DCC-32.768E](pad-changes/v2.2.0/Oscillator_MEMS_SIT1533AI-H4-DCC-32.768E.png) | Oscillator_MEMS_SIT1533AI-H4-DCC-32.768E | The two end pads were 0.1 mm too close to the middle | End pads moved out 0.1 mm | SiTime SiT1533 datasheet, Rev 1.4, page 10 |
-| [UE27AC54100](pad-changes/v2.2.0/USB_A_Female_UE27AC54100.png) | USB_A_Female_UE27AC54100 | Middle pin pads only 0.1 mm apart | Pads 1.9 → 1.6 mm | Amphenol drawing P-UE27-ACX4-X0X, rev H, hole sizes only. Pad size: our choice |
-| [UP2-AH-1-TH](pad-changes/v2.2.0/USB_Male_A_UP2-AH-1-TH.png) | USB_Male_A_UP2-AH-1-TH | Post holes 1.2 mm; slots 2.5 mm long and 0.3 mm out of position | Post holes 1.0 mm; slots 2.2 mm long and moved 0.3 mm | Same Sky UP2-AH-TH datasheet, 04/24/2025, page 2 |
-| [UX60-MB-5ST](pad-changes/v2.2.0/USB_Mini_B_Female_UX60-MB-5ST.png) | USB_Mini_B_Female_UX60-MB-5ST | Signal pads too short. The two post holes were plated, with copper around them | Signal pads 1.25 → 2 mm long, shell pads 2 → 2.2 mm, and plain post holes | Hirose UX series datasheet, 2002.11, page 4 |
+| [2000-1-2-41-00-BK](pad-changes/v10-HE.2.0/HDMI_A_Female_2000-1-2-41-00-BK.png) | HDMI_A_Female_2000-1-2-41-00-BK | The two locating holes were plated but had no copper ring | Plain holes, 1.3 mm | CnC Tech drawing 2000-1-2-41-00-BK, rev A1 |
+| [5747840-3](pad-changes/v10-HE.2.0/DSUB-9_Jack_5747840-3.png) | DSUB-9_Jack_5747840-3 | Copper ring around the two shell holes only 0.17 mm wide | Ring 0.42 mm wide | **Manufacturer's drawing not seen.** Ring size: our choice |
+| [73725-0110BLF](pad-changes/v10-HE.2.0/USB_A_Female_Vertical_RA_73725-0110BLF.png) | USB_A_Female_Vertical_RA_73725-0110BLF | Pin pads only 0.08 mm apart | Pads 1.92 → 1.6 mm | Amphenol drawing 73725, rev AM, hole sizes only. Pad size: our choice |
+| [74320-9010](pad-changes/v10-HE.2.0/DVI_Female_74320-9010.png) | DVI_Female_74320-9010 | Thin copper ring on pads C1 to C5 | Pads 1.0 → 1.1 mm | Molex SD-74320-026, hole sizes only. Pad size: our choice |
+| [CC3200R1M2RGCR](pad-changes/v10-HE.2.0/VFQFN-64-1EP_9x9mm.png) | VFQFN-64-1EP_9x9mm | Pin pads too wide, leaving little room between them. No vias | Pin pads 0.35 → 0.25 mm wide, and 36 vias | KiCad: <code>QFN-64-1EP_9x9mm_<br>P0.5mm_EP6x6mm</code> for the pin pads. TI CC3200 datasheet, SWAS032F, page 72 asks for vias. Positions: our choice |
+| [CSR1010A05-IQQM-R](pad-changes/v10-HE.2.0/UFQFN-32-1EP_5x5mm.png) | UFQFN-32-1EP_5x5mm | Pin pads too wide, leaving little room between them | Pin pads 0.325 → 0.25 mm wide | KiCad: <code>QFN-32-1EP_5x5mm_<br>P0.5mm_EP3.3x3.3mm</code> |
+| [DX07S024WJ3R400](pad-changes/v10-HE.2.0/USB-C_Female_Vert_DX07S024WJ3R400.png) | USB-C_Female_Vert_DX07S024WJ3R400 | Signal pads too short | Pads 1.15 → 1.3 mm long | JAE DX07 Series product information v3.0, page 11 |
+| [E8199-001-01](pad-changes/v10-HE.2.0/USB_A_Female_E8199-001-01.png) | USB_A_Female_E8199-001-01 | Pin pads too close together | Pads 1.7 → 1.4 mm | **No manufacturer's drawing found.** Pad size: our choice |
+| [LIS2DHTR](pad-changes/v10-HE.2.0/LGA-14_2x2mm.png) | LGA-14_2x2mm | Pads only 0.05 mm apart | Pads 0.3 → 0.2 mm wide | KiCad: <code>LGA-14_2x2mm_<br>P0.35mm_<br>LayoutBorder3x4y</code> |
+| [LPS25HBTR](pad-changes/v10-HE.2.0/LLGA-10_2.5x2.5mm_LPS25HB.png) | LLGA-10_2.5x2.5mm_LPS25HB | Pads of three different sizes, some too close together | All pads 0.4 × 0.55 mm | KiCad: <code>ST_HLGA-10_2.5x2.5mm_<br>P0.6mm_<br>LayoutBorder3x2y</code> |
+| [LSM6DS3TR](pad-changes/v10-HE.2.0/LGA-14L_2.5x3mm__LSM6DS3.png) | LGA-14L_2.5x3mm__LSM6DS3 | Pads too large and too close together | Pads 0.35 × 0.625 mm | KiCad: <code>LGA-14_3x2.5mm_<br>P0.5mm_<br>LayoutBorder3x4y</code> |
+| [LT3757EMSE#PBF](pad-changes/v10-HE.2.0/MSOP-10-1EP_W3mm.png) | MSOP-10-1EP_W3mm | Center pad 0.5 mm too long, and pin pads too long. Shared with a different-size part | Center pad 1.88 × 1.68 mm, pin pads 0.3 × 0.889 mm, 4 vias | Analog Devices LT3757 datasheet, Rev. H, drawing 05-08-1664. Page 26 asks for vias. Positions: our choice |
+| [LTC3588EMSE-1#PBF](pad-changes/v10-HE.2.0/MSOP-10-1EP_W3mm.png) | MSOP-10-1EP_W3mm | Center pad 0.5 mm too long, and pin pads too long. Shared with a different-size part | Center pad 1.88 × 1.68 mm, pin pads 0.3 × 0.889 mm, 4 vias | Linear Technology LTC3588-1 datasheet, Rev C, drawing 05-08-1664. Page 7 asks for vias. Positions: our choice |
+| [MRF24WG0MA-I/RM](pad-changes/v10-HE.2.0/WiFi_Module_MRF24WG0MA.png) | WiFi_Module_MRF24WG0MA | Both pad rows 0.23 mm too far out | Both rows moved in 0.23 mm | Microchip DS70686B, page 9 |
+| [SFH 2701](pad-changes/v10-HE.2.0/Photodiode_1206.png) | Photodiode_1206 | Pads 1.8 mm tall and 0.1 mm too far out | Pads 1.5 × 1.5 mm, moved in 0.1 mm | Osram SFH 2701 datasheet, version 1.2, page 6 |
+| [SIT1533AI-H4-DCC-32.768E](pad-changes/v10-HE.2.0/Oscillator_MEMS_SIT1533AI-H4-DCC-32.768E.png) | Oscillator_MEMS_SIT1533AI-H4-DCC-32.768E | The two end pads were 0.1 mm too close to the middle | End pads moved out 0.1 mm | SiTime SiT1533 datasheet, Rev 1.4, page 10 |
+| [UE27AC54100](pad-changes/v10-HE.2.0/USB_A_Female_UE27AC54100.png) | USB_A_Female_UE27AC54100 | Middle pin pads only 0.1 mm apart | Pads 1.9 → 1.6 mm | Amphenol drawing P-UE27-ACX4-X0X, rev H, hole sizes only. Pad size: our choice |
+| [UP2-AH-1-TH](pad-changes/v10-HE.2.0/USB_Male_A_UP2-AH-1-TH.png) | USB_Male_A_UP2-AH-1-TH | Post holes 1.2 mm; slots 2.5 mm long and 0.3 mm out of position | Post holes 1.0 mm; slots 2.2 mm long and moved 0.3 mm | Same Sky UP2-AH-TH datasheet, 04/24/2025, page 2 |
+| [UX60-MB-5ST](pad-changes/v10-HE.2.0/USB_Mini_B_Female_UX60-MB-5ST.png) | USB_Mini_B_Female_UX60-MB-5ST | Signal pads too short. The two post holes were plated, with copper around them | Signal pads 1.25 → 2 mm long, shell pads 2 → 2.2 mm, and plain post holes | Hirose UX series datasheet, 2002.11, page 4 |
 
 #### Parts that needed their own footprint
 
@@ -111,15 +111,15 @@ These parts shared a footprint with parts of a different size. Each now has a ne
 
 | Part | Footprint | What was wrong | Now | Checked against |
 |---|---|---|---|---|
-| [A4988SETTR-T](pad-changes/v2.2.0/VFQFN-28-1EP_5x5mm_EP3.15x3.15mm.png) | VFQFN-28-1EP_5x5mm_EP3.15x3.15mm | Shared a footprint with two other chips. Center pad too large, pin pads too short, no vias | Center pad 3.15 × 3.15 mm, pin pads 0.3 × 1.15 mm, 9 vias | Allegro A4988 datasheet, Rev. 8, pages 12 and 19 |
-| [TMC2208-LA-T](pad-changes/v2.2.0/VFQFN-28-1EP_5x5mm_EP3.1x3.1mm.png) | VFQFN-28-1EP_5x5mm_EP3.1x3.1mm | Shared a footprint with two other chips. Center pad too large, no vias | Center pad 3.1 × 3.1 mm, 12 vias | Trinamic TMC2208 datasheet, rev. 1.14, pages 74, 75 and 77. The via layout is the manufacturer's example |
-| [TPS40210DGQR](pad-changes/v2.2.0/MSOP-10-1EP_W3mm_EP3.1x2.2mm_Mask2.22x1.83mm.png) | MSOP-10-1EP_W3mm_EP3.1x2.2mm_Mask2.22x1.83mm | Shared a footprint with two parts of a different size. No vias | Solder area 2.22 × 1.83 mm on 3.1 × 2.2 mm of copper, 6 vias | TI TPS40210 datasheet, SLUS772G, page 43 |
+| [A4988SETTR-T](pad-changes/v10-HE.2.0/VFQFN-28-1EP_5x5mm_EP3.15x3.15mm.png) | VFQFN-28-1EP_5x5mm_EP3.15x3.15mm | Shared a footprint with two other chips. Center pad too large, pin pads too short, no vias | Center pad 3.15 × 3.15 mm, pin pads 0.3 × 1.15 mm, 9 vias | Allegro A4988 datasheet, Rev. 8, pages 12 and 19 |
+| [TMC2208-LA-T](pad-changes/v10-HE.2.0/VFQFN-28-1EP_5x5mm_EP3.1x3.1mm.png) | VFQFN-28-1EP_5x5mm_EP3.1x3.1mm | Shared a footprint with two other chips. Center pad too large, no vias | Center pad 3.1 × 3.1 mm, 12 vias | Trinamic TMC2208 datasheet, rev. 1.14, pages 74, 75 and 77. The via layout is the manufacturer's example |
+| [TPS40210DGQR](pad-changes/v10-HE.2.0/MSOP-10-1EP_W3mm_EP3.1x2.2mm_Mask2.22x1.83mm.png) | MSOP-10-1EP_W3mm_EP3.1x2.2mm_Mask2.22x1.83mm | Shared a footprint with two parts of a different size. No vias | Solder area 2.22 × 1.83 mm on 3.1 × 2.2 mm of copper, 6 vias | TI TPS40210 datasheet, SLUS772G, page 43 |
 
 #### Center pad that should not be soldered
 
 | Part | Footprint | What was wrong | Now | Checked against |
 |---|---|---|---|---|
-| [MPU-9250](pad-changes/v2.2.0/QFN-24-1EP_3x3mm.png) | QFN-24-1EP_3x3mm | The center was a pad to solder. The manufacturer says not to solder it | No center pad. The symbol no longer has pin 25 | InvenSense AN-000016, revision 1.0, page 9 |
+| [MPU-9250](pad-changes/v10-HE.2.0/QFN-24-1EP_3x3mm.png) | QFN-24-1EP_3x3mm | The center was a pad to solder. The manufacturer says not to solder it | No center pad. The symbol no longer has pin 25 | InvenSense AN-000016, revision 1.0, page 9 |
 
 #### Solder paste
 
@@ -133,23 +133,23 @@ These vias carry heat or ground current from the center pad to the other side of
 
 | Part | Footprint | What was wrong | Now | Checked against |
 |---|---|---|---|---|
-| [CAP1188-1-CP-TR](pad-changes/v2.2.0/TFQFN-24-1EP_4x4mm.png) | TFQFN-24-1EP_4x4mm | 9 vias without a copper ring | 9 vias, in the same places | SMSC CAP1188 datasheet, revision 1.32, page 13 |
-| [CC1200RHBT](pad-changes/v2.2.0/QFN-32-1EP_5x5mm.png) | QFN-32-1EP_5x5mm | 9 vias without a copper ring | 5 vias | TI CC1200 datasheet, SWRS123D, page 33 |
-| [CC2650F128RGZT](pad-changes/v2.2.0/QFN-48-1EP_7x7mm.png) | QFN-48-1EP_7x7mm | 25 vias without a copper ring, and off center | 21 vias, centered | TI CC2650 datasheet, SWRS158B, page 58 |
-| [DRV8825PWPR](pad-changes/v2.2.0/TSSOP-28-1EP_W4.40mm.png) | TSSOP-28-1EP_W4.40mm | 21 vias without a copper ring | 21 vias, in the same places | Positions not changed. TI's two package versions have different via layouts (DRV8825 datasheet, SLVSA73F) |
-| [DRV8833PWPR](pad-changes/v2.2.0/TSSOP-16-1EP_W4.40mm.png) | TSSOP-16-1EP_W4.40mm | 6 vias with a ring of only 0.025 mm | 12 vias | TI DRV8833 datasheet, SLVSAR1E, page 27 |
-| [DRV8837DSGR](pad-changes/v2.2.0/WSON-8_2x2mm.png) | WSON-8_2x2mm | 2 vias without a copper ring, not where the manufacturer shows them | 2 vias, 1.1 mm apart | TI DRV8837 datasheet, SLVSBA4F, drawing DSG0008A |
-| [DRV8871DDA](pad-changes/v2.2.0/PowerSOIC-8_W3.9mm.png) | PowerSOIC-8_W3.9mm | 6 vias with a ring of only 0.025 mm | 6 vias, in the same places | TI DRV8871 datasheet, SLVSCY9B, page 25 |
-| [FT232RQ-REEL](pad-changes/v2.2.0/QFN-32-1EP_5x5mm.png) | QFN-32-1EP_5x5mm | 9 vias without a copper ring | 5 vias | Based on the CC1200 (shared footprint). No via layout found for this part |
-| [NRF8001-R2Q32-T](pad-changes/v2.2.0/QFN-32-1EP_5x5mm.png) | QFN-32-1EP_5x5mm | 9 vias without a copper ring | 5 vias | Based on the CC1200 (shared footprint). No via layout found for this part |
-| [OPT3001DNPT](pad-changes/v2.2.0/UDFN-6-1EP_2x2mm_USON.png) | UDFN-6-1EP_2x2mm_USON | 2 vias without a copper ring | 2 vias, in the same places | TI OPT3001 datasheet, SBOS681C, page 42 |
-| [TLC5940PWPR](pad-changes/v2.2.0/TSSOP-28-1EP_W4.40mm.png) | TSSOP-28-1EP_W4.40mm | 21 vias without a copper ring | 21 vias, in the same places | Positions not changed. TI's TLC5940 datasheet, SLVS515D, was not checked for a via layout |
-| [TLC59711PWPR](pad-changes/v2.2.0/TSSOP-20-1EP_W4.4mm.png) | TSSOP-20-1EP_W4.4mm | 15 vias without a copper ring | 15 vias, in the same places | TI TLC59711 datasheet, SBVS181A, page 38 |
-| [TPA2005D1DGNRQ1](pad-changes/v2.2.0/MSOP-8-1EP_W3mm.png) | MSOP-8-1EP_W3mm | 5 vias without a copper ring, and no extra copper around the center pad | 6 vias on 3 × 2 mm of copper | TI TPA2005D1 datasheet, SLOS474E, page 36 |
-| [TPA2016D2RTJR](pad-changes/v2.2.0/WQFN-20-1EP_4x4mm.png) | WQFN-20-1EP_4x4mm | 9 vias without a copper ring | 5 vias | TI TPA2016D2 datasheet, SLOS524E, page 48 |
-| [TPS51200DRCR](pad-changes/v2.2.0/VSON-10-1EP_3x3mm.png) | VSON-10-1EP_3x3mm | 5 vias without a copper ring | 4 vias | TI TPS51200 datasheet, SLUS812E, page 38 |
-| [TPS61200DRCR](pad-changes/v2.2.0/VSON-10-1EP_3x3mm.png) | VSON-10-1EP_3x3mm | 5 vias without a copper ring | 4 vias | TI TPS61200 datasheet, SLVS577E, page 29 |
-| [TRF7970ARHBR](pad-changes/v2.2.0/QFN-32-1EP_5x5mm.png) | QFN-32-1EP_5x5mm | 9 vias without a copper ring | 5 vias | Based on the CC1200 (shared footprint). No via layout found for this part |
+| [CAP1188-1-CP-TR](pad-changes/v10-HE.2.0/TFQFN-24-1EP_4x4mm.png) | TFQFN-24-1EP_4x4mm | 9 vias without a copper ring | 9 vias, in the same places | SMSC CAP1188 datasheet, revision 1.32, page 13 |
+| [CC1200RHBT](pad-changes/v10-HE.2.0/QFN-32-1EP_5x5mm.png) | QFN-32-1EP_5x5mm | 9 vias without a copper ring | 5 vias | TI CC1200 datasheet, SWRS123D, page 33 |
+| [CC2650F128RGZT](pad-changes/v10-HE.2.0/QFN-48-1EP_7x7mm.png) | QFN-48-1EP_7x7mm | 25 vias without a copper ring, and off center | 21 vias, centered | TI CC2650 datasheet, SWRS158B, page 58 |
+| [DRV8825PWPR](pad-changes/v10-HE.2.0/TSSOP-28-1EP_W4.40mm.png) | TSSOP-28-1EP_W4.40mm | 21 vias without a copper ring | 21 vias, in the same places | Positions not changed. TI's two package versions have different via layouts (DRV8825 datasheet, SLVSA73F) |
+| [DRV8833PWPR](pad-changes/v10-HE.2.0/TSSOP-16-1EP_W4.40mm.png) | TSSOP-16-1EP_W4.40mm | 6 vias with a ring of only 0.025 mm | 12 vias | TI DRV8833 datasheet, SLVSAR1E, page 27 |
+| [DRV8837DSGR](pad-changes/v10-HE.2.0/WSON-8_2x2mm.png) | WSON-8_2x2mm | 2 vias without a copper ring, not where the manufacturer shows them | 2 vias, 1.1 mm apart | TI DRV8837 datasheet, SLVSBA4F, drawing DSG0008A |
+| [DRV8871DDA](pad-changes/v10-HE.2.0/PowerSOIC-8_W3.9mm.png) | PowerSOIC-8_W3.9mm | 6 vias with a ring of only 0.025 mm | 6 vias, in the same places | TI DRV8871 datasheet, SLVSCY9B, page 25 |
+| [FT232RQ-REEL](pad-changes/v10-HE.2.0/QFN-32-1EP_5x5mm.png) | QFN-32-1EP_5x5mm | 9 vias without a copper ring | 5 vias | Based on the CC1200 (shared footprint). No via layout found for this part |
+| [NRF8001-R2Q32-T](pad-changes/v10-HE.2.0/QFN-32-1EP_5x5mm.png) | QFN-32-1EP_5x5mm | 9 vias without a copper ring | 5 vias | Based on the CC1200 (shared footprint). No via layout found for this part |
+| [OPT3001DNPT](pad-changes/v10-HE.2.0/UDFN-6-1EP_2x2mm_USON.png) | UDFN-6-1EP_2x2mm_USON | 2 vias without a copper ring | 2 vias, in the same places | TI OPT3001 datasheet, SBOS681C, page 42 |
+| [TLC5940PWPR](pad-changes/v10-HE.2.0/TSSOP-28-1EP_W4.40mm.png) | TSSOP-28-1EP_W4.40mm | 21 vias without a copper ring | 21 vias, in the same places | Positions not changed. TI's TLC5940 datasheet, SLVS515D, was not checked for a via layout |
+| [TLC59711PWPR](pad-changes/v10-HE.2.0/TSSOP-20-1EP_W4.4mm.png) | TSSOP-20-1EP_W4.4mm | 15 vias without a copper ring | 15 vias, in the same places | TI TLC59711 datasheet, SBVS181A, page 38 |
+| [TPA2005D1DGNRQ1](pad-changes/v10-HE.2.0/MSOP-8-1EP_W3mm.png) | MSOP-8-1EP_W3mm | 5 vias without a copper ring, and no extra copper around the center pad | 6 vias on 3 × 2 mm of copper | TI TPA2005D1 datasheet, SLOS474E, page 36 |
+| [TPA2016D2RTJR](pad-changes/v10-HE.2.0/WQFN-20-1EP_4x4mm.png) | WQFN-20-1EP_4x4mm | 9 vias without a copper ring | 5 vias | TI TPA2016D2 datasheet, SLOS524E, page 48 |
+| [TPS51200DRCR](pad-changes/v10-HE.2.0/VSON-10-1EP_3x3mm.png) | VSON-10-1EP_3x3mm | 5 vias without a copper ring | 4 vias | TI TPS51200 datasheet, SLUS812E, page 38 |
+| [TPS61200DRCR](pad-changes/v10-HE.2.0/VSON-10-1EP_3x3mm.png) | VSON-10-1EP_3x3mm | 5 vias without a copper ring | 4 vias | TI TPS61200 datasheet, SLVS577E, page 29 |
+| [TRF7970ARHBR](pad-changes/v10-HE.2.0/QFN-32-1EP_5x5mm.png) | QFN-32-1EP_5x5mm | 9 vias without a copper ring | 5 vias | Based on the CC1200 (shared footprint). No via layout found for this part |
 
 #### No-copper areas missing: sensors
 
@@ -163,15 +163,15 @@ Copper under these sensors can press on them or disturb the reading. KiCad now k
 | H3LIS331DLTR | TFLGA-16_3x3mm | No vias under the sensor. No copper on the top layer between the pads | ST TN0018, Rev 7, pages 2 and 3; ST TN1383, Rev 1, page 8 |
 | IAQ-CORE P | Air_Quality_Module_IAQ-CORE_P | No copper on any layer between the pad rows | ams iAQ-core datasheet, v1-00, page 13 |
 | LIS2DH12TR | VFLGA-12_2x2mm | No vias under the sensor. No copper on the top layer between the pads | ST TN0018, Rev 7, pages 2 and 3; ST TN1383, Rev 1, page 8 |
-| [LIS2DHTR](pad-changes/v2.2.0/LGA-14_2x2mm.png) | LGA-14_2x2mm | No vias under the sensor. No copper on the top layer between the pads | ST TN0018, Rev 7, pages 2 and 3; ST TN1383, Rev 1, page 8 |
+| [LIS2DHTR](pad-changes/v10-HE.2.0/LGA-14_2x2mm.png) | LGA-14_2x2mm | No vias under the sensor. No copper on the top layer between the pads | ST TN0018, Rev 7, pages 2 and 3; ST TN1383, Rev 1, page 8 |
 | LIS2HH12TR | VFLGA-12_2x2mm | No vias under the sensor. No copper on the top layer between the pads | ST TN0018, Rev 7, pages 2 and 3; ST TN1383, Rev 1, page 8 |
 | LIS331DLHTR | VFLGA-16_3x3mm | No vias under the sensor. No copper on the top layer between the pads | ST TN0018, Rev 7, pages 2 and 3; ST TN1383, Rev 1, page 8 |
 | LIS3DHTR | VFLGA-16_3x3mm | No vias under the sensor. No copper on the top layer between the pads | ST TN0018, Rev 7, pages 2 and 3; ST TN1383, Rev 1, page 8 |
 | LIS3DSHTR | VFLGA-16_3x3mm | No vias under the sensor. No copper on the top layer between the pads | ST TN0018, Rev 7, pages 2 and 3; ST TN1383, Rev 1, page 8 |
 | LIS3MDLTR | VFLGA-12_2x2mm | No vias under the sensor. No copper on the top layer between the pads | ST TN0018, Rev 7, pages 2 and 3; ST TN1383, Rev 1, page 8 |
-| [LPS25HBTR](pad-changes/v2.2.0/LLGA-10_2.5x2.5mm_LPS25HB.png) | LLGA-10_2.5x2.5mm_LPS25HB | No vias under the sensor. No copper on the top layer between the pads | ST TN1383, Rev 1, page 8 |
+| [LPS25HBTR](pad-changes/v10-HE.2.0/LLGA-10_2.5x2.5mm_LPS25HB.png) | LLGA-10_2.5x2.5mm_LPS25HB | No vias under the sensor. No copper on the top layer between the pads | ST TN1383, Rev 1, page 8 |
 | LSM303CTR | LGA-12_9x9mm_LSM303C | No vias under the sensor. No copper on the top layer between the pads | ST TN0018, Rev 7, pages 2 and 3; ST TN1383, Rev 1, page 8 |
-| [LSM6DS3TR](pad-changes/v2.2.0/LGA-14L_2.5x3mm__LSM6DS3.png) | LGA-14L_2.5x3mm__LSM6DS3 | No vias under the sensor. No copper on the top layer between the pads | ST TN0018, Rev 7, pages 2 and 3; ST TN1383, Rev 1, page 8 |
+| [LSM6DS3TR](pad-changes/v10-HE.2.0/LGA-14L_2.5x3mm__LSM6DS3.png) | LGA-14L_2.5x3mm__LSM6DS3 | No vias under the sensor. No copper on the top layer between the pads | ST TN0018, Rev 7, pages 2 and 3; ST TN1383, Rev 1, page 8 |
 | LSM9DS1TR | LGA-24_3x3.5mm_LSM9DS1 | No vias under the sensor. No copper on the top layer between the pads | ST TN0018, Rev 7, pages 2 and 3; ST TN1383, Rev 1, page 8 |
 | MAG3110FCR1 | DFN-10_2x2mm | No top copper between the pads, and no vias within 2 mm of the pads | Freescale MAG3110 datasheet, Rev. 9.2, page 24 |
 | MMA7660FCR1 | DFN-10_3x3mm | No top copper between the pads, and no vias within 2 mm of the pads | Freescale MMA7660FC datasheet, Rev. 8, page 25 |
@@ -182,7 +182,7 @@ Copper under these sensors can press on them or disturb the reading. KiCad now k
 | MMA8652FCR1 | DFN-10_2x2mm | No top copper between the pads, and no vias within 2 mm of the pads | Freescale MMA8652FC datasheet, Rev. 3.3, page 58 |
 | MMA8653FCR1 | DFN-10_2x2mm | No top copper between the pads, and no vias within 2 mm of the pads | Based on the MMA8652 rule (Freescale MMA8652FC datasheet, Rev. 3.3, page 58); this part's own sheet was not checked |
 | MPU-6050 | QFN-24-1EP_4x4mm | No vias and no top copper under the center. Do not solder the center | InvenSense PS-MPU-6000A-00, revision 3.2, page 47; InvenSense AN-000016, revision 1.0, page 9 |
-| [MPU-9250](pad-changes/v2.2.0/QFN-24-1EP_3x3mm.png) | QFN-24-1EP_3x3mm | No vias and no top copper under the center | InvenSense AN-000016, revision 1.0, page 9 |
+| [MPU-9250](pad-changes/v10-HE.2.0/QFN-24-1EP_3x3mm.png) | QFN-24-1EP_3x3mm | No vias and no top copper under the center | InvenSense AN-000016, revision 1.0, page 9 |
 | MS560702BA03-50 | SMD-8_5x3mm | No copper on the top layer between the pads | Measurement Specialties MS5607-02BA03 datasheet, 06/2017, page 16 |
 | SHT15 | Humidity_SHT15 | No top copper under the sensor. There is room for traces to reach the pads from outside | Sensirion SHT1x datasheet, version 5, page 3. Layer: our choice |
 
@@ -192,7 +192,7 @@ Pin 36 on the two RN42 modules is the metal shield. The manufacturer does not wa
 
 | Part | Footprint | What is kept clear now | Checked against |
 |---|---|---|---|
-| [ATWINC1500-MR210PB](pad-changes/v2.2.0/WIFI_Module_ATWINC1500-MR210PB.png) | WIFI_Module_ATWINC1500-MR210PB | No top-layer traces under the module. Ground fill and vias are allowed | Microchip DS70005304F, pages 35 and 36 |
+| [ATWINC1500-MR210PB](pad-changes/v10-HE.2.0/WIFI_Module_ATWINC1500-MR210PB.png) | WIFI_Module_ATWINC1500-MR210PB | No top-layer traces under the module. Ground fill and vias are allowed | Microchip DS70005304F, pages 35 and 36 |
 | BC118_1103394 | Bluetooth_Module_BC118 | No copper on any layer under the antenna | BlueCreation BC118 datasheet, version 4.0, page 4 |
 | CAM-M8C-0-10 | GPS_Module_CAM-M8C-0 | No copper on any layer in 4.8 × 7.2 mm under the antenna. No top-layer traces under the rest of the module | u-blox UBX-15030063, R05, pages 11 and 16 |
 | MRF24J40MA-I/RM | Zigbee_Module_MRF24J40MA | No top copper in the area marked on the drawing | Microchip DS70329B, page 7 |
@@ -210,7 +210,7 @@ The manufacturers mark these areas under or beside the connector. Metal parts of
 | 5045200691 | SIM_Nano_5045200691 | No top copper in the areas marked on the drawing, except around one shield pad | Molex drawing SD-504520-001, rev D, page 2 |
 | U.FL-R-SMT(10) | Coax_Conn_U.FL | No top copper between the pads | Hirose U.FL series catalog, page 3. Layer: our choice |
 | U.FL-R-SMT-1(10) | Coax_Conn_U.FL | No top copper between the pads | Hirose U.FL series catalog, page 3. Layer: our choice |
-| [UX60-MB-5ST](pad-changes/v2.2.0/USB_Mini_B_Female_UX60-MB-5ST.png) | USB_Mini_B_Female_UX60-MB-5ST | No top copper under the metal shell | Hirose UX series datasheet, 2002.11, page 4 |
+| [UX60-MB-5ST](pad-changes/v10-HE.2.0/USB_Mini_B_Female_UX60-MB-5ST.png) | USB_Mini_B_Female_UX60-MB-5ST | No top copper under the metal shell | Hirose UX series datasheet, 2002.11, page 4 |
 
 ### 🟡 Minor
 
@@ -218,7 +218,7 @@ The manufacturers mark these areas under or beside the connector. Metal parts of
 
 | Part | Footprint | What changed | Checked against |
 |---|---|---|---|
-| [CC2541F256RHAR](pad-changes/v2.2.0/VFQFN-40-1EP_6x6mm.png) | VFQFN-40-1EP_6x6mm | Pad 27 was 0.11 mm longer than the other pads; now the same length | The other pads in the footprint |
+| [CC2541F256RHAR](pad-changes/v10-HE.2.0/VFQFN-40-1EP_6x6mm.png) | VFQFN-40-1EP_6x6mm | Pad 27 was 0.11 mm longer than the other pads; now the same length | The other pads in the footprint |
 
 #### Outline around the part
 
@@ -262,8 +262,8 @@ Only the courtyard outline changed here, not the pads.
 | BC557BTA | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
 | BC560CTA | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
 | CP2102-GMR | VFQFN-28-1EP_5x5mm | Outline had a gap; now closed | The footprint's own outline |
-| [E8199-001-01](pad-changes/v2.2.0/USB_A_Female_E8199-001-01.png) | USB_A_Female_E8199-001-01 | Outline enlarged, so it covers all the pads | The footprint's own pads |
-| [ESP32-WROOM-32](pad-changes/v2.2.0/ESP32-WROOM-32.png) | ESP32-WROOM-32 | Outline had a gap; now closed | The footprint's own outline |
+| [E8199-001-01](pad-changes/v10-HE.2.0/USB_A_Female_E8199-001-01.png) | USB_A_Female_E8199-001-01 | Outline enlarged, so it covers all the pads | The footprint's own pads |
+| [ESP32-WROOM-32](pad-changes/v10-HE.2.0/ESP32-WROOM-32.png) | ESP32-WROOM-32 | Outline had a gap; now closed | The footprint's own outline |
 | J175-D26Z | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
 | KSC1815YTA | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
 | KSC1845FTA | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
@@ -278,7 +278,7 @@ Only the courtyard outline changed here, not the pads.
 | PN2907A-AP | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
 | TL431CLPM | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
 | TSOP38238 | IR_Receiver_TSOP38238 | Outline enlarged, so it covers all the pads | The footprint's own pads |
-| [No part uses it yet](pad-changes/v2.2.0/ESP32-WROOM-32D.png) | ESP32-WROOM-32D | Outline had a gap; now closed | The footprint's own outline |
+| [No part uses it yet](pad-changes/v10-HE.2.0/ESP32-WROOM-32D.png) | ESP32-WROOM-32D | Outline had a gap; now closed | The footprint's own outline |
 
 ### ⚪ Not checked
 
@@ -327,36 +327,36 @@ These footprints had no vias. Most manufacturers ask for them, or ask for a good
 
 | Part | Footprint | What changed | Checked against |
 |---|---|---|---|
-| [A6211GLJTR-T](pad-changes/v2.2.0/SOIC-8-1EP_W3.9mm.png) | SOIC-8-1EP_W3.9mm | 15 vias, 0.3 mm holes | Allegro A6211 datasheet, Rev. 8, page 16, figure 21 |
-| [ADL5380ACPZ-R7](pad-changes/v2.2.0/WQFN-24-1EP_4x4mm.png) | WQFN-24-1EP_4x4mm | 9 vias, 0.3 mm holes | Analog Devices ADL5380 datasheet, Rev. C, page 34, figure 104 |
-| [ATWINC1500-MR210PB](pad-changes/v2.2.0/WIFI_Module_ATWINC1500-MR210PB.png) | WIFI_Module_ATWINC1500-MR210PB | 9 vias, 0.3 mm holes | Microchip DS70005304F, pages 35 and 36 |
-| [CC1101RGPR](pad-changes/v2.2.0/QFN-20-1EP_4x4mm_RevA.png) | QFN-20-1EP_4x4mm_RevA | 5 vias, 0.2 mm holes. Cover them with solder mask on the part side | TI CC1101 datasheet, SWRS061I, pages 26, 107 and 110 |
-| [CC2541F256RHAR](pad-changes/v2.2.0/VFQFN-40-1EP_6x6mm.png) | VFQFN-40-1EP_6x6mm | 12 vias, 0.2 mm holes | TI CC2541 datasheet, SWRS110D, page 35 |
-| [CP2104-F03-GM](pad-changes/v2.2.0/WQFN-24-1EP_4x4mm.png) | WQFN-24-1EP_4x4mm | 9 vias, 0.3 mm holes | Based on the ADL5380 (shared footprint). No via layout found for this part |
-| [DW1000-I-TR13](pad-changes/v2.2.0/QFN-48-1EP_6x6mm.png) | QFN-48-1EP_6x6mm | 16 vias, 0.2 mm holes | Based on the nRF52832 (shared footprint). No via layout found for this part |
-| [ESP32-WROOM-32](pad-changes/v2.2.0/ESP32-WROOM-32.png) | ESP32-WROOM-32 | 12 vias, 0.2 mm holes | Espressif ESP32-WROOM-32 datasheet v3.8, figure 8 |
-| [IXDN609SI](pad-changes/v2.2.0/SOIC-8-1EP_W3.9mm.png) | SOIC-8-1EP_W3.9mm | 15 vias, 0.3 mm holes | Based on the A6211 (shared footprint). No via layout found for this part |
-| [LP55231SQE/NOPB](pad-changes/v2.2.0/WQFN-24-1EP_4x4mm.png) | WQFN-24-1EP_4x4mm | 9 vias, 0.3 mm holes | Based on the ADL5380 (shared footprint). TI's example has 5 vias in other places (LP55231 datasheet, page 57) |
-| [LT3652EMSE#PBF](pad-changes/v2.2.0/MSOP-12-1EP_W3mm.png) | MSOP-12-1EP_W3mm | 6 vias, 0.2 mm holes | Analog Devices LT3652 datasheet, page 21 says to move heat out through the center pad. Vias: our choice |
-| [LTC4020EUHF#PBF](pad-changes/v2.2.0/WFQFN-38-1EP_5x7mm.png) | WFQFN-38-1EP_5x7mm | 15 vias, 0.2 mm holes | Analog Devices LTC4020 datasheet, Rev. E, page 33 says to move heat out through the center pad. Vias: our choice |
-| [MAX9744ETH+T](pad-changes/v2.2.0/TQFN-44-1EP_7x7mm.png) | TQFN-44-1EP_7x7mm | 16 vias, 0.2 mm holes | Maxim MAX9744 datasheet, 19-4078 Rev 1, page 23 asks for vias. Positions: our choice |
-| [MCP73871-2CCI/ML](pad-changes/v2.2.0/QFN-20-1EP_4x4mm.png) | QFN-20-1EP_4x4mm | 5 vias, 0.2 mm holes | Microchip DS20002090C, pages 28 and 29 suggest vias. Positions: our choice |
-| [NRF24L01P-R7](pad-changes/v2.2.0/QFN-20-1EP_4x4mm_RevA.png) | QFN-20-1EP_4x4mm_RevA | 5 vias, 0.2 mm holes | Based on the CC1101 (shared footprint). No via layout found for this part |
-| [NRF24L01P-T](pad-changes/v2.2.0/QFN-20-1EP_4x4mm_RevA.png) | QFN-20-1EP_4x4mm_RevA | 5 vias, 0.2 mm holes | Based on the CC1101 (shared footprint). No via layout found for this part |
-| [NRF51422-QFAC-R](pad-changes/v2.2.0/QFN-48-1EP_6x6mm.png) | QFN-48-1EP_6x6mm | 16 vias, 0.2 mm holes | Based on the nRF52832 layout in the same package (Nordic nRF52832 product specification v1.9, page 557) |
-| [NRF51822-QFAA-R7](pad-changes/v2.2.0/QFN-48-1EP_6x6mm.png) | QFN-48-1EP_6x6mm | 16 vias, 0.2 mm holes | Based on the nRF52832 layout in the same package (Nordic nRF52832 product specification v1.9, page 557) |
-| [NRF51822-QFAA-T](pad-changes/v2.2.0/QFN-48-1EP_6x6mm.png) | QFN-48-1EP_6x6mm | 16 vias, 0.2 mm holes | Based on the nRF52832 layout in the same package (Nordic nRF52832 product specification v1.9, page 557) |
-| [NRF51822-QFAB-R7](pad-changes/v2.2.0/QFN-48-1EP_6x6mm.png) | QFN-48-1EP_6x6mm | 16 vias, 0.2 mm holes | Based on the nRF52832 layout in the same package (Nordic nRF52832 product specification v1.9, page 557) |
-| [NRF51822-QFAC-R](pad-changes/v2.2.0/QFN-48-1EP_6x6mm.png) | QFN-48-1EP_6x6mm | 16 vias, 0.2 mm holes | Based on the nRF52832 layout in the same package (Nordic nRF52832 product specification v1.9, page 557) |
-| [NRF51822-QFAC-R7](pad-changes/v2.2.0/QFN-48-1EP_6x6mm.png) | QFN-48-1EP_6x6mm | 16 vias, 0.2 mm holes | Based on the nRF52832 layout in the same package (Nordic nRF52832 product specification v1.9, page 557) |
-| [NRF52832-QFAA-R](pad-changes/v2.2.0/QFN-48-1EP_6x6mm.png) | QFN-48-1EP_6x6mm | 16 vias, 0.2 mm holes | Nordic nRF52832 product specification v1.9, page 557. Positions measured from the picture |
-| [PE42423MLBA-Z](pad-changes/v2.2.0/VFQFN-16-1EP_3x3mm.png) | VFQFN-16-1EP_3x3mm | 9 vias, 0.2 mm holes | pSemi PE42423 datasheet, DOC-85742-4.02, page 9. Positions measured from the test board picture |
-| [SPWF01SA.11](pad-changes/v2.2.0/RF_Module_SPWF01SA.11.png) | RF_Module_SPWF01SA.11 | 35 vias, 0.2 mm holes | ST DocID025635 Rev 9, page 17 asks for vias. Positions: our choice |
-| [SX1272IMLTRT](pad-changes/v2.2.0/VQFN-28-1EP_6x6mm.png) | VQFN-28-1EP_6x6mm | 16 vias, 0.2 mm holes | Semtech SX1272/73 datasheet, Rev. 2, page 126 asks for vias. Positions: our choice |
-| [SX1276IMLTRT](pad-changes/v2.2.0/VQFN-28-1EP_6x6mm.png) | VQFN-28-1EP_6x6mm | 16 vias, 0.2 mm holes | Semtech SX1276/77/78/79 datasheet, Rev. 5, page 129 asks for vias. Positions: our choice |
-| [WF111-E-V1](pad-changes/v2.2.0/WIFI_Module_WF111-E-V1.png) | WIFI_Module_WF111-E-V1 | 12 vias, 0.2 mm holes | Bluegiga WF111 datasheet, version 1.2.2, figure 13. Positions measured from the picture |
-| [WF121-A-V2](pad-changes/v2.2.0/WIFI_Module_WF121-A-V2.png) | WIFI_Module_WF121-A-V2 | 6 vias, 0.2 mm holes | Bluegiga WF121 datasheet, version 1.4.9, figure 8. Positions measured from the picture |
-| [No part uses it yet](pad-changes/v2.2.0/ESP32-WROOM-32D.png) | ESP32-WROOM-32D | 12 vias, 0.2 mm holes | Espressif ESP32-WROOM-32D datasheet v2.8, figure 11 |
+| [A6211GLJTR-T](pad-changes/v10-HE.2.0/SOIC-8-1EP_W3.9mm.png) | SOIC-8-1EP_W3.9mm | 15 vias, 0.3 mm holes | Allegro A6211 datasheet, Rev. 8, page 16, figure 21 |
+| [ADL5380ACPZ-R7](pad-changes/v10-HE.2.0/WQFN-24-1EP_4x4mm.png) | WQFN-24-1EP_4x4mm | 9 vias, 0.3 mm holes | Analog Devices ADL5380 datasheet, Rev. C, page 34, figure 104 |
+| [ATWINC1500-MR210PB](pad-changes/v10-HE.2.0/WIFI_Module_ATWINC1500-MR210PB.png) | WIFI_Module_ATWINC1500-MR210PB | 9 vias, 0.3 mm holes | Microchip DS70005304F, pages 35 and 36 |
+| [CC1101RGPR](pad-changes/v10-HE.2.0/QFN-20-1EP_4x4mm_RevA.png) | QFN-20-1EP_4x4mm_RevA | 5 vias, 0.2 mm holes. Cover them with solder mask on the part side | TI CC1101 datasheet, SWRS061I, pages 26, 107 and 110 |
+| [CC2541F256RHAR](pad-changes/v10-HE.2.0/VFQFN-40-1EP_6x6mm.png) | VFQFN-40-1EP_6x6mm | 12 vias, 0.2 mm holes | TI CC2541 datasheet, SWRS110D, page 35 |
+| [CP2104-F03-GM](pad-changes/v10-HE.2.0/WQFN-24-1EP_4x4mm.png) | WQFN-24-1EP_4x4mm | 9 vias, 0.3 mm holes | Based on the ADL5380 (shared footprint). No via layout found for this part |
+| [DW1000-I-TR13](pad-changes/v10-HE.2.0/QFN-48-1EP_6x6mm.png) | QFN-48-1EP_6x6mm | 16 vias, 0.2 mm holes | Based on the nRF52832 (shared footprint). No via layout found for this part |
+| [ESP32-WROOM-32](pad-changes/v10-HE.2.0/ESP32-WROOM-32.png) | ESP32-WROOM-32 | 12 vias, 0.2 mm holes | Espressif ESP32-WROOM-32 datasheet v3.8, figure 8 |
+| [IXDN609SI](pad-changes/v10-HE.2.0/SOIC-8-1EP_W3.9mm.png) | SOIC-8-1EP_W3.9mm | 15 vias, 0.3 mm holes | Based on the A6211 (shared footprint). No via layout found for this part |
+| [LP55231SQE/NOPB](pad-changes/v10-HE.2.0/WQFN-24-1EP_4x4mm.png) | WQFN-24-1EP_4x4mm | 9 vias, 0.3 mm holes | Based on the ADL5380 (shared footprint). TI's example has 5 vias in other places (LP55231 datasheet, page 57) |
+| [LT3652EMSE#PBF](pad-changes/v10-HE.2.0/MSOP-12-1EP_W3mm.png) | MSOP-12-1EP_W3mm | 6 vias, 0.2 mm holes | Analog Devices LT3652 datasheet, page 21 says to move heat out through the center pad. Vias: our choice |
+| [LTC4020EUHF#PBF](pad-changes/v10-HE.2.0/WFQFN-38-1EP_5x7mm.png) | WFQFN-38-1EP_5x7mm | 15 vias, 0.2 mm holes | Analog Devices LTC4020 datasheet, Rev. E, page 33 says to move heat out through the center pad. Vias: our choice |
+| [MAX9744ETH+T](pad-changes/v10-HE.2.0/TQFN-44-1EP_7x7mm.png) | TQFN-44-1EP_7x7mm | 16 vias, 0.2 mm holes | Maxim MAX9744 datasheet, 19-4078 Rev 1, page 23 asks for vias. Positions: our choice |
+| [MCP73871-2CCI/ML](pad-changes/v10-HE.2.0/QFN-20-1EP_4x4mm.png) | QFN-20-1EP_4x4mm | 5 vias, 0.2 mm holes | Microchip DS20002090C, pages 28 and 29 suggest vias. Positions: our choice |
+| [NRF24L01P-R7](pad-changes/v10-HE.2.0/QFN-20-1EP_4x4mm_RevA.png) | QFN-20-1EP_4x4mm_RevA | 5 vias, 0.2 mm holes | Based on the CC1101 (shared footprint). No via layout found for this part |
+| [NRF24L01P-T](pad-changes/v10-HE.2.0/QFN-20-1EP_4x4mm_RevA.png) | QFN-20-1EP_4x4mm_RevA | 5 vias, 0.2 mm holes | Based on the CC1101 (shared footprint). No via layout found for this part |
+| [NRF51422-QFAC-R](pad-changes/v10-HE.2.0/QFN-48-1EP_6x6mm.png) | QFN-48-1EP_6x6mm | 16 vias, 0.2 mm holes | Based on the nRF52832 layout in the same package (Nordic nRF52832 product specification v1.9, page 557) |
+| [NRF51822-QFAA-R7](pad-changes/v10-HE.2.0/QFN-48-1EP_6x6mm.png) | QFN-48-1EP_6x6mm | 16 vias, 0.2 mm holes | Based on the nRF52832 layout in the same package (Nordic nRF52832 product specification v1.9, page 557) |
+| [NRF51822-QFAA-T](pad-changes/v10-HE.2.0/QFN-48-1EP_6x6mm.png) | QFN-48-1EP_6x6mm | 16 vias, 0.2 mm holes | Based on the nRF52832 layout in the same package (Nordic nRF52832 product specification v1.9, page 557) |
+| [NRF51822-QFAB-R7](pad-changes/v10-HE.2.0/QFN-48-1EP_6x6mm.png) | QFN-48-1EP_6x6mm | 16 vias, 0.2 mm holes | Based on the nRF52832 layout in the same package (Nordic nRF52832 product specification v1.9, page 557) |
+| [NRF51822-QFAC-R](pad-changes/v10-HE.2.0/QFN-48-1EP_6x6mm.png) | QFN-48-1EP_6x6mm | 16 vias, 0.2 mm holes | Based on the nRF52832 layout in the same package (Nordic nRF52832 product specification v1.9, page 557) |
+| [NRF51822-QFAC-R7](pad-changes/v10-HE.2.0/QFN-48-1EP_6x6mm.png) | QFN-48-1EP_6x6mm | 16 vias, 0.2 mm holes | Based on the nRF52832 layout in the same package (Nordic nRF52832 product specification v1.9, page 557) |
+| [NRF52832-QFAA-R](pad-changes/v10-HE.2.0/QFN-48-1EP_6x6mm.png) | QFN-48-1EP_6x6mm | 16 vias, 0.2 mm holes | Nordic nRF52832 product specification v1.9, page 557. Positions measured from the picture |
+| [PE42423MLBA-Z](pad-changes/v10-HE.2.0/VFQFN-16-1EP_3x3mm.png) | VFQFN-16-1EP_3x3mm | 9 vias, 0.2 mm holes | pSemi PE42423 datasheet, DOC-85742-4.02, page 9. Positions measured from the test board picture |
+| [SPWF01SA.11](pad-changes/v10-HE.2.0/RF_Module_SPWF01SA.11.png) | RF_Module_SPWF01SA.11 | 35 vias, 0.2 mm holes | ST DocID025635 Rev 9, page 17 asks for vias. Positions: our choice |
+| [SX1272IMLTRT](pad-changes/v10-HE.2.0/VQFN-28-1EP_6x6mm.png) | VQFN-28-1EP_6x6mm | 16 vias, 0.2 mm holes | Semtech SX1272/73 datasheet, Rev. 2, page 126 asks for vias. Positions: our choice |
+| [SX1276IMLTRT](pad-changes/v10-HE.2.0/VQFN-28-1EP_6x6mm.png) | VQFN-28-1EP_6x6mm | 16 vias, 0.2 mm holes | Semtech SX1276/77/78/79 datasheet, Rev. 5, page 129 asks for vias. Positions: our choice |
+| [WF111-E-V1](pad-changes/v10-HE.2.0/WIFI_Module_WF111-E-V1.png) | WIFI_Module_WF111-E-V1 | 12 vias, 0.2 mm holes | Bluegiga WF111 datasheet, version 1.2.2, figure 13. Positions measured from the picture |
+| [WF121-A-V2](pad-changes/v10-HE.2.0/WIFI_Module_WF121-A-V2.png) | WIFI_Module_WF121-A-V2 | 6 vias, 0.2 mm holes | Bluegiga WF121 datasheet, version 1.4.9, figure 8. Positions measured from the picture |
+| [No part uses it yet](pad-changes/v10-HE.2.0/ESP32-WROOM-32D.png) | ESP32-WROOM-32D | 12 vias, 0.2 mm holes | Espressif ESP32-WROOM-32D datasheet v2.8, figure 11 |
 
 #### What a footprint cannot do for you
 
@@ -368,9 +368,9 @@ Some manufacturers ask for more than a footprint can hold. Add these yourself:
 
 ---
 
-## v2.1.0-HE.1
+## v10-HE.1.0
 
-Compared with v2.0.0-HE.1.
+Compared with v10-HE.0.0.
 
 This version is about the 3D viewer and about placing parts. Every footprint now has a 3D model. We also compared the older models with the manufacturers' datasheets and corrected the ones that were wrong. Many connectors and radio modules now show where the edge of your board goes.
 
@@ -1053,7 +1053,7 @@ The BMD-300 area should reach both ends of your board edge. It is drawn 100 mm l
 
 ---
 
-## v2.0.0-HE.1
+## v10-HE.0.0
 
 Compared with DigiKey's library as it was when this fork was made.
 
