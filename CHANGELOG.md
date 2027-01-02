@@ -16,9 +16,9 @@ Compare your board with the entry below. To bring in the correction, use
 
 ---
 
-## v2.1.0-HE.1
+## v10-HE.1.0
 
-Compared with v2.0.0-HE.1.
+Compared with v10-HE.0.0.
 
 This version is about the 3D viewer and about placing parts. Every footprint now has a 3D model. We also compared the older models with the makers' datasheets and corrected the ones that were wrong. Many connectors and radio modules now show where the edge of your board goes.
 
@@ -660,7 +660,7 @@ The BMD-300 area should reach both ends of your board edge. It is drawn 100 mm l
 
 ---
 
-## v2.0.0-HE.1
+## v10-HE.0.0
 
 Compared with Digi-Key's library as it was when this fork was made.
 
