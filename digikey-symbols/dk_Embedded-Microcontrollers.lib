@@ -1307,7 +1307,7 @@ ENDDEF
 DEF PIC16F877A-I_P U 0 40 Y Y 1 F N
 F0 "U" -700 1350 60 H V L C N N
 F1 "PIC16F877A-I_P" 0 0 60 V V C C N N
-F2 "digikey-footprints:DIP-40_W15.24mm" 200 200 60 H I L C N N
+F2 "digikey-footprints:DIP-40_W15.24mm_H4.83mm" 200 200 60 H I L C N N
 F3 "http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en011789" 200 300 60 H I L C N N
 F4 "PIC16F877A-I/P-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "PIC16F877A-I/P" 200 500 60 H I L CNN "MPN"

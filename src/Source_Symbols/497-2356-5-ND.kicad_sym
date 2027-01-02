@@ -33,7 +33,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:DIP-18_W7.62mm"
+		(property "Footprint" "digikey-footprints:DIP-18_W7.62mm_H3.93mm"
 			(at 8.6614 6.3754 0)
 			(show_name no)
 			(do_not_autoplace no)

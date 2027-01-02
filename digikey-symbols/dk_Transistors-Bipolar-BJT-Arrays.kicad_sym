@@ -4920,7 +4920,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:DIP-18_W7.62mm"
+		(property "Footprint" "digikey-footprints:DIP-18_W7.62mm_H3.93mm"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7032,7 +7032,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:DIP-18_W7.62mm"
+		(property "Footprint" "digikey-footprints:DIP-18_W7.62mm_H3.93mm"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -6,7 +6,7 @@ EESchema-LIBRARY Version 2.3
 DEF OPT101P U 0 20 Y Y 1 F N
 F0 "U" -150 250 60 H V C C N N
 F1 "OPT101P" 100 -300 60 H V L C N N
-F2 "digikey-footprints:DIP-8_W7.62mm" 200 200 60 H I L C N N
+F2 "digikey-footprints:DIP-8_W7.62mm_H4.19mm" 200 200 60 H I L C N N
 F3 "http://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=http%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Fopt101" 200 300 60 H I L C N N
 F4 "296-23090-5-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "OPT101P" 200 500 60 H I L CNN "MPN"
